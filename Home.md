@@ -80,7 +80,7 @@
 
 ## Linux
 
-1. Установите Python 3. Введите:
+1. Установите Python 3, если не установлен. Для Debian/Ubuntu/Mint:
 
 `sudo apt-get install python3`
 
