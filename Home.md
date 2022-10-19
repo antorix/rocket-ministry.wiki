@@ -78,9 +78,10 @@
 
 ## Linux
 
-1. Средствами ОС установите Python 3, хотя в большинстве случаев он будет уже установлен. В Ubuntu/Debian можно ввести:
+1. Установите Python 3. Введите:
 
 `sudo apt-get install python3`
+`sudo apt-get install python3-tk`
 
 2. Скачайте и запустите веб-установщик **[rocket_ministry_install_script](https://github.com/antorix/Rocket-Ministry/releases/download/Python/rocket_ministry_install_script.py)** и следуйте его подсказкам. В выбранном вами месте появится папка с файлами Rocket Ministry.
 
@@ -88,7 +89,7 @@
 
 `python3 main.py`
 
-В контекстном меню файла main.py можно выбрать запуск по умолчанию в Python 3.10 и создать для него иконку на рабочем столе. Тогда можно быстро запускать с рабочего стола одним кликом. Если вам нужна красивая PNG-иконка для ярлыка, ее можно взять [здесь](https://iconarchive.com/show/captiva-icons-by-bokehlicia/rocket-icon.html).
+В контекстном меню файла main.py можно выбрать запуск по умолчанию через Python 3 и создать иконку на рабочем столе. Тогда можно быстро запускать с рабочего стола одним кликом. Если вам нужна красивая PNG-иконка для ярлыка, ее можно взять [здесь](https://iconarchive.com/show/captiva-icons-by-bokehlicia/rocket-icon.html).
 
 # Некоторые принципы работы
 
