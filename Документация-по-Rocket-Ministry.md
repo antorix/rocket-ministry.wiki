@@ -51,14 +51,14 @@
 
 Есть два способа, выберите тот, какой вам больше подходит:
 
-### Cпособ №1, упрощенный:
+### Cпособ №1, упрощенный
 
 1. Скачайте ZIP-архив: **[rocket_ministry_win_web_install.zip](https://github.com/antorix/Rocket-Ministry/releases/download/Windows/rocket_ministry_win_web_install.zip)**.
 2. Перенесите папку *Rocket Ministry* куда-нибудь, например на рабочий стол.
 3. Запустите файл *Установка Rocket Ministry*.
 4. Запустите файл *Rocket Ministry*.
 
-### Способ №2, классический:
+### Способ №2, классический
 
 1. Установите Python с официального сайта ([прямая ссылка](https://www.python.org/ftp/python/3.10.8/python-3.10.8-amd64.exe)). Используйте рекомендуемые настройки установки («Install Now»).
 2. Скачайте и запустите веб-установщик **[rocket_ministry_install_script](https://github.com/antorix/Rocket-Ministry/releases/download/Python/rocket_ministry_install_script.py)** и следуйте его подсказкам.
