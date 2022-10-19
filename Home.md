@@ -63,7 +63,7 @@
 ### Способ № 2, классический
 
 1. Установите Python с официального сайта ([прямая ссылка](https://www.python.org/ftp/python/3.10.8/python-3.10.8-amd64.exe)). Используйте рекомендуемые настройки установки («Install Now»).
-2. Скачайте и запустите веб-установщик **[rm-install.py](https://github.com/antorix/Rocket-Ministry/releases/download/Python/rm-install.py)** и следуйте его подсказкам.
+2. Скачайте и запустите веб-установщик **[rm_install.py](https://github.com/antorix/Rocket-Ministry/releases/download/Python/rm_install.py)** и следуйте его подсказкам.
 3. Запустите программу с помощью иконки на рабочем столе.
 
 ### Возможные проблемы при установке на Windows
@@ -80,13 +80,13 @@
 
 ## Linux
 
-1. Установите Python 3, если не установлен. Для Debian/Ubuntu/Mint:
+1. Установите Python 3, если не установлен. Необходима версия с графическим модулем Tkinter. Для Debian/Ubuntu/Mint это осуществляется двумя командами:
 
 `sudo apt-get install python3`
 
 `sudo apt-get install python3-tk`
 
-2. Скачайте и запустите веб-установщик **[rm-install.py](https://github.com/antorix/Rocket-Ministry/releases/download/Python/rm-install.py)** и следуйте его подсказкам. В выбранном вами месте появится папка с файлами Rocket Ministry.
+2. Скачайте и запустите веб-установщик **[rm_install.py](https://github.com/antorix/Rocket-Ministry/releases/download/Python/rm_install.py)** и следуйте его подсказкам. В выбранном вами месте появится папка с файлами Rocket Ministry.
 
 3. Откройте терминал в этой папке и введите:
 
