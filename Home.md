@@ -35,7 +35,7 @@
 
 ## Android
 
-1. Скачайте и установите apk-файл: **[qpython_3s_v3.0.0+rocket_ministry_v1.0.2.apk](https://github.com/antorix/Rocket-Ministry/releases/download/v1.0.2/qpython_3s_v3.0.0+rocket_ministry_v1.0.2.apk)**.
+1. Скачайте и установите apk-файл: **[qpython_3s_v3.0.0+rocket_ministry.apk](https://github.com/antorix/Rocket-Ministry/releases/download/v1.0.2/qpython_3s_v3.0.0+rocket_ministry.apk)**.
 2. Запустите установленное приложение QPython 3S (оно необходимо для работы).
 3. Закройте приложение и снова откройте его.
 4. Нажмите на большую круглую кнопку на главном экране.
