@@ -55,7 +55,7 @@
 
 ### Cпособ № 1, упрощенный
 
-1. Скачайте ZIP-архив: **[rocket_ministry_win_web_install.zip](https://github.com/antorix/Rocket-Ministry/releases/download/Windows/rocket_ministry_win_web_install.zip)**.
+1. Скачайте ZIP-архив: **[rocket_ministry_win_install.zip](https://github.com/antorix/Rocket-Ministry/releases/download/Windows/rocket_ministry_win_install.zip)**.
 2. Перенесите папку *Rocket Ministry* куда-нибудь, например на рабочий стол.
 3. Запустите файл *Установка Rocket Ministry*.
 4. Запустите файл *Rocket Ministry*.
