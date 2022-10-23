@@ -36,6 +36,8 @@
 
 ## Android
 
+![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhq2xigtWkWI_VDD-KjhvbL-dovQpnXdfYypthOYTtc3RUwzgObio9aMfAL6N2DCm3DvXJ0KE9-i0j3F0AjtbhYCR9bVXsAbQ6UyKAdkqqGinKROOH43J2ito2FAgXQjGTYv5WHrNIlptca7p5TV8cCHZyhczDQrzP0x-c2JWlk5h77ke0Ni36UTbOB/s646/RocketMinistry.png)
+
 1. Скачайте и установите apk-файл: **[qpython_3s_v3.0.0+rocket_ministry.apk](https://github.com/antorix/Rocket-Ministry/releases/download/Android/qpython_3s_v3.0.0+rocket_ministry.apk)**.
 2. Запустите установленное приложение QPython 3S (оно необходимо для работы).
 3. Закройте приложение и снова откройте его.
