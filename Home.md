@@ -52,6 +52,8 @@
 
 ## Windows
 
+![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivCUyCU4dcgc8bYengaqIu0jUrJ4skZ6EaNt047JSHEVZFvkv3w0lCbOF-Llz2DDux9rDZVRGJ2rKZQSAzAsXWHHewLYtV103lhK5EpMssuK5Xc2V3W-yxtCVm37BcKDAImBb-xic4ebR5eDEaF2fTPDpfht_p-NbOOPwqcMM1axLl1oDLQTQK-73G/s486/windows.png)
+
 Есть два способа, выберите тот, какой вам больше подходит:
 
 ### Cпособ № 1, упрощенный
@@ -208,6 +210,8 @@
 **‼️ Внимание:** после импорта файла на Android файл **удаляется** из папки загрузок. Это нужно для того, чтобы при повторной загрузке в эту же папку название файла не изменилось, что обычно происходит при перезаписи файла. Если в загрузках будут дубли с разными названиями, это усложнит процесс импорта и потребует ручного переименования файлов.
 
 # Консольный режим
+
+![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjwU5rMu5MGRFPBjN-VGrIQrpJqBBHEBXFj9Meq6S8NxnLvOk-cQ5_PdXh2_JzYzxucLmwXFDlyVhpWmiWTwvFjwx0HHO2JgL7MuU0yXZ8ZluD0uYGztP16mlVjUkXxuWfHzc1ndB6THCbZbKWKhubUbh3JIXIyHmCUeW4quP12qjRfngYvd--MZKjC/s517/console.png)
 
 При запуске программа ищет одну из двух графических библиотек: SL4A (для Android) либо Tkinter (для настольных ОС). Если ни та, ни другая не найдена, программа запускается в консольном режиме без графики. В таком режиме Rocket Ministry способна работать на любых устройствах, платформах и архитектурах, где есть Python со стандартными библиотеками, потребляя абсолютный минимум ресурсов и где-то 300 Кб места на диске, включая базу данных.
 
