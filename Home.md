@@ -249,7 +249,9 @@ APK-файл – это установочный файл для Android, он �
 
 #### После установки открылся QPython, я вижу какие-то значки с английскими подписями, что делать?
 
-Коротко: нажать на большую круглую кнопку вверху экрана и выбрать проект Rocket Ministry. Подробнее смотрите [здесь](https://github.com/antorix/Rocket-Ministry/blob/master/README.md#%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-%D0%B2-qpython).
+Коротко: нажать на большую круглую кнопку вверху экрана и выбрать проект Rocket Ministry. Подробнее смотрите [здесь](https://github.com/antorix/Rocket-Ministry/wiki#что-такое-qpython-и-зачем-он-нужен).
+
+![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiNge46XRhsx2-1vWi85EBFr7V0HuruHZMkTDYuy-f6_V-A90OVgpMMDylzWdLmqmudKCmXhjZCGuvV4CyrnjceFdSjdZUIwjlMLMiqZXR6AuVJOy7p5uh2PeV0P0r_8gEly_4IJZyeB_C0u4EKweQ66elcr5dw8nK8xkYDbV_5fnYqi8idot62rSIk/s536/howtostart.png)
 
 Если у вас нет проекта Rocket Ministry ни на главной кнопке, ни на вкладке *Projects*, нужно перезайти в QPython. Он просто не успел «увидеть» файлы проекта, перезапуск это решает.
 
