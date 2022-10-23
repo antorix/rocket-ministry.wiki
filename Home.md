@@ -85,6 +85,8 @@
 
 ## Linux
 
+![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiQpulCjea0m_QaLtqCMfjd4zFiV1ZRmXlgoYxkOfwWrvfJoUJ_p7Ul2svjkD-3gmiy5XDwaAlG0Ker2zgzECvh5IzGEbajW3bo17l5dmceiFVV5bx05skHah3N5H2c0UURbyzqeV9mjcJH_CEpgBYHxRLRXEj5umvyTJ72BnPfNW5VNGO-73_JpZ0E/s484/Linux.png)
+
 1. Установите Python 3, если не установлен. Вам необходима версия с графическим модулем Tkinter (без нее программа запустится, но в [консольном режиме](https://github.com/antorix/Rocket-Ministry/wiki#консольный-режим)). В Debian/Ubuntu/Mint это осуществляется двумя командами:
 
 `sudo apt-get install python3`
