@@ -215,7 +215,7 @@
 
 # Консольный режим
 
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjwU5rMu5MGRFPBjN-VGrIQrpJqBBHEBXFj9Meq6S8NxnLvOk-cQ5_PdXh2_JzYzxucLmwXFDlyVhpWmiWTwvFjwx0HHO2JgL7MuU0yXZ8ZluD0uYGztP16mlVjUkXxuWfHzc1ndB6THCbZbKWKhubUbh3JIXIyHmCUeW4quP12qjRfngYvd--MZKjC/s517/console.png)
+![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEibS8xxGExyQmwzF_iPIxojdlK46x7kHsAJMtbafAsiyYA6HnYS6pdnb2bGJDJaECH8pWzCwZK-PWaFa4jOJaITe2x1_crYZKiW4mLhIvO7e1WdrZzSQcpK4kl2hRPVGeGi2nFDwBh5RhhjxmQ_FKYSOARMGIttK8R-yZPh2BRyurjFLJSIzLqcUVIc/s475/console.png)
 
 При запуске программа ищет одну из двух графических библиотек: SL4A (для Android) либо Tkinter (для настольных ОС). Если ни та, ни другая не найдена, программа запускается в консольном режиме без графики. В таком режиме Rocket Ministry способна работать на любых устройствах, платформах и архитектурах, где есть Python со стандартными библиотеками, потребляя абсолютный минимум ресурсов и где-то 300 Кб места на диске, включая базу данных.
 
