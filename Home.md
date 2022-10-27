@@ -54,7 +54,7 @@
 
 ## Windows
 
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivCUyCU4dcgc8bYengaqIu0jUrJ4skZ6EaNt047JSHEVZFvkv3w0lCbOF-Llz2DDux9rDZVRGJ2rKZQSAzAsXWHHewLYtV103lhK5EpMssuK5Xc2V3W-yxtCVm37BcKDAImBb-xic4ebR5eDEaF2fTPDpfht_p-NbOOPwqcMM1axLl1oDLQTQK-73G/s486/windows.png)
+![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjaq_xlCroEEKPW8fdXV77x_rH3fxK674jxNlbW5BNGJWKTNi2gtkbI8AnfDjKtogxqlRdVKkKQMbVr6HzwFO9lMULt_RhXL5Ff-YziUfz-RQpcxqNpmGLrcWx1dZRB95HM1fvWuYBC-zqrrIK0u8iYswxduJGAphMw5IQhVnY4JrKvX8dN0OgMHPL-/s486/windows.png)
 
 Есть два способа, выберите тот, какой вам больше подходит:
 
@@ -85,7 +85,7 @@
 
 ## Linux
 
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiQpulCjea0m_QaLtqCMfjd4zFiV1ZRmXlgoYxkOfwWrvfJoUJ_p7Ul2svjkD-3gmiy5XDwaAlG0Ker2zgzECvh5IzGEbajW3bo17l5dmceiFVV5bx05skHah3N5H2c0UURbyzqeV9mjcJH_CEpgBYHxRLRXEj5umvyTJ72BnPfNW5VNGO-73_JpZ0E/s484/Linux.png)
+![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgYNhAYqQqWrQ2crZkRMlf0gC-1IMRvRkhCgutrzNRfcoT4Y4f96aiXlo8icCA-kthgZ_Ie0usAWA-5aBkvBwYZlN20v60fVc0F7WNJ2sjz2GvmY0rMR3I_qrEIGqCj0kKtmeLWaC1Ll6y-DZVMesEeKdlvcYJdGN5PrPS-JF2Yq-8ayX-4AWq4ECio/s496/Linux.png)
 
 1. Установите Python 3, если не установлен. Вам необходима версия с графическим модулем Tkinter (без нее программа запустится, но в [консольном режиме](https://github.com/antorix/Rocket-Ministry/wiki#консольный-режим)). В Debian/Ubuntu/Mint это осуществляется двумя командами:
 
@@ -203,19 +203,21 @@
 
 # Синхронизация данных
 
-Все пользовательские данные Rocket Ministry находятся в файле *data.jsn*. С помощью функций *Файл* → *Экспорт* / *Импорт* этот файл легко пересылать между разными устройствами, например между телефоном и компьютером, и работать на них с одними и теми же данными.
+Все пользовательские данные Rocket Ministry находятся в файле *data.jsn*. С помощью функций *Файл* → *Экспорт* / *Импорт* этот файл легко пересылать между разными устройствами, например между телефоном и компьютером, и работать на них с одними и теми же данными. С компьютера этот файл можно экспортировать в облачный сервис или просто послать самому себе по почте.
 
-Самый быстрый способ организовать синхронизацию состоит в следующем. Для него на обоих устройствах должен быть установлен какой-то облачный сервис, например Google Диск.
+Однако можно организовать более полноценный метод синхронизации между двумя устройствами с помощью облачного сервиса, например Google Диска. Для этого данный сервис должен быть установлен на обоих устройствах, а на компьютере желательно настроить синхронизацию той папки, где находится Rocket Ministry. Так база данных будет постоянно синхронизирована с облаком.
+
+Теперь синхронизация будет выполняться следующим образом:
 
 * **Телефон → компьютер.** Выполните на телефоне экспорт в Google Диск, желательно в то место, которое он предлагает по умолчанию, для скорости. На компьютере выполните импорт этого файла. Готово.
 
-* **Компьютер → телефон.** Для обмена данными в обратном направлении на компьютере поместите папку с программой в ту папку, которая синхронизируется с Google Диском. Теперь база данных будет постоянно синхронизирована с облаком. На телефоне останется лишь скачать этот файл средствами Google Диск (он должен оказаться в папке «Загрузки» устройства) и импортировать его в интерфейсе приложения.
+* **Компьютер → телефон.** Скачайте файл *data.jsn* средствами Google Диск из того местоположения, где он находится на компьютере. На телефоне он появится в папке «Загрузки». Импортируйте этот файл в приложении.
 
 **‼️ Внимание:** после импорта файла на Android файл **удаляется** из папки загрузок. Это нужно для того, чтобы при повторной загрузке в эту же папку название файла не изменилось, что обычно происходит при перезаписи файла. Если в загрузках будут дубли с разными названиями, это усложнит процесс импорта и потребует ручного переименования файлов.
 
 # Консольный режим
 
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEibS8xxGExyQmwzF_iPIxojdlK46x7kHsAJMtbafAsiyYA6HnYS6pdnb2bGJDJaECH8pWzCwZK-PWaFa4jOJaITe2x1_crYZKiW4mLhIvO7e1WdrZzSQcpK4kl2hRPVGeGi2nFDwBh5RhhjxmQ_FKYSOARMGIttK8R-yZPh2BRyurjFLJSIzLqcUVIc/s475/console.png)
+![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg3lnVwK9oPT3gIxSEtSLiqtej3OtjCGwjSEkUQwtFsvLSZX8BaIIEv53NwtifSWEt3RNAErhW92xjKaMvVAyYRcZN3W8ZC2uWXxBVmvn3Q2k0njPGhkEmndLJJ-gdntMIAAYS6ZtXnggV6nBPCI-UteVQkCkdi7JHFc-fuorBDxELFmnePeg_4aL7Y/s579/console.png)
 
 При запуске программа ищет одну из двух графических библиотек: SL4A (для Android) либо Tkinter (для настольных ОС). Если ни та, ни другая не найдена, программа запускается в консольном режиме без графики. В таком режиме Rocket Ministry способна работать на любых устройствах, платформах и архитектурах, где есть Python со стандартными библиотеками, потребляя абсолютный минимум ресурсов и где-то 300 Кб места на диске, включая базу данных.
 
