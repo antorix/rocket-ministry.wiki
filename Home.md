@@ -39,17 +39,17 @@
 
 ![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhq2xigtWkWI_VDD-KjhvbL-dovQpnXdfYypthOYTtc3RUwzgObio9aMfAL6N2DCm3DvXJ0KE9-i0j3F0AjtbhYCR9bVXsAbQ6UyKAdkqqGinKROOH43J2ito2FAgXQjGTYv5WHrNIlptca7p5TV8cCHZyhczDQrzP0x-c2JWlk5h77ke0Ni36UTbOB/s646/RocketMinistry.png)
 
-1. Скачайте и установите apk-файл: **[qpython_3s_v3.0.0+rocket_ministry.apk](https://github.com/antorix/Rocket-Ministry/releases/download/Android/qpython_3s_v3.0.0+rocket_ministry.apk)**.
-2. Запустите установленное приложение QPython 3S (оно необходимо для работы).
+1. Скачайте и установите apk-файл: **[qpython_rm.apk](https://github.com/antorix/Rocket-Ministry/releases/download/Android/qpython_rm.apk)**.
+2. Запустите установленное приложение QPython RM.
 3. Закройте приложение и снова откройте его.
-4. Нажмите на большую круглую кнопку на главном экране.
+4. Нажмите на большую кнопку на главном экране.
 5. Выберите *Run local project* → *Rocket Ministry*.
 
 ### Что такое QPython и зачем он нужен?
 
 Для общего понимания: Rocket Ministry НЕ является нативным приложением Android. Она является Python-скриптом, использующим библиотеку Scripting Layer for Android (SL4A), и для выполнения ей нужен интерпретатор. Таким интерпретатором и является приложение QPython. Rocket Ministry является «проектом» внутри QPython и находится на вкладке *Projects*.
 
-Самый быстрый способ запустить Rocket Ministry – нажать на большую круглую кнопку на главной странице QPython и выбрать нужный проект.
+QPython – это [отдельный проект](https://www.qpython.org/), приложение которого можно скачать в том числе в Play Маркете (правда, в урезанной версии 3L. Более функциональная версия 3S доступна только в виде APK-файла с сайта разработчиков). Но в проекте Rocket Ministry вам предлагается скачать модифицированный файл, в который входит QPython 3S с уже загруженными в него файлами Rocket Ministry, с измененной иконкой, стартовой страницей и названием QPython RM. Такой подход позволяет максимально упростить установку и запуск Rocket Ministry.
 
 **‼️ Внимание:** после установки программы зайдите в настройки QPython → *Default Program* → *Set from projects* и выберите Rocket Ministry как программу по умолчанию. Тогда она будет запускаться в один клик, а не в три.
 
@@ -260,8 +260,6 @@ APK-файл – это установочный файл для Android, он �
 
 Коротко: нажать на большую круглую кнопку вверху экрана и выбрать проект Rocket Ministry. Подробнее смотрите [здесь](https://github.com/antorix/Rocket-Ministry/wiki#что-такое-qpython-и-зачем-он-нужен).
 
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiNge46XRhsx2-1vWi85EBFr7V0HuruHZMkTDYuy-f6_V-A90OVgpMMDylzWdLmqmudKCmXhjZCGuvV4CyrnjceFdSjdZUIwjlMLMiqZXR6AuVJOy7p5uh2PeV0P0r_8gEly_4IJZyeB_C0u4EKweQ66elcr5dw8nK8xkYDbV_5fnYqi8idot62rSIk/s536/howtostart.png)
-
 Если у вас нет проекта Rocket Ministry ни на главной кнопке, ни на вкладке *Projects*, нужно перезайти в QPython. Он просто не успел «увидеть» файлы проекта, перезапуск это решает.
 
 ## Работа в QPython
@@ -273,10 +271,6 @@ APK-файл – это установочный файл для Android, он �
 #### Когда я переключаюсь с Rocket Ministry на другое приложение, а затем нажимаю на иконку QPython, чтобы вернуться, я вижу или черный экран, или главный экран QPython
 
 Перезапустите QPython (выгрузив из памяти и запустив снова), и Rocket Ministry должна «проснуться». Если вы видите черный экран, также помогает кнопка «назад». Если ничего не работает, просто запустите Rocket Ministry повторно. Также можно возвращаться в уже открытую программу не по иконке QPython, а через список открытых приложений – в этом случае она всегда возобновляется корректно.
-
-#### Можно ли установить QPython из Play Маркета?
-
-Да, в Play Маркете доступна версия QPython 3L, а файлы Rocket Ministry можно скачать отдельно и скопировать в папку `qpython/projects3` на вашем устройстве. Но я все же рекомендую версию QPython 3S, потому что она новее и у нее больше возможностей. QPython 3S не распространяется через Play Маркет, но при желании вы можете скачать его с сайта разработчиков. А в проекте Rocket Ministry вам предлагается скачать модифицированный APK-файл QPython 3S, который отличается от официального только одним изменением: в папку проектов добавлена программа Rocket Ministry.
 
 ## Работа в Rocket Ministry
 
