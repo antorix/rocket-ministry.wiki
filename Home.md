@@ -219,15 +219,19 @@ Rocket Ministry – одно из немногих, а возможно, воо�
 
 ![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgCcQIcxcOctA5UkjhFELWojlzxQQGVgjZioCGaQvI6Kh2xknmaGrtSXOT76RRqKNbN7SGMgD8vQN0uQIz9Fos_AGGOB-5aOPhhMLxIRpVDxungmaBo2NKGDRTJGuMIOi_dIrWPqueUnojWgRtMTjmei747Lrth4a-T1_U0k4lJvnKP8Q4MRdYUEiqQ/s427/floors_sample_1.png)
 
-Как видим, подъезд сформировался с 20 квартирами. Это еще не совсем то, что нам нужно. 2 квартиры созданы «про запас», потому что программа не знает, где именно квартир меньше – это знаете только вы. Вам нужно удалить их в нужных местах. Заходим на первый этаж и удаляем две квартиры, два раза нажав на «корзину»:
+Как видим, подъезд сформировался с 20 квартирами. Это еще не совсем то, что нам нужно:
 
 ![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjdqCUffsHFCSx_hLjlm2v8h6TSwWzWAs1O34cGIVxcmbrCd9a3hyqEhlFMtkZQvXtOT9zFFePAl2w3KfBDlY9SENG1pfJnlRz4RI3IZUQkXAV_2Wxm3NoYZckU5jvFnb4GNuzIiqH09HkVG7vv4lfq1nLM4RlECw266iT6XRmJrrtt3-ZOCjiSWXWu/s431/floors_sample_2.png)
+
+2 квартиры созданы «про запас», потому что программа не знает, где именно квартир меньше – это знаете только вы. Вам нужно удалить их в нужных местах. Заходим на первый этаж и удаляем две квартиры, два раза нажав на «корзину»:
+
+![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg7_b4Ailp0FXXLWLMVDCEyA9TKKXpJTq_3UDBAsWpeApRfr_mQmcgLnroM0nvlBNZerhOz5Zgi0NF1abnVK_RJ8vb7rA8XXc1Wt5VOqKCX-1XeOdHTf2cXQ1wvnpNZAkTbYGrqM4RSrlsvSdKpX2XF54vFiox7Mzj23gSIBgxu6B4RkA-5m9VfOIt8/s431/floors_sample_4.png)
 
 Вот теперь все правильно: на первом этаже 3 квартиры вместо 4, а всего в подъезде ровно 18 квартир, что и требовалось:
 
 ![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgHh4sDZXLMVHVnO5q-hWAFUbM_SvA4XTDXJN5O0QEJZICB2h5sRt-RWUPHzFPz6FMn-EQLT0Mqk_MZEkRfGnNiroUCi24BcOle2OFMXnK0PsfM1h5ZIjevgWCIPCNIjMRkrfwS6DJM7Ii3q8Xn48aSXFt-vwgDGW1M22FT_SZcSl35JbuxuVkm4aw6/s431/floors_sample_3.png)
 
-Таким способом можно создавать любые конфигурации подъезда.
+Таким способом можно создавать любые конфигурации подъезда всего в несколько кликов.
 
 **Ограничения поэтажной разбивки**. Учтите, что в поэтажном режиме нельзя создавать и удалять квартиры. В нем можно только уменьшать количество квартир на выбранных этажах (при этом производится пересчет номеров), а также восстанавливать квартиры, удаленные ранее. В вышеприведенном примере можно вернуть две удаленные квартиры обратно, и тогда в подъезде снова станет 20 квартир. В окне добавления квартир программа сама подсказывает, какие номера можно вернуть. Создать другие номера нельзя. Если вам нужно удалить конкретную квартиру или добавить новые номера, необходимо отключить поэтажную раскладку и затем снова включить. При этом нестандартные этажи будут сброшены, и их нужно будет создать заново.
 
