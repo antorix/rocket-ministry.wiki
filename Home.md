@@ -239,6 +239,14 @@ Rocket Ministry – одно из немногих, а возможно, воо�
 
 С телефона с помощью экспорта можно экспортировать данные в облачный сервис или просто послать самому себе по почте. С компьютера экспорт позволяет скопировать файл в указанное место на диске.
 
+![Импорт и экспорт на Android](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi2u2xK-wWhsPPjn4JHk9WH8A-w2huQqI4z0uLMsHNj5oAER8rE14PUFDqbnVZ3UDDa9eAy8I0yuy0fN8ozwY-uNsIHNV0Kb629tGzsMhA_IlHfiA-x8xf3NELZqv5d3HrgZZslCfa0EdWSCxjd9Sq2sbOs5cLNH2pkdVFLM0-AJaZygm483xFu-rDU/s363/import-export-android.png)
+
+*Импорт и экспорт на Android*
+
+![Импорт и экспорт на Windows/Linux](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj0_Cdp5yakFAEUe8tfrKkHUbOOi_QWQfb-qf-GKIQRz5mqOsr7QoGSP_HwfIiMA2pUZSqDfHx09n2AkpF7YX4S8WQup9dMeUL7FjXJdRfyc0S9R_-vzuQhGr6crlJmJlGWheR5YGpY5yXTd-Es9sfLxawsp4Oe8etq-AFcSMg8B0shPbyl41LKL-EA/s229/import-export-windows.png)
+
+*Импорт и экспорт на Windows/Linux*
+
 Однако можно уменьшить количество ручных операций и организовать более полноценный метод синхронизации между двумя устройствами с помощью облачного сервиса, например Google Диска. Для этого данный сервис должен быть установлен на обоих устройствах, а на компьютере желательно настроить синхронизацию той папки, где находится Rocket Ministry. Так база данных будет постоянно синхронизирована с облаком.
 
 Теперь синхронизация будет выполняться следующим образом:
