@@ -57,7 +57,7 @@ QPython – это [отдельная разработка](https://www.qpython
 
 ## Windows
 
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjaq_xlCroEEKPW8fdXV77x_rH3fxK674jxNlbW5BNGJWKTNi2gtkbI8AnfDjKtogxqlRdVKkKQMbVr6HzwFO9lMULt_RhXL5Ff-YziUfz-RQpcxqNpmGLrcWx1dZRB95HM1fvWuYBC-zqrrIK0u8iYswxduJGAphMw5IQhVnY4JrKvX8dN0OgMHPL-/s486/windows.png)
+![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgaijxRPt5-kv34p9dqQ4XjTOej-A1vLVRZegioJ7EirwOy6oj3VUeMI5zGdRYVLmGVL-shTQkAq6hOteR4Rf6s8_IqZtBPCskLKJTKCwRjO_vVmKnQ3FsUriVOxIbP8d_MbybLDtmk2B_Dbczal-pYbB39HplUb9JI2u7Ccu7oiB_a-pBrK2Z6w23Z/s552/windows.png)
 
 Есть два способа, выберите тот, какой вам больше подходит:
 
@@ -87,8 +87,6 @@ QPython – это [отдельная разработка](https://www.qpython
 Если по-прежнему не удается решить проблемы, [пишите мне по почте или в Telegram](https://github.com/antorix/Rocket-Ministry/blob/master/README.md#обратная-связь), я оперативно отвечаю.
 
 ## Linux
-
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgYNhAYqQqWrQ2crZkRMlf0gC-1IMRvRkhCgutrzNRfcoT4Y4f96aiXlo8icCA-kthgZ_Ie0usAWA-5aBkvBwYZlN20v60fVc0F7WNJ2sjz2GvmY0rMR3I_qrEIGqCj0kKtmeLWaC1Ll6y-DZVMesEeKdlvcYJdGN5PrPS-JF2Yq-8ayX-4AWq4ECio/s496/Linux.png)
 
 1. Установите Python 3, если не установлен. Вам необходима версия с графическим модулем Tkinter (без нее программа запустится, но в [консольном режиме](https://github.com/antorix/Rocket-Ministry/wiki#консольный-режим)). В Debian/Ubuntu/Mint это осуществляется двумя командами:
 
