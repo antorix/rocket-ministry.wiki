@@ -37,7 +37,7 @@
 
 ## Android
 
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh_Fy4q9ii-AB1ia-pydB8e54AnawvNiAJ4TRo2ztLzsoJytDYKKbLd9Coy3B6yF66_SMsygQirjFaHRePgnTs_aRkIm98892EzmpUyk14Xy1bfgQ3gckjx8bd7KOS9nxrxq-jIa8lQgA9xK-J6oRDPNWNMFB6K7OCBGMG2TMcnWZ-yyWl-Yz2MtxWU/s1443/android-main-page.png)
+![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj2MiPLR28PMOfQP2J9vS8Bg-9AUZyCjv4veF01GZSbcXieKQbcZbshcdYrOo3Z2Y1ur05Roh3H32XAV7VshBqiVumjOutH8poTXEctkflshsAwH1lIDCBCOBWuOrte6mLbI7BinPQQ80EB64YehgEqylPA1wnZW97KpOReuc2lCQRdUaqNSXGUGH9V/s679/android-main-page_resized.png)
 
 1. Скачайте и установите apk-файл: **[qpython_rm.apk](https://github.com/antorix/Rocket-Ministry/releases/download/Android/qpython_rm.apk)**.
 2. Запустите установленное приложение QPython RM.
