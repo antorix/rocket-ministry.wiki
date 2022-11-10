@@ -57,7 +57,7 @@ QPython – это [отдельная разработка](https://www.qpython
 
 ## Windows
 
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgaijxRPt5-kv34p9dqQ4XjTOej-A1vLVRZegioJ7EirwOy6oj3VUeMI5zGdRYVLmGVL-shTQkAq6hOteR4Rf6s8_IqZtBPCskLKJTKCwRjO_vVmKnQ3FsUriVOxIbP8d_MbybLDtmk2B_Dbczal-pYbB39HplUb9JI2u7Ccu7oiB_a-pBrK2Z6w23Z/s552/windows.png)
+![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjCQMj4tXsCXQukZKvU7wzWTVL1OmUprgk6VUnPXqrclR1_VenSC5iK2xFGhnTMsTeXItcsLQB-6y_yJ_qmPoHs_DR_ybSf_cucVHsg-nNaT6oN8x83u3X91Qw430VZHQkId3ZVl_SOmCY_V8oEfnGjmWmtNKo5hvIDfqkg87mISSJc45CFpECn5VVf/s652/windows.png)
 
 Есть два способа, выберите тот, какой вам больше подходит:
 
