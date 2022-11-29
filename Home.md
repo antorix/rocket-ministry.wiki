@@ -18,8 +18,8 @@
 
 ## Android
 
-1. Скачайте и установите apk-файл: **[qpython_rm.apk](https://github.com/antorix/Rocket-Ministry/releases/download/Android/qpython_rm.apk)**.
-2. Дайте разрешение на «установку из неизвестных источников».
+1. Скачайте и установите apk-файл: **[rocketministry.apk](https://github.com/antorix/Rocket-Ministry/releases/download/v2/rocketministry.apk)**.
+2. Дайте разрешение на «установку из неизвестных источников», иначе файл не установится.
 
 ## Windows
 
