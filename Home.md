@@ -95,7 +95,3 @@
 Если ничто в данной документации не помогло в решении вашей проблемы или вопроса, пишите по электронной почте [antorix@gmail.com](mailto:antorix@gmail.com) или в Telegram [t.me/rocketminister](https://t.me/rocketminister). Ценители GitHub могут создать issue.
 
 Официальный Telegram-канал проекта: [t.me/rocketministry](https://t.me/rocketministry).
-
-# Политика конфиденциальности
-
-См. [здесь](https://github.com/antorix/Rocket-Ministry/wiki/Политика-конфиденциальности).
