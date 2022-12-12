@@ -60,6 +60,9 @@
 
 ## Windows
 
+![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKJaMsifDtSzEa7hWivgc-vACmVd37lX2RlN9r0EwOLWZvnGCxMm8-ESnqnqgbujnykbf_mzzv4wwJE-Fdm2ol7gE6SAeVIrcZxZ3Aeuw_lSaWe_9tyI257XEBvOfLk3U6Q4A5loplimSeQ9UfYIdsKVs4BqtExfS4FuESzGEIX5xdn3FmCNqu0nQKpg/s800/rm-win.jpg)
+*Настольная версия Rocket Ministry выглядит практически идентично мобильной благодаря платформе Kivy*
+
 Есть два способа, выберите тот, какой вам больше подходит:
 
 ### Cпособ № 1, упрощенный
