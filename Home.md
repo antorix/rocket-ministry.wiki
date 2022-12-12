@@ -171,7 +171,7 @@
 
 * **На устройстве 1** нажмите *Настройки* – *Данные* – *Экспорт*. Выберите Google Диск. Теперь там будет находиться файл под названием «Данные Rocket Ministry» с указанием даты и времени.
 
-* **На устройстве 2** откройте этот файл в Google Диске, выделите весь текст (*Выделить все*), скопируйте его (*Копировать*), и затем в Rocket Ministry выберите *Настройки* – *Данные* – *Импорт*. Всё, данные перенеслись.
+* **На устройстве 2** откройте этот файл в Google Диске; выделите любую часть текста и нажмите *Выбрать все*; затем *Копировать*; затем в Rocket Ministry нажмите *Настройки* – *Данные* – *Импорт*. Всё, данные перенеслись.
 
 ![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjK0oQpnU3URlO0fQGu0eazVztOsEUf9uL5H-IdbmCM6ufai4CGdC54b3S48GOlt802yjQtmSie7jtOgUwkmO83WkX4_R7LelFjpdVnhKqVq5hWs_9X1hjE1eMotOk3Dtjvh_pe01rivZbvh5HEqO15t4L9g7xJKhDdxobJVUHfAhYeYvDramfuIVom6Q/s650/gdrive-copy-paste.png)
 
