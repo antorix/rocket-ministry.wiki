@@ -56,7 +56,7 @@
 
 ## Windows
 
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKJaMsifDtSzEa7hWivgc-vACmVd37lX2RlN9r0EwOLWZvnGCxMm8-ESnqnqgbujnykbf_mzzv4wwJE-Fdm2ol7gE6SAeVIrcZxZ3Aeuw_lSaWe_9tyI257XEBvOfLk3U6Q4A5loplimSeQ9UfYIdsKVs4BqtExfS4FuESzGEIX5xdn3FmCNqu0nQKpg/s800/rm-win.jpg)
+![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimpK28QJhqqINXMqhl2WcSegPrviyABlDlxXk-kH2XW-UMVW2JVQ9Gc2Ljkdt9T4C0Uhbe7Bxk2wZWNA4zG3pwjU9ATWQD-GXwkZDaEwzpTxCTwWT-n_aA3yEsA4M8EXeGTNqYVL9NZQeWVj2Ht0-TQWyexWZs_6ApV8XB7_9SZ5SXsZn7sp0lE0Gz6A/s772/rm-win.png)
 
 *Настольная версия Rocket Ministry выглядит практически идентично мобильной благодаря платформе Kivy*
 
@@ -141,7 +141,7 @@
 
 **Пример**. У вас 5-этажный подъезд, где на первом этаже только 2 квартиры, а на остальных – 4, итого 18 (а не 20, как было бы при равномерном распределении). Создаем подъезд и указываем диапазон: 1–18 квартир, 5 этажей. Программа создает две «лишние» квартиры 19 и 20, потому что она не «знает», где именно их нужно убрать. Поэтому вы два раза нажимаете «Уменьшить этаж» на первом этаже. Теперь там осталось всего 2 квартиры. Номера пересчитаются, а посещенные квартиры просто сдвинутся вперед. Всё, подъезд выглядит так, как нужно:
 
-![](https://play-lh.googleusercontent.com/DozE8RBFjT-dLqkz8iXqotwuD8p-uMZDIZx9PZlEVkSiKleTGiAiFWVe8hDV92Kw9w)
+![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimpK28QJhqqINXMqhl2WcSegPrviyABlDlxXk-kH2XW-UMVW2JVQ9Gc2Ljkdt9T4C0Uhbe7Bxk2wZWNA4zG3pwjU9ATWQD-GXwkZDaEwzpTxCTwWT-n_aA3yEsA4M8EXeGTNqYVL9NZQeWVj2Ht0-TQWyexWZs_6ApV8XB7_9SZ5SXsZn7sp0lE0Gz6A/s772/rm-win.png)
 
 Такой алгоритм позволяет создавать совершенно произвольное количество квартир на этаж, и Rocket Ministry – единственное приложение для служения, где это делается так быстро и удобно. При создании подъезда программа просто создает «лишние» квартиры, а вы затем удаляете их на тех этажах, где их фактически нет. Даже если на одном этаже квартир не меньше, а больше, чем на остальных, алгоритм такой же, просто нужно удалить по лишней квартире на всех этажах, кроме одного.
 
