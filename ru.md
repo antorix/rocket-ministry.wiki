@@ -117,7 +117,10 @@
 
 3. Выберите *Настроить доступ* → *Изменить* → *Ограниченный доступ* → *Доступно тем, у кого есть ссылка*.
 
-4. Нажмите на значок в форме скрепки:![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjqj3wgyS6xVymIUsbtsTavB6Sapcgm0Ul7lQcI17GJADgozWyUxT1ncVQsZTPr7RBdcYE5La9uc1B3CwaVe4V1KFTSJCM5c2fYgCLCsm8ABH4F_CwkE3m3llLtbQC0NtIYsHFsNRXvdy957U0wBC4lxnwWacuZmuPhf0MqJmRtj-9RLmoyxdX9YJzibA/s418/share_access.png)
+4. Нажмите на значок в форме скрепки:
+
+![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjqj3wgyS6xVymIUsbtsTavB6Sapcgm0Ul7lQcI17GJADgozWyUxT1ncVQsZTPr7RBdcYE5La9uc1B3CwaVe4V1KFTSJCM5c2fYgCLCsm8ABH4F_CwkE3m3llLtbQC0NtIYsHFsNRXvdy957U0wBC4lxnwWacuZmuPhf0MqJmRtj-9RLmoyxdX9YJzibA/s418/share_access.png)
+
 (Убедитесь, что ниже есть надпись «Просматривать могут все в интернете, у кого есть эта ссылка».)
 
 5. Нажмите на кнопку *Импорт* в Rocket Ministry.
