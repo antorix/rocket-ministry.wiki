@@ -54,8 +54,6 @@ Download from the Google Play Store: **[play.google.com/store/apps/details?id=or
 
 ## Windows
 
-*The desktop version of Rocket Ministry looks almost identical to the mobile version thanks to the Kivy platform*
-
 There are two method to install, choose the one that suits you best:
 
 ### Method number 1, simplified
@@ -103,10 +101,13 @@ To import (on the same or another device):
 
 1. Open Google Drive and click on the data file you want to upload (by default it is named *Rocket Ministry Data*).
 
-3. Select *Set up access* → *Edit* → *Restricted access* → *Available to those with the link*.
+3. Click *Manage access* → *Change* → *Restricted* → *Anyone with the link*.
 
+4. Click on the paperclip icon:
 
-(Make sure it says "Anyone on the internet who has this link can view it" below.)
+![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhGnN6HqYkAXPDYUspxZStF1A5zRaR1Uj6TWXFmB7-fk7hoqZ9oynlbV2wIbAqW1WF2aaR0MrJ05la1YbxfrK0FI6kXsjVaEWmQ00SSi_3cf5wX9VgnEyFeONrwp-_7PguPGKvnY9vFWRE-vLL2VRs_DRAu83bOuEUls981xXtrAKJJhvNnavV8b5UQsA/s504/google-drive-share.png)
+
+(Make sure it says "Anyone on the internet with this link can view" below.)
 
 5. Click on the *Import* button in Rocket Ministry.
 
