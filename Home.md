@@ -1,4 +1,4 @@
-# App Features
+# Features
 
 ✅ Track date and time of visits, placements, videos, return visits, and service time automatically.
 
@@ -115,7 +115,7 @@ The data will be downloaded from the link copied to the clipboard. Similarly, yo
 
 In this way, you can easily create backups for yourself, transfer them to other devices, and synchronize data between your phone and computer.
 
-# Frequently Asked Questions
+# FAQ
 
 ## What does the dark gray color of the apartment mean and how do I set it?
 
@@ -141,7 +141,7 @@ This is the work progress indicator. It represents the percentage of apartments 
 
 Open *Settings* – *Data* and click *Recover*. This way you can restore the backup copy that the program creates automatically.
 
-# Feedback
+# Support
 
 If nothing in this documentation solves your problem or question, support is available in one of two ways:
 
