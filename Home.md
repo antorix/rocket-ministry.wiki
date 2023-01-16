@@ -14,7 +14,7 @@
 
 ✅ Search and sort territories, apartments, and contacts.
 
-✅ Displaying the work progress of territories in percent.
+✅ Indication of work progress of territories in percent.
 
 ✅ Indication of overdue territories.
 
@@ -48,11 +48,11 @@
 
 # Installation and Settings
 
-##Android
+## Android
 
 Download from the Google Play Store: **[https://play.google.com/store/apps/details?id=org.rocketministry](https://play.google.com/store/apps/details?id= org.rocketministry)**.
 
-##Windows
+## Windows
 
 *The desktop version of Rocket Ministry looks almost identical to the mobile version thanks to the Kivy platform*
 
