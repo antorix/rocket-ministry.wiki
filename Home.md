@@ -50,7 +50,7 @@
 
 ## Android
 
-Download from the Google Play Store: **[https://play.google.com/store/apps/details?id=org.rocketministry](https://play.google.com/store/apps/details?id= org.rocketministry)**.
+Download from the Google Play Store: **[play.google.com/store/apps/details?id=org.rocketministry](https://play.google.com/store/apps/details?id=org.rocketministry)**.
 
 ## Windows
 
