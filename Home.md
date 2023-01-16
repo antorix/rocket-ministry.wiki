@@ -1,232 +1,151 @@
-*Документация по Rocket Ministry*
+# App Features
 
-# Возможности приложения
+✅ Track date and time of visits, placements, videos, return visits, and service time automatically.
 
-✅ Автоматическая простановка даты и времени посещений, оставленных публикаций и видео, повторных посещений, времени служения.
+✅ Emphasis on the speed of work: entering "not interested" and "not at home" with two clicks, very fast entering of the first visit on one page, all operations are performed in a minimum number of clicks.
 
-✅ Акцент на скорость работы: ввод «отказа» и «нет дома» двумя кликами, очень быстрое оформление первого посещения на одной странице, все операции выполняются за минимальное количество кликов.
+✅ Full contact book: all interested persons from all territories in one place sorted by name, address, phone, or note.
 
-✅ Полноценная контактная книга: все интересующиеся со всех участков в одном месте с сортировкой по имени, адресу, телефону и статусу.
+✅ Call contacts directly from the app.
 
-✅ Звонки контактам прямо из приложения.
+✅ Two types of territories: standard and condominium.
 
-✅ Два типа участков: обычный и многоквартирный дом.
+✅ Visualization and scaling of the apartment block with setting any number of apartments on one floor.
 
-✅ Визуализация и масштабирование подъезда с этажами и любым количеством квартир на этаже.
+✅ Search and sort territories, apartments, and contacts.
 
-✅ Добавление квартир с помощью списка номеров через запятую.
+✅ Displaying the work progress of territories in percent.
 
-✅ Поиск и сортировка участков, квартир и контактов.
+✅ Indication of overdue territories.
 
-✅ Отображение уровня обработки участков в процентах.
+✅ Turn in your monthly report right from the application via messengers.
 
-✅ Индикация просроченных участков.
+✅ Reminder to submit a report at the end of the month.
 
-✅ Отправка отчета из приложения в мессенджеры.
+✅ Transferring extra minutes of the report to the next month.
 
-✅ Напоминание сдать отчет в конце месяца.
+✅ Navigate to any territory and contact.
 
-✅ Перенос лишних минут отчета на следующий месяц.
+✅ Six apartment/contact status colors, "not interested" color may be changed.
 
-✅ Построение навигации до участка.
+✅ For pioneers: monthly and yearly statistics with indication of hours behind/ahead of norm, hourly credit.
 
-✅ Шесть цветов статусов квартир/контактов, выбор цвета отказа.
+✅ Versions for Android, Windows and Linux: see the official website of the project.
 
-✅ Для пионеров: подсчет запаса или отставания от месячной нормы; аналитика служебного года с годовым запасом/отставанием; кредит часов.
+✅ English and Russian languages supported.
 
-✅ Версии для Android, Windows и Linux – см. официальный сайт проекта.
+✅ Option for quick entering of phone numbers with one click.
 
-✅ Оптимизация служения на компьютере с быстрым вводом телефона.
+✅ Every report update is logged with a date and time stamp.
 
-✅ Журналирование каждого обновления отчета с меткой даты и времени.
+✅ Data backup in a simple text file.
 
-✅ Резервирование данных в простом текстовом файле.
+✅ Synchronization of data between devices via Google Drive.
 
-✅ Синхронизация данных между устройствами через Google Диск.
+✅ High security: the app does not require access to the device's memory; instant wipe of all data; no religious terminology in the program; open source on GitHub.
 
-✅ Защищенность: программа не требует доступа к памяти устройства; возможность мгновенного удаления всех данных; открытый исходный код на GitHub.
+✅ 4 interface themes.
 
-✅ 4 темы интерфейса: три светлых и одна темная.
+# Installation and Settings
 
-# Установка и настройки
+##Android
 
-## Android
+Download from the Google Play Store: **[https://play.google.com/store/apps/details?id=org.rocketministry](https://play.google.com/store/apps/details?id= org.rocketministry)**.
 
-Программа доступна в Play Маркете: **[https://play.google.com/store/apps/details?id=org.rocketministry](https://play.google.com/store/apps/details?id=org.rocketministry)**.
+##Windows
 
-## Windows
+*The desktop version of Rocket Ministry looks almost identical to the mobile version thanks to the Kivy platform*
 
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimpK28QJhqqINXMqhl2WcSegPrviyABlDlxXk-kH2XW-UMVW2JVQ9Gc2Ljkdt9T4C0Uhbe7Bxk2wZWNA4zG3pwjU9ATWQD-GXwkZDaEwzpTxCTwWT-n_aA3yEsA4M8EXeGTNqYVL9NZQeWVj2Ht0-TQWyexWZs_6ApV8XB7_9SZ5SXsZn7sp0lE0Gz6A/s772/rm-win.png)
+There are two method to install, choose the one that suits you best:
 
-*Настольная версия Rocket Ministry выглядит практически идентично мобильной благодаря платформе Kivy*
+### Method number 1, simplified
 
-Есть два способа, выберите тот, какой вам больше подходит:
+1. Download the ZIP archive: **[rocket_ministry_win_install.zip](https://github.com/antorix/Rocket-Ministry/releases/download/Windows/rocket_ministry_win_install.zip)**.
+2. Move the *Rocket Ministry* folder somewhere, for example desktop.
+3. Run the file * Install Rocket Ministry *.
+4. Run the file *Rocket Ministry*.
 
-### Cпособ № 1, упрощенный
+### Method number 2, classic
 
-1. Скачайте ZIP-архив: **[rocket_ministry_win_install.zip](https://github.com/antorix/Rocket-Ministry/releases/download/Windows/rocket_ministry_win_install.zip)**.
-2. Перенесите папку *Rocket Ministry* куда-нибудь, например на рабочий стол.
-3. Запустите файл *Установка Rocket Ministry*.
-4. Запустите файл *Rocket Ministry*.
-
-### Способ № 2, классический
-
-1. Установите Python с официального сайта ([прямая ссылка](https://www.python.org/ftp/python/3.10.8/python-3.10.8-amd64.exe)). Используйте рекомендуемые настройки установки («Install Now»).
-2. Скачайте и запустите веб-установщик **[rm_install.py](https://github.com/antorix/Rocket-Ministry/releases/download/Python/rm_install.py)** и следуйте его подсказкам.
-3. Запустите программу с помощью иконки на рабочем столе.
-
-### Возможные проблемы при установке на Windows
-
-Несколько советов и технических деталей на случай, если оба вышеописанных способа ни к чему не привели. Убедитесь, что перед запуском установки папка *Rocket Ministry* распакована и помещена в место, где вам будет удобно ее держать. Лучше всего – рабочий стол или документы. Не запускайте установку внутри архива, что может не сработать. Даже если это сработает, программа попадет во временную папку (обычно это `AppData\Local\Temp\_tc\`), где вам будет сложно ее найти.
-
-Затем убедитесь, что в системе установлен Python. Это можно увидеть по наличию его иконок в списке программ (*Python 3.10*, *IDLE* и др.). Если Python установлен, то простой клик по файлу *Rocket Ministry.py* обязательно приведет к старту приложения. Это произойдет или сразу, или спустя несколько секунд, если нужно докачать файлы программы. Файл *Rocket Ministry.py* определяет, есть ли файлы программы в наличии, и если нет, скачивает установщик для их докачки (нужна связь с Интернетом), а затем запускает приложение. Если ничего не нужно скачивать, он просто запускает приложение.
-
-Перед первым запуском программы автоматически создаются две иконки: на рабочем столе и в списке программ. В дальнейшем Rocket Ministry можно запускать по любой из этих иконок.
-
-Если вы решили перенести папку *Rocket Ministry* в другое место, запустите файл *create_shortcuts.vbs*, чтобы пересоздать иконки на рабочем столе и в списке программ.
+1. Install Python from the official website ([direct link](https://www.python.org/ftp/python/3.10.8/python-3.10.8-amd64.exe)). Use the recommended installation settings (“Install Now”).
+2. Download and run the web installer **[rm_install.py](https://github.com/antorix/Rocket-Ministry/releases/download/Python/rm_install.py)** and follow its prompts.
+3. Launch the program using the desktop icon.
 
 ## Linux
 
-1. Установите Python 3, если не установлен. В Debian/Ubuntu/Mint это осуществляется двумя командами:
+1. Install Python 3 if not installed. On Debian/Ubuntu/Mint, this is done with two commands:
 
 `sudo apt-get install python3`
 
 `sudo apt-get install python3-tk`
 
-2. Скачайте и запустите веб-установщик **[rm_install.py](https://github.com/antorix/Rocket-Ministry/releases/download/Python/rm_install.py)** и следуйте его подсказкам. В выбранном вами месте появится папка с файлами Rocket Ministry.
+2. Download and run the web installer **[rm_install.py](https://github.com/antorix/Rocket-Ministry/releases/download/Python/rm_install.py)** and follow its prompts. A folder containing the Rocket Ministry files will appear in the location you selected.
 
-3. Откройте терминал в папке приложения и введите:
+3. Open a terminal in the application folder and type:
 
 `python3 main.py`
 
-Также можно назначить python3 на запуск файлов типа .py и создать иконку на рабочем столе для быстрого запуска.
+You can also assign python3 to launch `.py` files and create a desktop icon for quick launch.
 
-# Некоторые аспекты работы
+## Condominiums
 
-Далее описываются некоторые особенности программы, знание которых позволит вам работать более эффективно.
+In Rocket Ministry, you can create two types of territories: a condominium and a regular territory. The difference is that a condominium has per-floor "grid" visualisation of apartment blocks, but apartment numbers require only numerical values. Also, in a condominium, you cannot rename or delete an apartment or create a new one. If you need to change anything in apartment numbers, set the apartment range and/or number of floors again on the "Apartments" screen.
 
-## Цветовые статусы
+The application also allows you to make any number of apartments on any floor. To do this, go to the details of the apartment and click on the "Shrink floor" button. As a result, the number of apartments on this floor will decrease by 1, and the numbers in the entire block will be recalculated. The floors get shrunk from left to right. However, the numbers of visited apartments and all their content remain unchanged, they are only shifted. But if the last apartment of the block has any content, then it will not be possible to shrink floors anymore (because otherwise this apartment will disappear). But this only means that there are exactly as many apartments in the block as you requested.
 
-Каждой квартире или контакту можно присвоить один из шести цветов. Только два из них имеют определенное функциональное значение:
-
-🟩 – квартиры зеленого цвета будут показаны на списке участков как количество интересующихся. Используйте этот цвет для тех, кто проявил интерес.
-
-🟦 – синий цвет (можно изменить в настройках) позволяет быстро назначить отказ одним кликом по непосещенной квартире. Также любой клик по синему квадратику внутри квартиры приведет к постановке записи «отказ» (если это поведение не отключить в настройках). Жильцы с синим статусом никогда не будут отображаться в разделе *Контакты*.
-
-Технически существует еще один цвет, который нельзя присвоить явно:
-
-⬛️ – темно-серый цвет получит квартира, в которой есть записи, но пользователь не присвоил ей никакой цвет. Это как бы неопределенный статус. Такой цвет образуется в том числе кликом по кнопке «Нет дома».
-
-Все остальные цвета отличаются друг от друга только визуально и не влияют ни на какие функции. Но красный удобно использовать для агрессивных жильцов.
-
-> Цвет отказа можно изменить в настройках: синий, красный или коричневый.
-
-## Контакты
-
-Люди, которых вы видите в разделе *Контакты*, делятся на два типа:
-
-**Контакты, привязанные к участкам**. По сути, это жильцы на ваших участках. Они автоматически появляются в списке контактов, если у них указано имя (или описание) и они не в статусе «отказ» (синий цвет). Открывая такой контакт, вы фактически напрямую входите в квартиру, минуя выбор участка и подъезда. У таких контактов нельзя изменить адрес, потому что адрес привязан к их участку. Удаление контакта, привязанного к многоквартирному дому, приведет к очистке его квартиры, но сама квартира сохранится.
-
-**Отдельные контакты**. Кроме жильцов участков, вы можете создать новый контакт и самостоятельно. Он станет отдельным, или свободным, не привязанным ни к какому участку. У таких контактов можно свободно редактировать адрес. Их удаление приводит к полному удалению контакта.
-
-Обратите внимание, что если вы удаляете участок, все его жильцы кроме тех, кто в статусе «отказ» 🟦 и «неопределенный» ⬛️, преобразуются в отдельные контакты и таким образом сохраняются даже после удаления участка. Это позволяет не переживать, что интересующиеся или изучающие пропадут после сдачи участка.
-
-## Многоквартирные дома
-
-В Rocket Ministry можно создавать участки двух типов: многоквартирный дом и обычный. Они отличаются друг от друга тем, что в многоквартирном доме можно включить вид подъезда с разбивкой на этажи, а в нумерации квартир допустимы только числа. Также в многоквартирном доме нельзя переименовать или удалить квартиру или создать новую. Если вам нужно поменять что-то в номерах квартир, задайте диапазон квартир и (или) число этажей заново на экране «Квартиры».
-
-Также приложение позволяет делать любое количество квартир на любом этаже. Для этого зайдите в детали квартиры и нажмите на кнопку «Уменьшить этаж». В результате на данном этаже количество квартир уменьшится на 1 и произойдет пересчет номеров во всем подъезде. Этаж сжимается слева направо. При этом номера уже посещенных квартир и все записи в них сохраняются неизменными. Но если последняя квартира подъезда имеет любое содержимое, то больше в этом подъезде уменьшить этажи не получится (потому что иначе эта квартира исчезнет). Но это лишь означает, что в подъезде стало ровно столько квартир, сколько вы запрашивали.
-
-**Пример**. У вас 5-этажный подъезд, где на первом этаже только 2 квартиры, а на остальных – 4, итого 18 (а не 20, как было бы при равномерном распределении). Создаем подъезд и указываем диапазон: 1–18 квартир, 5 этажей. Программа создает две «лишние» квартиры 19 и 20, потому что она не «знает», где именно их нужно убрать. Поэтому вы два раза нажимаете «Уменьшить этаж» на первом этаже. Теперь там осталось всего 2 квартиры. Номера пересчитаются, а посещенные квартиры просто сдвинутся вперед. Всё, подъезд выглядит так, как нужно:
-
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimpK28QJhqqINXMqhl2WcSegPrviyABlDlxXk-kH2XW-UMVW2JVQ9Gc2Ljkdt9T4C0Uhbe7Bxk2wZWNA4zG3pwjU9ATWQD-GXwkZDaEwzpTxCTwWT-n_aA3yEsA4M8EXeGTNqYVL9NZQeWVj2Ht0-TQWyexWZs_6ApV8XB7_9SZ5SXsZn7sp0lE0Gz6A/s772/rm-win.png)
-
-Такой алгоритм позволяет создавать совершенно произвольное количество квартир на этаж, и Rocket Ministry – единственное приложение для служения, где это делается так быстро и удобно. При создании подъезда программа просто создает «лишние» квартиры, а вы затем удаляете их на тех этажах, где их фактически нет. Даже если на одном этаже квартир не меньше, а больше, чем на остальных, алгоритм такой же, просто нужно удалить по лишней квартире на всех этажах, кроме одного.
-
-## Норма часов и подсчет запаса/отставания
-
-Если у вас есть норма часов, не забудьте ввести ее в настройках. Тогда программа будет показывать вам показатель запаса или отставания на каждый день. Он указывается в заголовке раздела отчета в таком виде:
-
-**Отчет (+1:20)**
-
-Это означает, что на сегодняшний день вы слегка обгоняете норму на 1 час 20 минут. Но уже завтра эта цифра уйдет в минус, если вы не послужите до конца дня. Приложение даже знает, сколько дней в месяце. Если в последний день месяца это значение будет неотрицательным, значит, вы выполнили норму.
-
-Однако в программе отображаются два вида запаса/отставания. На вкладке «Служебный год» раздела отчетов можно увидеть не месячный, а годовой запас исходя из количества введенных месяцев. Это запас по отношению к годовой норме. Причем здесь можно вводить любые цифры в любые месяцы, даже не наступившие, и таким образом делать прогнозы на будущее.
-
-## Просроченные участки
-
-Если участок у вас на руках больше 4 месяцев, программа начнет показывать рядом с ним желтый восклицательный знак:
-
-**⚠️ ПУШКИНА 10 (01.03) 50%**
-
-Дата взятия участка показана справа от его названия. При необходимости эту дату можно изменить в параметрах участка.
-
-## Уровень обработки участка
-
-В примере участка Пушкина 10 выше самая правая цифра (50%) обозначает уровень его обработки в процентах. Эта цифра представляет собой процентное отношение всех квартир с любым из [шести цветовых статусов](https://github.com/antorix/Rocket-Ministry/wiki/Home/_edit#цветовые-статусы) от общего числа квартир на участке. В данном примере мы посетили ровно половину квартир участка.
-
-# Cинхронизация и резервирование данных
+This algorithm allows you to create a completely arbitrary number of apartments per floor, and Rocket Ministry is the only ministry application where this is done quickly and conveniently. When creating an entrance, the program simply creates "extra" apartments, and then you delete them on those floors where they actually do not exist.
 
 # Data Synchronization and Backup
 
-В Rocket Ministry реализован перенос данных без загрузки на устройство – с помощью Google Диска. При экспорте данных укажите Google Диск, и ваши данные будут загружены в облако.
+Rocket Ministry implements data transfer without downloading to the device - using only Google Drive. When exporting data, specify Google Drive, and your data will be uploaded to the cloud.
 
-Далее, чтобы выполнить импорт на этом же или другом устройстве:
+To import (on the same or another device):
 
-**1.** Откройте Google Диск и кликните по файлу данных, который хотите загрузить (по умолчанию он называется  *Данные Rocket Ministry*).
+1. Open Google Drive and click on the data file you want to upload (by default it is named *Rocket Ministry Data*).
 
-**2.** Выберите *Настроить доступ* → *Изменить* → *Ограниченный доступ* → *Доступно тем, у кого есть ссылка*.
+3. Select *Set up access* → *Edit* → *Restricted access* → *Available to those with the link*.
 
-**3.** Затем нажмите на значок в форме скрепки:
 
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjqj3wgyS6xVymIUsbtsTavB6Sapcgm0Ul7lQcI17GJADgozWyUxT1ncVQsZTPr7RBdcYE5La9uc1B3CwaVe4V1KFTSJCM5c2fYgCLCsm8ABH4F_CwkE3m3llLtbQC0NtIYsHFsNRXvdy957U0wBC4lxnwWacuZmuPhf0MqJmRtj-9RLmoyxdX9YJzibA/s418/share_access.png)
+(Make sure it says "Anyone on the internet who has this link can view it" below.)
 
-(Проверьте, что ниже есть надпись «Просматривать могут все в интернете, у кого есть эта ссылка».)
+5. Click on the *Import* button in Rocket Ministry.
 
-**4.** Нажмите на кнопку *Импорт* в Rocket Ministry.
+The data will be downloaded from the link copied to the clipboard. Similarly, you can download the file on your computer, only the above names of the items in the browser will be slightly different.
 
-Аналогичным образом можно загрузить файл на компьютере, только вышеприведенные названия пунктов в браузере будут немного отличаться.
+In this way, you can easily create backups for yourself, transfer them to other devices, and synchronize data between your phone and computer.
 
-> ## Советы для продвинутых пользователей
->
-> **Альтернативный способ загрузки.** Есть второй способ импорта: откройте файл с данными в любом текстовом редакторе (это обычный текстовый файл), скопируйте все его содержимое целиком в буфер обмена и так же нажмите на кнопку *Импорт*. Таким способом можно, например, послать файл самому себе по почте, а затем открыть в редакторе и импортировать. Приложение автоматически определяет, что находится в буфере обмена – ссылка на Google Диск или собственно содержимое файла.
-> 
-> **Открытие файла на ПК.** Если на Windows или Linux файл данных загружен на компьютер, его можно просто перетащить мышкой на окно программы, и он загрузится.
->
-> **Установка Google Диска на компьютер.**  В папке программы база данных находится в файле *data.jsn*. Если установить клиент Google Диска на компьютер и поместить папку с приложением Rocket Ministry в ту папку, которая синхронизируется с Google Диском, то этот файл будет постоянно синхронизирован с облаком. Таким образом, на телефоне в любой момент времени у вас будет доступ к актуальной версии файла. Останется лишь перезагружать файл по ссылке (которая всегда одинакова – ее можно сохранить).
+# Frequently Asked Questions
 
-Таким способом можно легко создавать резервные копии для себя, переносить их на другие устройства и синхронизировать данные между телефоном и компьютером.
+## What does the dark gray color of the apartment mean and how do I set it?
 
-# Часто задаваемые вопросы
+An apartment becomes dark gray when it contains any information (even a note or a phone number), but you have not assigned any color status to it. It is like a temporary color until you set a normal, full-fledged status. For this reason, it cannot be assigned explicitly. But if you still want to do it, it is technically possible if you 1) reset the apartment to unvisited status (by choosing a light gray color), 2) create any entry, and 3) press *Save* without selecting any color.
 
-## Я случайно назначил цвет не той квартире, как сделать цвет снова серым?
+## Why can't I delete the apartment?
 
-Если вам нужно отменить все цвета и сделать квартиру снова серой (то есть непосещенной), для этого нужно удалить все записи квартиры и нажать «Сохранить». Сохранение квартиры без всякого содержимого автоматически снимает цветовой статус.
+In condominiums, apartments are not removed, but only shifted by shrinking. Instead of deleting an apartment, there is an option to shrink floors, which allows you to move apartments from left to right on a floor and reduce their number. Moreover, this option is available only in the per-floor and absent in the list mode. For more information about condominiums, see [here](https://github.com/antorix/Rocket-Ministry/wiki#condominiums). A regular (non-condominium) territory is more flexible, here you can freely delete and rename houses.
 
-## Почему нельзя удалить квартиру?
+## I accidentally shrank a floor and the apartment I need disappeared. Is it possible to return it back?
 
-В многоквартирных домах квартиры не удаляются, а только сдвигаются, а на виде списка кнопки удаления нет вообще. Уменьшение этажей происходит только на поэтажном виде. Подробнее об этом смотрите [здесь](https://github.com/antorix/Rocket-Ministry/wiki#многоквартирные-дома).
+Yes, just recreate the original apartment number range in the *Apartments* window. All content of all apartments will be preserved.
 
-## Я случайно уменьшил этаж и пропала нужная квартира. Можно ли вернуть ее обратно?
+## I forgot to turn off the timer, and more time was recorded.
 
-Да, просто пересоздайте исходную нумерацию квартир в окне *Квартиры*. При этом все посещения и записи в квартирах сохранятся.
+Just adjust your report time manually by entering the desired number in the time counter on the *Report* page. You can enter any number up to zero. If you do not know exactly how many hours you have at the moment, open *Report* – *Log*, where all report updates are tracked. For example, you will see there at which time you last started the timer.
 
-## Я забыл выключить таймер, и записалось больше времени.
+## What does the percentage in brackets next to the territory mean?
 
-Просто откорректируйте время отчета, напрямую введя нужную цифру в ячейку времени. Если вы не знаете, сколько именно должно быть часов на данный момент, откройте *Отчет* – *Журнал*, где можно отследить все изменения. Например, там будет указано, во сколько вы запустили таймер последний раз.
+This is the work progress indicator. It represents the percentage of apartments with any of the six color statuses (except gray) to the total number of apartments in the territory.
 
-## Произошел какой-то сбой, и у меня пропала часть данных (или вообще все), что делать?
+## There was some kind of failure, and I lost some of the data (or all of it), what should I do?
 
-Откройте *Настройки* – *Данные* и нажмите *Восстановление*. Так можно восстановить резервную копию, которую программа создает автоматически.
+Open *Settings* – *Data* and click *Recover*. This way you can restore the backup copy that the program creates automatically.
 
-# Почему Rocket? 🚀
+# Feedback
 
-Ракета в названии отражает скорость – главную идею, положенную в основу программы. Мы на участке, чтобы разговаривать с людьми, а не заполнять формы и отчеты, как в налоговой инспекции. Поэтому все действия в программе и весь интерфейс продуман из расчета минимально возможного количества кликов и даже движений пальцев вдоль экрана.
+If nothing in this documentation solves your problem or question, support is available in one of two ways:
 
-Другая идея, примыкающая к скорости, – простота. Средний пользователь должен освоить все основные операции за минуту без чтения дополнительной документации (даже этой). При этом Rocket Ministry имеет ряд мощных функций, которых нет больше нигде (подсчет запаса/отставания от нормы для пионеров, перенос минут отчета на следующий месяц, запись кредита часов по таймеру, произвольное число квартир на этаж и др.). Так что ракета – это скорость и мощь одновременно 😊.
+1. [Feedback form](https://github.com/antorix/Rocket-Ministry/issues/new) (create an issue).
 
-# Обратная связь
+2. Via Telegram: either in the official chat of the project ([RocketMinistryChat](https://t.me/RocketMinistryChat)), or in personal messages ([rocketminister](https://t.me/rocketminister)).
 
-Если ничто в данной документации не помогло в решении вашей проблемы или вопроса, пишите по электронной почте [antorix@gmail.com](mailto:antorix@gmail.com) или в Telegram [t.me/rocketminister](https://t.me/rocketminister). Ценители GitHub могут создать issue.
-
-Официальный Telegram-канал проекта: [t.me/rocketministry](https://t.me/rocketministry). Там тоже можно задать вопрос разработчикам или пообщаться с другими пользователями.
+You may write in Russian or English.
