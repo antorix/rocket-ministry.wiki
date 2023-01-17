@@ -73,6 +73,16 @@ There are two method to install, choose the one that suits you best:
 2. Download and run the web installer **[rm_install.py](https://github.com/antorix/Rocket-Ministry/releases/download/Python/rm_install.py)** and follow its prompts.
 3. Launch the program using the desktop icon.
 
+### Possible Issues When Installing on Windows
+
+A few tips in case both of the above methods failed in your case. Before installation, make sure the *Rocket Ministry* folder is unzipped and placed in a path where it will be convenient for you to keep. Best is the Desktop folder or Documents. Do not run the installation inside the archive, which may not work. Even if it works, the program will end up in a temporary folder (usually `AppData\Local\Temp\_tc\`) where it will be difficult for you to find it.
+
+Then make sure Python is installed on the system. This can be checked by the presence of its icons in the programs list (*Python 3.10*, *IDLE*, etc.). If Python is installed, then a simple click on *Rocket Ministry.py* file will launch the application in any case. This will happen either immediately or after a few seconds if you need to download the program files. The *Rocket Ministry.py* file determines if the program files are available, and if not, it downloads the installer for their download (Internet connection is needed) and then launches the application. If nothing needs to be downloaded, it just launches the application.
+
+Before the first launch of the program, two icons are automatically created: on the desktop and in the programs list. Afterwards, Rocket Ministry can be launched using any of these icons.
+
+If you decide to move the *Rocket Ministry* folder to another location, run *create_shortcuts.vbs* file to recreate the icons on the desktop and in the program list.
+
 ## Linux
 
 1. Install Python 3 if not installed. On Debian/Ubuntu/Mint, this is done with two commands:
@@ -91,11 +101,15 @@ You can also assign python3 to launch `.py` files and create a desktop icon for 
 
 ## Condominiums
 
-In Rocket Ministry, you can create two types of territories: a condominium and a regular territory. The difference is that a condominium has per-floor "grid" visualisation of apartment blocks, but apartment numbers require only numerical values. Also, in a condominium, you cannot rename or delete an apartment or create a new one. If you need to change anything in apartment numbers, set the apartment range and/or number of floors again on the "Apartments" screen.
+In Rocket Ministry, you can create two types of territories: a condominium (apartment building) and a regular territory. The difference is that a condominium has per-floor "grid" visualisation of apartments, but their numbers require only numerical values. Also, in a condominium, you cannot rename or delete an apartment or create a new one. You can only re-arrange the number range and/or amount of floors on the "Apartments" screen.
 
 The application also allows you to make any number of apartments on any floor. To do this, go to the details of the apartment and click on the "Shrink floor" button. As a result, the number of apartments on this floor will decrease by 1, and the numbers in the entire block will be recalculated. The floors get shrunk from left to right. However, the numbers of visited apartments and all their content remain unchanged, they are only shifted. But if the last apartment of the block has any content, then it will not be possible to shrink floors anymore (because otherwise this apartment will disappear). But this only means that there are exactly as many apartments in the block as you requested.
 
-This algorithm allows you to create a completely arbitrary number of apartments per floor, and Rocket Ministry is the only ministry application where this is done quickly and conveniently. When creating an entrance, the program simply creates "extra" apartments, and then you delete them on those floors where they actually do not exist.
+**Example**. You have a 5-storey block with only 2 apartments on the ground floor, and 4 on the rest, for a total of 18 (not 20, as would be the case with a uniform distribution 4x5). Add an entrance and specify the range: 1–18 apartments, 5 floors. The program creates two "extra" apartments # 19 and 20 because it does not "know" where exactly they need to be removed. Therefore, you double-click "Shrink floor" in any apartment of the ground floor. Now there are only 2 apartments left on it. The numbers will be recalculated, and the visited apartments will simply move forward. That is it, our bloc looks like it should:
+
+![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEic7Zoga9sBM9h0U7gBkQlbwmb5MgVqDtJyTCZNfbSB9ZntOKeeZoRP0RRIJ-7UdVBYHADmWK-2W5_3M5QSPCJ_xIFSMjkdFBHBwVg-BCMcNJS65hjJAXeyQUE3h38I6Nsqi3-AW2OvFTiXHPADAoAKJ7AXj9SZJMHI45oLXWfjBrjgbkOrDwD84DpFOg/s336/shrink-floors.png)
+
+This algorithm allows to have a completely arbitrary number of apartments per floor, and Rocket Ministry is the only ministry application where this is done quickly and conveniently. When adding an entrance, the program simply creates "extra" apartments which you manually delete on those floors where they actually do not exist.
 
 # Data Synchronization and Backup
 
@@ -127,7 +141,7 @@ An apartment becomes dark gray when it contains any information (even a note or 
 
 ## Why can't I delete the apartment?
 
-In condominiums, apartments are not removed, but only shifted by shrinking. Instead of deleting an apartment, there is an option to shrink floors, which allows you to move apartments from left to right on a floor and reduce their number. Moreover, this option is available only in the per-floor and absent in the list mode. For more information about condominiums, see [here](https://github.com/antorix/Rocket-Ministry/wiki#condominiums). A regular (non-condominium) territory is more flexible, here you can freely delete and rename houses.
+In condominiums (apartment buildings), apartments are not removed, but only shifted by shrinking. Instead of deleting an apartment, there is an option to shrink floors, which allows you to move apartments from left to right on a floor and reduce their number. Moreover, this option is available only in the per-floor and absent in the list mode. For more information about condominiums, see [here](https://github.com/antorix/Rocket-Ministry/wiki#condominiums). A regular (non-condominium) territory is more flexible, here you can freely delete and rename houses.
 
 ## I accidentally shrank a floor and the apartment I need disappeared. Is it possible to return it back?
 
@@ -144,6 +158,14 @@ This is the work progress indicator. It represents the percentage of apartments 
 ## There was some kind of failure, and I lost some of the data (or all of it), what should I do?
 
 Open *Settings* – *Data* and click *Recover*. This way you can restore the backup copy that the program creates automatically.
+
+## Why rocket? 🚀
+
+Firstly, do not take the name too seriously 😅 Secondly, users from Russia will appreciate the absence of religious terminology both in the app itself and in its name.
+
+But the rocket also reflects speed - the main idea underlying the program. We are in the ministry to talk to people and not to fill out forms and reports, like in the tax office. Therefore, all operations in the program and the entire interface were designed having in mind the minimum possible number of clicks and even finger movements along the screen. This is one of the few (if not the only one) ministry application where the developers have seriously thought about ergonomics.
+
+Another idea related to speed is simplicity. The average user should be able to master all the basic operations in a minute without reading additional documentation (even this one). At the same time, Rocket Ministry has a number of powerful features not found anywhere else (calculation of behind/ahead of monthly norm for pioneers, transfer of report minutes to the next month, hourly credit recording, arbitrary number of apartments per floor, etc.). So a rocket is speed and power at the same time 😊.
 
 # Support
 
