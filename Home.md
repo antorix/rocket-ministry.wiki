@@ -73,7 +73,7 @@ There are two method to install, choose the one that suits you best:
 2. Download and run the web installer **[rm_install.py](https://github.com/antorix/Rocket-Ministry/releases/download/Python/rm_install.py)** and follow its prompts.
 3. Launch the program using the desktop icon.
 
-### Possible Issues When Installing on Windows
+### Possible Issues with Installing on Windows
 
 A few tips in case both of the above methods failed in your case. Before installation, make sure the *Rocket Ministry* folder is unzipped and placed in a path where it will be convenient for you to keep. Best is the Desktop folder or Documents. Do not run the installation inside the archive, which may not work. Even if it works, the program will end up in a temporary folder (usually `AppData\Local\Temp\_tc\`) where it will be difficult for you to find it.
 
@@ -99,17 +99,17 @@ If you decide to move the *Rocket Ministry* folder to another location, run *cre
 
 You can also assign python3 to launch `.py` files and create a desktop icon for quick launch.
 
-## Condominiums
+## Condominiums and Floor Shrinking
 
-In Rocket Ministry, you can create two types of territories: a condominium (apartment building) and a regular territory. The difference is that a condominium has per-floor "grid" visualisation of apartments, but their numbers require only numerical values. Also, in a condominium, you cannot rename or delete an apartment or create a new one. You can only re-arrange the number range and/or amount of floors on the "Apartments" screen.
+In Rocket Ministry, you can create two types of territories: a condominium (apartment building) and a regular territory. The difference is that a condominium has per-floor "grid" visualisation of apartments, but their numbers require only numerical values. Also, in a condominium you cannot rename or delete apartment or create new ones randomly. You can only re-arrange the number range and/or amount of floors on the "Apartments" screen. This is because the algorithm is based on the calculation of numbers.
 
-The application also allows you to make any number of apartments on any floor. To do this, go to the details of the apartment and click on the "Shrink floor" button. As a result, the number of apartments on this floor will decrease by 1, and the numbers in the entire block will be recalculated. The floors get shrunk from left to right. However, the numbers of visited apartments and all their content remain unchanged, they are only shifted. But if the last apartment of the block has any content, then it will not be possible to shrink floors anymore (because otherwise this apartment will disappear). But this only means that there are exactly as many apartments in the block as you requested.
+The application allows you to make any number of apartments on any floor. To do this, go to the details of the apartment and click on the "Shrink floor" button. As a result, the number of apartments on this floor will decrease by 1, and the numbers in the entire block will be recalculated. The floors get shrunk from left to right. However, the numbers of visited apartments and all their content remain unchanged, they are only shifted. But if the last apartment of the block has any content, then it will not be possible to shrink floors anymore (because otherwise this apartment will disappear). But this only means that there are exactly as many apartments in the block as you requested.
 
-**Example**. You have a 5-storey block with only 2 apartments on the ground floor, and 4 on the rest, for a total of 18 (not 20, as would be the case with a uniform distribution 4x5). Add an entrance and specify the range: 1–18 apartments, 5 floors. The program creates two "extra" apartments # 19 and 20 because it does not "know" where exactly they need to be removed. Therefore, you double-click "Shrink floor" in any apartment of the ground floor. Now there are only 2 apartments left on it. The numbers will be recalculated, and the visited apartments will simply move forward. That is it, our bloc looks like it should:
+**Example**. You have a 5-storey block with only 2 apartments on the ground floor, and 4 on the rest, for a total of 18 (not 20, as would be the case with a uniform distribution 4x5). Add an entrance and specify the range: 1–18 apartments, 5 floors. The program creates two "extra" apartments # 19 and 20 because it does not "know" where exactly they need to be removed. Therefore, you double-click "Shrink floor" in any apartment of the ground floor. Now there are only 2 apartments left on it. The numbers will be recalculated, and the visited apartments will simply move forward (this is why numeration is so crucial in the algorithm). That is it, our bloc looks like it should:
 
 ![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEic7Zoga9sBM9h0U7gBkQlbwmb5MgVqDtJyTCZNfbSB9ZntOKeeZoRP0RRIJ-7UdVBYHADmWK-2W5_3M5QSPCJ_xIFSMjkdFBHBwVg-BCMcNJS65hjJAXeyQUE3h38I6Nsqi3-AW2OvFTiXHPADAoAKJ7AXj9SZJMHI45oLXWfjBrjgbkOrDwD84DpFOg/s336/shrink-floors.png)
 
-This algorithm allows to have a completely arbitrary number of apartments per floor, and Rocket Ministry is the only ministry application where this is done quickly and conveniently. When adding an entrance, the program simply creates "extra" apartments which you manually delete on those floors where they actually do not exist.
+Such an approach allows to have a completely arbitrary number of apartments per floor, and Rocket Ministry is the only ministry application where this is done quickly and conveniently. When adding an entrance, the program simply creates "extra" apartments which you manually delete on those floors where they actually do not exist.
 
 # Data Synchronization and Backup
 
