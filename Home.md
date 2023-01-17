@@ -129,9 +129,19 @@ To import (on the same or another device):
 
 5. Click on the *Import* button in Rocket Ministry.
 
-The data will be downloaded from the link copied to the clipboard. Similarly, you can download the file on your computer, only the above names of the items in the browser will be slightly different.
+The data will be downloaded from the link copied to the clipboard. You can import a file on PC in exactly the same way, just the above buttons will have slightly different names in the web browser.
 
 In this way, you can easily create backups for yourself, transfer them to other devices, and synchronize data between your phone and computer.
+
+>### Tips for advanced users
+>
+>**Alternative download method**. There is a second way to import data: open the data file in any text editor (it is a plain text file), copy all its content to the clipboard (make sure that the whole text is copied) and then again click on the *Import* button. In this way you can, for example, email a file to yourself, then open it in an editor and import it. The application automatically detects what is on the clipboard – a link to Google Drive or the actual contents of the file, and downloads what it needs. Hence, the import options are more flexible than working through Google Drive, but Google Drive is easier for regular users.
+>
+>**Open file on PC**. If on Windows or Linux the data file is downloaded to the computer, you can simply drag it with the mouse onto the program window and it will load. In this case, the file extension is not important. By default, the computer version of the program exports the file without any extension at all, but technically it is a plain text file.
+>
+>**Install Google Drive on your computer**. In the program folder, the database is located in the *data.jsn* file. If you install the Google Drive client on your computer and place Rocket Ministry folder in a path that syncs with Google Drive, this file will be constantly synced to the cloud. So now, on your phone you will have access to the up-to-date version of the file at any time. You can import the *data.jsn* file directly into the program, not the exported copy.
+>
+>**File sync.ini**. If you create a file named *sync.ini* in the program folder on your computer and write in it the absolute path to any folder (for example, *c:\Users\john\Desktop\*), then the application will automatically export data to this folder every time upon exit. This file will always contain an up-to-date copy of your data, which can be put in a path that is synchronized with Google Drive or any other cloud service.
 
 # FAQ
 
