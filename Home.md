@@ -42,7 +42,7 @@
 
 ✅ Synchronization of data between devices via Google Drive.
 
-✅ High security: the app does not require access to the device's memory; instant wipe of all data; no religious terminology in the program; open source on GitHub.
+✅ High security: the app does not require access to the device's memory; instant wipe of all data; open source on GitHub.
 
 ✅ 4 interface themes.
 
