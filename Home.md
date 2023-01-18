@@ -2,21 +2,21 @@
 
 ✅ Track date and time of visits, placements, videos, return visits, and service time automatically.
 
-✅ Emphasis on the speed of work: entering "not interested" and "not at home" with two clicks, very fast entering of the first visit on one page, all operations are performed in a minimum number of clicks.
+✅ Emphasis on the speed of all operations: "not interested" and "not at home" are done with two clicks, very fast entering of the initial call at one page, quick jumps to the report and back, everything is done in a minimum number of clicks.
 
 ✅ Full contact book: all interested persons from all territories in one place sorted by name, address, phone, or note.
 
 ✅ Call contacts directly from the app.
 
-✅ Two types of territories: standard and condominium.
+✅ Two types of territories: standard and condominium (apartment buildings) with unique per-floor "grid" view mode.
 
-✅ Visualization and scaling of the apartment block with setting any number of apartments on one floor.
+✅ Any number of apartments on any floor of the building.
 
-✅ Search and sort territories, apartments, and contacts.
+✅ Search contacts by any field.
 
-✅ Indication of work progress of territories in percent.
+✅ Indication of territory work progress in percent.
 
-✅ Indication of overdue territories.
+✅ Indication of overdue territories (older than 4 months).
 
 ✅ Turn in your monthly report right from the application via messengers.
 
@@ -24,9 +24,9 @@
 
 ✅ Transferring extra minutes of the report to the next month.
 
-✅ Navigate to any territory and contact.
+✅ Navigate to any territory or contact using your device navigation app.
 
-✅ Six apartment/contact status colors, "not interested" color may be changed.
+✅ Six apartment/contact status colors.
 
 ✅ For pioneers: monthly and yearly statistics with indication of hours behind/ahead of norm, hourly credit.
 
