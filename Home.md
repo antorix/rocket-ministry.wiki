@@ -2,8 +2,6 @@
 
 ✅ Track date and time of visits, placements, videos, return visits, and service time automatically.
 
-✅ Emphasis on the speed of all operations: "not interested" and "not at home" are done with two clicks, very fast entering of the initial call at one page, quick jumps to the report and back, everything is done in a minimum number of clicks.
-
 ✅ Full contact book: all interested persons from all territories in one place sorted by name, address, phone, or note.
 
 ✅ Call contacts directly from the app.
