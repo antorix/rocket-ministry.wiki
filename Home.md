@@ -177,10 +177,12 @@ Another idea related to speed is simplicity. The average user should be able to 
 
 # Support
 
-If nothing in this documentation solves your problem or question, support is available in one of two ways:
+If nothing in this documentation solves your problem or question, support is available in one of three ways:
 
-1. [Feedback form](https://github.com/antorix/Rocket-Ministry/issues/new) (create an issue).
+1. Email: [antorix@outlook.com](antorix@outlook.com).
 
-2. Via Telegram: either in the official chat of the project ([RocketMinistryChat](https://t.me/RocketMinistryChat)), or in personal messages ([rocketminister](https://t.me/rocketminister)).
+2. [Feedback form](https://github.com/antorix/Rocket-Ministry/issues/new) (create an issue).
+
+3. Via Telegram: either in the official chat of the project ([RocketMinistryChat](https://t.me/RocketMinistryChat)), or in personal messages ([rocketminister](https://t.me/rocketminister)).
 
 You may write in Russian or English.
