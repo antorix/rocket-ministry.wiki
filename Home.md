@@ -8,6 +8,8 @@
 
 ✅ Two types of territories: standard and condominium (apartment buildings) with unique per-floor "grid" view mode.
 
+✅ Add new houses/addresses using a simple comma-separated list of names.
+
 ✅ Any number of apartments on any floor of the building.
 
 ✅ Search contacts by any field.
@@ -20,19 +22,17 @@
 
 ✅ Reminder to submit a report at the end of the month.
 
-✅ Transferring extra minutes of the report to the next month.
+✅ Transfer extra minutes of the report to the next month.
 
 ✅ Navigate to any territory or contact using your device navigation app.
 
 ✅ Six apartment/contact status colors.
 
-✅ For pioneers: monthly and yearly statistics with indication of hours behind/ahead of norm, hourly credit.
+✅ For pioneers: monthly and yearly statistics with indication of hours behind/ahead of requirement, hourly credit.
+
+✅ Optimization for service on PC when you need to quickly enter a phone number.
 
 ✅ Versions for Android, Windows and Linux: see the official website of the project.
-
-✅ English and Russian languages supported.
-
-✅ Option for quick entering of phone numbers with one click.
 
 ✅ Every report update is logged with a date and time stamp.
 
@@ -42,7 +42,7 @@
 
 ✅ High security: the app does not require access to the device's memory; instant wipe of all data; open source on GitHub.
 
-✅ 4 interface themes.
+✅ 7 interface themes.
 
 # Installation and Settings
 
