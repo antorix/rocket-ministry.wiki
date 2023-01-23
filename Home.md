@@ -169,7 +169,7 @@ Open *Settings* – *Data* and click *Recover*. This way you can restore the bac
 
 ## Why rocket? 🚀
 
-Firstly, do not take the name too seriously 😅 Secondly, users from Russia will appreciate the absence of religious terminology both in the app itself and in its name.
+Firstly, do not take the name too seriously 😅 Secondly, users from certain countries will appreciate the absence of religious terminology both in the app itself and in its name.
 
 But the rocket also reflects speed - the main idea underlying the program. We are in the ministry to talk to people and not to fill out forms and reports, like in the tax office. Therefore, all operations in the program and the entire interface were designed having in mind the minimum possible number of clicks and even finger movements along the screen. This is one of the few (if not the only one) ministry application where the developers have seriously thought about ergonomics.
 
