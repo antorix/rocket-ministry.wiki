@@ -109,6 +109,19 @@ The application allows you to make any number of apartments on any floor. To do 
 
 Such an approach allows to have a completely arbitrary number of apartments per floor, and Rocket Ministry is the only ministry application where this is done quickly and conveniently. When adding an entrance, the program simply creates "extra" apartments which you manually delete on those floors where they actually do not exist.
 
+# Loading Territory via List of Addresses
+
+Rocket Ministry allows you to load a territory using a simple comma-separated list of addresses. To do this:
+
+1. Add a new regular (non-condominium) territory and give it some general name, such as "Territory #1".
+2. Add a single section with any name (although you can create several sections, and they will have separate lists).
+3. Click *Add houses*.
+4. Click *List*.
+5. Enter a list of addresses separated by commas or paste it from the clipboard.
+6. Click *Add*.
+
+Now you have a list of your addresses which can be both apartments and private houses. If you open the details of each number, its address will show in the *Number* field. You can freely edit this field, while the *Address* field will be non-editable (but we do not need to change the name of the territory in this case anyway).
+
 # Data Synchronization and Backup
 
 Rocket Ministry implements data transfer without downloading to the device - using only Google Drive. When exporting data, specify Google Drive, and your data will be uploaded to the cloud.
@@ -166,6 +179,10 @@ This is the work progress indicator. It represents the percentage of apartments 
 ## There was some kind of failure, and I lost some of the data (or all of it), what should I do?
 
 Open *Settings* – *Data* and click *Recover*. This way you can restore the backup copy that the program creates automatically.
+
+## Is it possible to export data to a file in the device memory?
+
+For security purposes, Rocket Ministry does not request access to your device memory, so you cannot directly export to it. But this is still possible by installing [Total Commander](https://play.google.com/store/apps/details?id=com.ghisler.android.TotalCommander). This app allows you to do a regular export and specify any folder on your device as a target path. This is where the file will be saved. However, in order to import it back into the program, you will have to use the [alternative import method](https://github.com/antorix/Rocket-Ministry/wiki#tips-for-advanced-users).
 
 ## Why rocket? 🚀
 
