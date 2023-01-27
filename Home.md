@@ -146,7 +146,7 @@ In this way, you can easily create backups for yourself, transfer them to other 
 
 >### Tips for advanced users
 >
->**Alternative download method**. There is a second way to import data: open the data file in any text editor (it is a plain text file), copy all its content to the clipboard (make sure that the whole text is copied) and then again click on the *Import* button. In this way you can, for example, email a file to yourself, then open it in an editor and import it. The application automatically detects what is on the clipboard – a link to Google Drive or the actual contents of the file, and downloads what it needs. Hence, the import options are more flexible than working through Google Drive, but Google Drive is easier for regular users.
+>**Alternative import method**. There is a second way to import data: open the data file in any text editor (it is a plain text file), copy all its content to the clipboard (make sure that the whole text is copied) and then again click on the *Import* button. In this way you can, for example, email a file to yourself, then open it in an editor and import it. The application automatically detects what is on the clipboard – a link to Google Drive or the actual contents of the file, and downloads what it needs. Hence, the import options are more flexible than working through Google Drive, but Google Drive is easier for regular users.
 >
 >**Open file on PC**. If on Windows or Linux the data file is downloaded to the computer, you can simply drag it with the mouse onto the program window and it will load. In this case, the file extension is not important. By default, the computer version of the program exports the file without any extension at all, but technically it is a plain text file.
 >
