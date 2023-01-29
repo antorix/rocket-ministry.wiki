@@ -52,7 +52,7 @@ Download from the Google Play Store: **[play.google.com/store/apps/details?id=or
 
 ## Windows
 
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEikZp6FXPSu9XV6kJLLwxv3hw6OWQThtdAzojpAmBxOd-0BU0vkuNTjfOMUB4BbIYBUwFQRDzmtcr-KY_HNkrHbHQg8II7IRFWGbPAFbHCvaRxyMf5uLr2xkESy6hD6a5O1wp6n4oTgHy7eQFOGy73z93GucB3ryXRvm1Hz3l4US_dVK1tIAu6a5NpIQQ/s685/windows.png)
+![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhmjCZcJcjNT_wG1VIbCirxomexPvw1vC1ov7aqXix-JqDFC56fzQQ8NFcgNXKJsSyhu3MxpzSd_P1OKHBsLAfVvU6YFlgPWrG41SICvsdbvZw8oLsSCyPvNCpRLyj93zmMy4dFAfeQbL0uVYqMBPOD3t00ur1qOMzS26c7EHObkQ87MijiMzqGmBD_aA/s642/rm-win.png)
 
 *PC version of Rocket Ministry looks almost exactly the same as the mobile one thanks to Kivy framework.*
 
