@@ -6,7 +6,7 @@
 
 Программа говорит на русском, английском и грузинском языках, планируется добавлять новые языки. Если вы хотите помочь с переводом на ваш язык, напишите в Telegram: [rocketminister](https://t.me/rocketminister).
 
-![](https://play-lh.googleusercontent.com/MYfuV_kVjIQmpUbCbNmP1djn4Kax89H1loTh2WiLlQy5VSFSoQl8y16WA66brJIyTZo)
+![](https://play-lh.googleusercontent.com/T_8pmysShZKp-llJvd9UJTm0z5Ysgq1nuW5qDOFJ_IHeB0F2impJOXPxiNfPYXpfEw)
 
 # Возможности приложения
 
