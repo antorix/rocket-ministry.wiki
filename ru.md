@@ -62,7 +62,7 @@
 
 ## Windows
 
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhmjCZcJcjNT_wG1VIbCirxomexPvw1vC1ov7aqXix-JqDFC56fzQQ8NFcgNXKJsSyhu3MxpzSd_P1OKHBsLAfVvU6YFlgPWrG41SICvsdbvZw8oLsSCyPvNCpRLyj93zmMy4dFAfeQbL0uVYqMBPOD3t00ur1qOMzS26c7EHObkQ87MijiMzqGmBD_aA/s642/rm-win.png)
+![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYKHSI4O7ec7X1NF442q3AHak567KvLmJXprmH3qeB-QwhN0j-y5ygp6u0YZ5rjTw1IKvDj1nWmxyWovHJbDegv3udNdW0uG5AZ2-7ROoRKQdBCpHtmXptk7cpTyC2PJlOZ8Ijy__UkJIdcaJTZpk2WSTyiTJo9Q97uLwPVHIhwB4r6OoWjyFq6Ns3Mw/s642/rm-win.png)
 
 *Версия Rocket Ministry для ПК выглядит практически идентично мобильной благодаря фреймворку Kivy.*
 
