@@ -152,7 +152,7 @@ In this way, you can easily create backups for yourself, transfer them to other 
 >
 >**Install Google Drive on your computer**. In the program folder, the database is located in the *data.jsn* file. If you install the Google Drive client on your computer and place Rocket Ministry folder in a path that syncs with Google Drive, this file will be constantly synced to the cloud. So now, on your phone you will have access to the up-to-date version of the file at any time. You can import the *data.jsn* file directly into the program, not the exported copy.
 >
->**File sync.ini**. If you create a file named *sync.ini* in the program folder on your computer and write in it the absolute path to any folder (for example, *c:\Users\john\Desktop\*), then the application will automatically export data to this folder every time upon exit. This file will always contain an up-to-date copy of your data, which can be put in a path that is synchronized with Google Drive or any other cloud service.
+>**File sync.ini**. If you create a file named *sync.ini* in the program folder on your computer and write in it the absolute path to a file (for example, *c:\Users\john\Desktop\mydata.txt*), then the application will automatically export data to this file every time on exit. This file will always contain an up-to-date copy of your data, which can be put in a path that is synchronized with Google Drive or any other cloud service.
 
 # FAQ
 
