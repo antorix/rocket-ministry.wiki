@@ -1,16 +1,16 @@
 # Features
 
-✅ Track date and time of visits, placements, videos, return visits, and service time automatically.
+✅ Track date and time of calls, placements, videos, return visits, and service time automatically.
 
-✅ Full contact book: all interested persons from all territories in one place sorted by name, address, phone, or note.
+✅ Real contact book: all interested persons from all territories in one place sorted by name, address, phone, or note.
 
 ✅ Call contacts directly from the app.
 
-✅ Two types of territories: standard and condominium (apartment buildings) with unique per-floor "grid" view mode.
+✅ Create two types of territories: regular and condominium (apartment buildings) with unique per-floor "grid" view mode.
 
 ✅ Add new houses/addresses using a simple comma-separated list of names.
 
-✅ Any number of apartments on any floor of the building.
+✅ Any amount of apartments on any floor of an apartment building.
 
 ✅ Search contacts by any field.
 
@@ -20,17 +20,17 @@
 
 ✅ Turn in your monthly report right from the application via messengers.
 
-✅ Reminder to submit a report at the end of the month.
-
 ✅ Transfer extra minutes of the report to the next month.
 
-✅ Navigate to any territory or contact using your device navigation app.
+✅ Navigate to any territory or contact.
 
-✅ Six apartment/contact status colors.
+✅ Visualize different statuses of contacts/houses using six colors.
 
 ✅ For pioneers: monthly and yearly statistics with indication of hours behind/ahead of requirement, hourly credit.
 
-✅ Optimization for service on PC when you need to quickly enter a phone number.
+✅ Feature to quickly enter a phone number without entering the apartment.
+
+✅ Export all phone numbers in a territory to cloud/messenger.
 
 ✅ Versions for Android, Windows and Linux: see the official website of the project.
 
@@ -38,7 +38,7 @@
 
 ✅ Data backup in a simple text file.
 
-✅ Synchronization of data between devices via Google Drive.
+✅ Transfer data between devices via Google Drive.
 
 ✅ High security: the app does not require access to the device's memory; instant wipe of all data; open source on GitHub.
 
