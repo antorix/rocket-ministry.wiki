@@ -120,7 +120,7 @@ Rocket Ministry allows you to load a territory using a simple comma-separated li
 5. Enter a list of addresses separated by commas or paste it from the clipboard.
 6. Click *Add*.
 
-Now you have a list of your addresses which can be both apartments and private houses. If you open the details of each number, its address will show in the *Number* field. You can freely edit this field, while the *Address* field will be non-editable (but we do not need to change the name of the territory in this case anyway).
+Now you have a list of your addresses which can be both apartments and private houses.
 
 # Data Synchronization and Backup
 
