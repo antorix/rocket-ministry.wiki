@@ -132,7 +132,7 @@ Rocket Ministry позволяет загрузить участок в виде
 
 ![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjQE9nq0L5D4vxExaRFbE0mh67Sk4cKDUj_J1hV9sZTvGtW2_lpHoirIQL69u9322pIIK5i4djwy7ZLyVIbtgLSz4MfooaOXJr8UbjUBHDbkcHrGrWfNVm-WdhKv1Qu1rugyd_IBQhYxe3gVyUJiEF6CnijBe-Zu5ZBoMeMDsejQzNh1IDge_d8kwCUow/s464/add-list.png)
 
-Теперь перед вами список ваших адресов, которыми могут быть как квартиры, так и частные дома. Если открыть настройки каждого дома, его адрес будет в поле *Номер*. Это поле можно свободно редактировать, тогда как поле *Адрес* будет нередактируемым (но нам и не нужно менять название участка в данном случае).
+Теперь перед вами список ваших адресов, которыми могут быть как квартиры, так и частные дома.
 
 # Синхронизация и резервирование данных
 
