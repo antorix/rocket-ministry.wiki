@@ -170,7 +170,7 @@ Yes, just recreate the original apartment number range in the *Apartments* windo
 
 ## I forgot to turn off the timer, and more time was recorded.
 
-Just adjust your report time manually by entering the desired number in the time counter on the *Report* page. You can enter any number up to zero. If you do not know exactly how many hours you have at the moment, open *Report* – *Log*, where all report updates are tracked. For example, you will see there at which time you last started the timer.
+Just adjust your report time manually by entering the desired number in the time counter on the *Report* page. You can enter any number up to zero. If you do not know exactly how many hours you have at the moment, open *Report* → *Log*, where all report updates are tracked. For example, you will see there at which time you last started the timer.
 
 ## What does the percentage in brackets next to the territory mean?
 
@@ -178,7 +178,7 @@ This is the work progress indicator. It represents the percentage of apartments 
 
 ## There was some kind of failure, and I lost some of the data (or all of it), what should I do?
 
-Open *Settings* – *Data* and click *Recover*. This way you can restore the backup copy that the program creates automatically.
+Open *Settings* → *Data* and click *Recover*. This way you can restore the backup copy that the program creates automatically.
 
 ## Is it possible to export data to a file in the device memory?
 
@@ -186,7 +186,7 @@ For security purposes, Rocket Ministry does not request access to your device me
 
 ## Why rocket? 🚀
 
-Firstly, do not take the name too seriously 😅 Secondly, users from certain countries will appreciate the absence of religious terminology both in the app itself and in its name. But the rocket also reflects speed - the main idea underlying the program. We are in the ministry to talk to people, not to fill out forms and reports like in a tax office. Therefore, all operations and the entire app interface were designed having in mind the minimum possible number of clicks and even finger movements along the screen. This is one of the few (if not the only one) ministry application where the developers have seriously thought about ergonomics, for example one-handed work. This is the only mobile app known to the developers where all the first call details are filled in on one page without any jumps, confirmations, or extra dialogs. This is perhaps the most optimized ministry app in terms of usability.
+Firstly, do not take the name too seriously 😅 Secondly, users from certain countries will appreciate the absence of religious terminology both in the app itself and in its name. But the rocket also reflects speed - the main idea underlying the program. Three pillars of Rocket Ministry: speed, simplicity and ergonomics. We are in the ministry to talk to people, not to fill out forms and reports like in a tax office. Therefore, all operations and the entire app interface were designed having in mind the minimum possible number of clicks and even finger movements along the screen. This is one of the few (if not the only one) ministry application where the developers have seriously thought about ergonomics, for example one-handed work. This is the only mobile app known to the developers where all the first call details are filled in on one page without any jumps, confirmations, or extra dialogs. This is perhaps the most optimized ministry app in terms of usability.
 
 # Support
 
