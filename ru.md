@@ -204,6 +204,6 @@ Rocket Ministry позволяет загрузить участок в виде
 
 2. Через Telegram: либо в официальном чате проекта ([RocketMinistryChat](https://t.me/RocketMinistryChat)), либо в личке ([rocketminister](https://t.me/rocketminister)).
 
-3. По электронной почте: [antorix@outlook.com](antorix@outlook.com).
+3. По электронной почте: [inoblogger@gmail.com](inoblogger@gmail.com).
 
 Пишите на русском или английском языке.
