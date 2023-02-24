@@ -192,7 +192,7 @@ Firstly, do not take the name too seriously 😅 Secondly, users from certain co
 
 If nothing in this documentation solves your problem or question, support is available in one of three ways:
 
-1. Email: [antorix@outlook.com](antorix@outlook.com).
+1. Email: [inoblogger@gmail.com](inoblogger@gmail.com).
 
 2. [Feedback form](https://github.com/antorix/Rocket-Ministry/issues/new) (create an issue).
 
