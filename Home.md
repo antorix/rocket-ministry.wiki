@@ -42,7 +42,7 @@
 
 ✅ High security: the app does not require access to the device's memory; instant wipe of all data; open source on GitHub.
 
-✅ 7 interface themes.
+✅ 9 interface themes.
 
 # Installation and Settings
 
