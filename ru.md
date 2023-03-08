@@ -60,6 +60,8 @@
 
 Программа доступна в Play Маркете: **[https://play.google.com/store/apps/details?id=org.rocketministry](https://play.google.com/store/apps/details?id=org.rocketministry)**.
 
+Альтернативный (и не рекомендуемый) способ – установить [APK-файл](https://github.com/antorix/Rocket-Ministry/releases/tag/Android). При использовании этого файла вам придется самостоятельно время от времени заходить на [эту страницу](https://github.com/antorix/Rocket-Ministry/releases/tag/Android), чтобы проверять обновления.
+
 ## Windows
 
 ![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYKHSI4O7ec7X1NF442q3AHak567KvLmJXprmH3qeB-QwhN0j-y5ygp6u0YZ5rjTw1IKvDj1nWmxyWovHJbDegv3udNdW0uG5AZ2-7ROoRKQdBCpHtmXptk7cpTyC2PJlOZ8Ijy__UkJIdcaJTZpk2WSTyiTJo9Q97uLwPVHIhwB4r6OoWjyFq6Ns3Mw/s642/rm-win.png)
