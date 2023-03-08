@@ -4,7 +4,7 @@
 
 Программа поддерживает Android, Windows и Linux. Также должен работать Mac, но пока не тестировалось.
 
-Программа переведена на русский, английский, испанский и грузинский языки, планируется добавлять новые языки. Если вы хотите помочь с переводом на ваш язык, напишите в Telegram: [rocketminister](https://t.me/rocketminister).
+Программа переведена на русский, английский, испанский и грузинский языки, планируется добавлять новые языки. Если вы хотите помочь с переводом на ваш язык, пишите по адресу [inoblogger@gmail.com](mailto:inoblogger@gmail.com).
 
 ![](https://play-lh.googleusercontent.com/T_8pmysShZKp-llJvd9UJTm0z5Ysgq1nuW5qDOFJ_IHeB0F2impJOXPxiNfPYXpfEw)
 
@@ -202,8 +202,4 @@ Rocket Ministry позволяет загрузить участок в виде
 
 1. [Форма обратной связи](https://github.com/antorix/Rocket-Ministry/issues/new) (создание issue).
 
-2. Через Telegram: либо в официальном чате проекта ([RocketMinistryChat](https://t.me/RocketMinistryChat)), либо в личке ([rocketminister](https://t.me/rocketminister)).
-
-3. По электронной почте: [inoblogger@gmail.com](inoblogger@gmail.com).
-
-Пишите на русском или английском языке.
+2. По электронной почте: [inoblogger@gmail.com](inoblogger@gmail.com).
