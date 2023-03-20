@@ -4,7 +4,7 @@
 
 Программа поддерживает Android, Windows и Linux. Также должен работать Mac, но пока не тестировалось.
 
-Программа переведена на русский, английский, испанский и грузинский языки, планируется добавлять новые языки. Если вы хотите помочь с переводом на ваш язык, пишите по адресу [inoblogger@gmail.com](mailto:inoblogger@gmail.com).
+Программа переведена на русский, английский, испанский, грузинский и армянский языки, планируется добавлять новые языки. Если вы хотите помочь с переводом на ваш язык, пишите по адресу [inoblogger@gmail.com](mailto:inoblogger@gmail.com).
 
 ![](https://play-lh.googleusercontent.com/T_8pmysShZKp-llJvd9UJTm0z5Ysgq1nuW5qDOFJ_IHeB0F2impJOXPxiNfPYXpfEw)
 
