@@ -148,6 +148,10 @@ The data will be downloaded from the link copied to the clipboard. You can impor
 
 In this way, you can easily create backups for yourself, transfer them to other devices, and synchronize data between your phone and computer.
 
+## Transfer of individual territories
+
+You can export and import not only the entire database, but also individual territories. To do this, select the territory (just enter it), then select *Settings* → *Export* and click *Territory* in the dialog box. This will create a data file with the same name as the selected territory. The import of such a file is performed in the usual way, with the only difference being that all data is not overwritten, but the loaded territory is simply added to the list of existing ones.
+
 >### Tips for advanced users
 >
 >**Alternative import method**. There is a second way to import data: open the data file in any text editor (it is a plain text file), copy all its content to the clipboard (make sure that the whole text is copied) and then again click on the *Import* button. In this way you can, for example, email a file to yourself, then open it in an editor and import it. The application automatically detects what is on the clipboard – a link to Google Drive or the actual contents of the file, and downloads what it needs. Hence, the import options are more flexible than working through Google Drive, but Google Drive is easier for regular users.
