@@ -40,6 +40,8 @@
 
 ✅ Transfer data between devices via Google Drive.
 
+✅ Export and import of individual territories.
+
 ✅ High security: the app does not require access to the device's memory; instant wipe of all data; open source on GitHub.
 
 ✅ 9 interface themes.
