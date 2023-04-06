@@ -164,7 +164,7 @@ You can export and import not only the entire database, but also individual terr
 
 To do this, select the territory (just enter it), then select *Settings* → *Export* and click *Territory* in the dialog box. This will create a data file with the same name as the selected territory. The import of such a file is performed in the usual way, with the only difference being that all data is not overwritten, but the loaded territory is simply added to the list of existing ones.
 
-If you need to share the territory to another user, the most convenient way to do this is with Gmail. When exporting, select not Google Drive, but Gmail. Enter the recipient's address. Then your recipient should open the received email (it will contain a large number of unreadable characters) and perform three actions:
+If you need to share the territory to another user, the most convenient way to do this is with Gmail. When exporting, select not Google Drive, but Gmail. Enter the recipient's address and send the email. Then your recipient should open the received email (it will contain a large number of unreadable characters) and perform three actions:
 
 1. "Select all".
 
