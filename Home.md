@@ -166,11 +166,13 @@ To do this, select the territory (just enter it), then select *Settings* → *Ex
 
 If you need to share the territory with another user, the most convenient way to do this is with Gmail. When exporting, select not Google Drive, but Gmail. Enter the recipient's address and send the email. Then your recipient should open the received email (it will contain a large number of unreadable characters) and perform three actions:
 
-1. "Select all".
+1. "Select all" (on email's content).
 
 2. "Copy".
 
 3. In Rocket Ministry, import data in the usual way (*Settings* → *Import*).
+
+The new territory will be added to the app from the clipboard.
 
 # FAQ
 
