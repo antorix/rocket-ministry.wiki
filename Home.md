@@ -160,19 +160,17 @@ In this way, you can easily create backups for yourself, transfer them to other 
 
 # Transfer of individual territories between devices and/or users
 
-You can export and import not only the entire database, but also individual territories. Thus you can back up a territory for yourself or share it with another user.
+You can export and import not only the entire database, but also individual territories. This way, you can back up a territory for yourself, but a more popular scenario in this case is sharing it with another user. To do this, select a territory (just enter it), then select *Settings* → *Export* and click *Territory* on the dialog box. This will create a datafile with the same name as the selected territory.
 
-To do this, select the territory (just enter it), then select *Settings* → *Export* and click *Territory* in the dialog box. This will create a data file with the same name as the selected territory. The import of such a file is performed in the usual way, with the only difference being that all data is not overwritten, but the loaded territory is simply added to the list of existing ones.
+If you need to share the territory with another user, it is convenient to do this using e-mail. Therefore, when exporting, select not Google Drive, but Gmail. Enter the recipient's email address and send the message. Then your recipient must open the received email – it will contain a large number of unreadable characters – and perform three actions:
 
-If you need to share the territory with another user, the most convenient way to do this is with Gmail. When exporting, select not Google Drive, but Gmail. Enter the recipient's address and send the email. Then your recipient should open the received email (it will contain a large number of unreadable characters) and perform three actions:
-
-1. "Select all" (on email's content).
+1. "Select all" (on the email's content).
 
 2. "Copy".
 
 3. In Rocket Ministry, import data in the usual way (*Settings* → *Import*).
 
-The new territory will be added to the app from the clipboard.
+The new territory will be added to the application from the clipboard. When importing such a file, all your data is not overwritten, but the loaded territory is simply added to the already existing territories.
 
 # FAQ
 
