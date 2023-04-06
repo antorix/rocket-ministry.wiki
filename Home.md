@@ -142,15 +142,11 @@ To import (on the same or another device):
 
 (Make sure it says "Anyone on the internet with this link can view" below.)
 
-5. Click on the *Import* button in Rocket Ministry.
+5. Click *Settings* → *Import* in Rocket Ministry.
 
 The data will be downloaded from the link copied to the clipboard. You can import a file on PC in exactly the same way, just the above buttons will have slightly different names in the web browser.
 
 In this way, you can easily create backups for yourself, transfer them to other devices, and synchronize data between your phone and computer.
-
-## Transfer of individual territories
-
-You can export and import not only the entire database, but also individual territories. To do this, select the territory (just enter it), then select *Settings* → *Export* and click *Territory* in the dialog box. This will create a data file with the same name as the selected territory. The import of such a file is performed in the usual way, with the only difference being that all data is not overwritten, but the loaded territory is simply added to the list of existing ones.
 
 >### Tips for advanced users
 >
@@ -161,6 +157,20 @@ You can export and import not only the entire database, but also individual terr
 >**Install Google Drive on your computer**. In the program folder, the database is located in the *data.jsn* file. If you install the Google Drive client on your computer and place Rocket Ministry folder in a path that syncs with Google Drive, this file will be constantly synced to the cloud. So now, on your phone you will have access to the up-to-date version of the file at any time. You can import the *data.jsn* file directly into the program, not the exported copy.
 >
 >**File sync.ini**. If you create a file named *sync.ini* in the program folder on your computer and write in it the absolute path to a file (for example, *c:\Users\john\Desktop\mydata.txt*), then the application will automatically export data to this file every time on exit. This file will always contain an up-to-date copy of your data, which can be put in a path that is synchronized with Google Drive or any other cloud service. Moreover, if you specify the extension of this file as .doc or .docx, the export will be performed to an MS Office file. This can be handy when syncing via MS OneDrive.
+
+# Transfer of individual territories between devices and/or users
+
+You can export and import not only the entire database, but also individual territories. Thus you can back up a territory for yourself or share it with another user.
+
+To do this, select the territory (just enter it), then select *Settings* → *Export* and click *Territory* in the dialog box. This will create a data file with the same name as the selected territory. The import of such a file is performed in the usual way, with the only difference being that all data is not overwritten, but the loaded territory is simply added to the list of existing ones.
+
+If you need to share the territory to another user, the most convenient way to do this is with Gmail. When exporting, select not Google Drive, but Gmail. Enter the recipient's address. Then your recipient should open the received email (it will contain a large number of unreadable characters) and perform three actions:
+
+1. "Select all".
+
+2. "Copy".
+
+3. In Rocket Ministry, import data in the usual way (*Settings* → *Import*).
 
 # FAQ
 
