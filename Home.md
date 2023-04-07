@@ -150,7 +150,7 @@ In this way, you can easily create backups for yourself, transfer them to other 
 
 >### Tips for advanced users
 >
->**Alternative import method**. There is a second way to import data: open the data file in any text editor (it is a plain text file), copy all its content to the clipboard (make sure that the whole text is copied) and then again click on the *Import* button. In this way you can, for example, email a file to yourself, then open it in an editor and import it. The application automatically detects what is on the clipboard – a link to Google Drive or the actual contents of the file, and downloads what it needs. Hence, the import options are more flexible than working through Google Drive, but Google Drive is easier for regular users.
+>**Alternative import method**. There is a second way to import data: open the data file in any text editor (it is a plain text file), copy all its content to the clipboard (make sure that the whole text is copied) and then again click on the *Import* button. In this way you can, for example, email a file to yourself, then open it in an editor and import it. The application automatically detects what is on the clipboard – a link to Google Drive or the actual contents of the file, and downloads what it needs. Import via clipboard can be more convenient when sharing data with other users (see below).
 >
 >**Open file on PC**. If on Windows or Linux the data file is downloaded to the computer, you can simply drag it with the mouse onto the program window and it will load. In this case, the file extension is not important. By default, the computer version of the program exports the file without any extension at all, but technically it is a plain text file.
 >
@@ -158,7 +158,7 @@ In this way, you can easily create backups for yourself, transfer them to other 
 >
 >**File sync.ini**. If you create a file named *sync.ini* in the program folder on your computer and write in it the absolute path to a file (for example, *c:\Users\john\Desktop\mydata.txt*), then the application will automatically export data to this file every time on exit. This file will always contain an up-to-date copy of your data, which can be put in a path that is synchronized with Google Drive or any other cloud service. Moreover, if you specify the extension of this file as .doc or .docx, the export will be performed to an MS Office file. This can be handy when syncing via MS OneDrive.
 
-# Transfer of individual territories between devices and/or users
+# Sharing individual territories between users
 
 You can export and import not only the entire database, but also individual territories. This way, you can back up a territory for yourself, but a more popular scenario in this case is sharing it with another user. To do this, select a territory (just enter it), then select *Settings* → *Export* and click *Territory* on the dialog box. This will create a datafile with the same name as the selected territory.
 
