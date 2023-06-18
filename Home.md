@@ -56,7 +56,7 @@ An alternative (and not recommended) way is using the [APK file](https://github.
 
 ## Windows
 
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYKHSI4O7ec7X1NF442q3AHak567KvLmJXprmH3qeB-QwhN0j-y5ygp6u0YZ5rjTw1IKvDj1nWmxyWovHJbDegv3udNdW0uG5AZ2-7ROoRKQdBCpHtmXptk7cpTyC2PJlOZ8Ijy__UkJIdcaJTZpk2WSTyiTJo9Q97uLwPVHIhwB4r6OoWjyFq6Ns3Mw/s642/rm-win.png)
+![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYllcIPeXIoJweLEvCH1iVYe7ZYHI6tS_bhWJKhQRdNrMvajskQisC5tbP4klgcDuRpBJwITo8toIAveZXQwtdhdL_ne-52pt-qtrqgp9TV-y8KHW42ncW4rFhqLbnFhU1aBoWK6Pr2L3y5I0CsI0rDupZ2Da7wy_GvTe9Oi-H3edzMdONZBzQdopKrA/s802/win.png)
 
 *PC version of Rocket Ministry looks almost exactly the same as the mobile one thanks to Kivy framework.*
 
@@ -196,11 +196,11 @@ This is the work progress indicator. It represents the percentage of apartments 
 
 ## There was some kind of failure, and I lost some of the data (or all of it), what should I do?
 
-Open *Settings* → *Data* and click *Recover*. This way you can restore the backup copy that the program creates automatically.
+Open *Settings* → *Data* and click *Recover*. This way you can restore the backup copy that the program creates automatically. If the recovery did not lead to the desired result, stop working with the program, do not make any changes and contact support. There is another alternative way to recover data even after multiple changes.
 
 ## Is it possible to export data to a file in the device memory?
 
-For security purposes, Rocket Ministry does not request access to your device memory, so you cannot directly export to it. But this is still possible by installing [Total Commander](https://play.google.com/store/apps/details?id=com.ghisler.android.TotalCommander). This app allows you to do a regular export and specify any folder on your device as a target path. This is where the file will be saved. However, in order to import it back into the program, you will have to use the [alternative import method](https://github.com/antorix/Rocket-Ministry/wiki#tips-for-advanced-users).
+For security purposes, Rocket Ministry does not request access to your device memory, so you cannot directly export to it. We also believe that it's easier for the user to export to the cloud and import via a hyperlink than working with local files on the device. But this is still possible by installing [Total Commander](https://play.google.com/store/apps/details?id=com.ghisler.android.TotalCommander). This app allows you to do a regular export and specify any folder on your device as a target path. This is where the file will be saved. However, in order to import it back into the program, you will have to use the [alternative import method](https://github.com/antorix/Rocket-Ministry/wiki#tips-for-advanced-users).
 
 ## Why rocket? 🚀
 
@@ -208,12 +208,10 @@ Firstly, do not take the name too seriously 😅 Secondly, users from certain co
 
 # Support
 
-If nothing in this documentation solves your problem or question, support is available in one of three ways:
+If nothing in this documentation solves your problem or question, support is available in one of two ways:
 
 1. Email: [inoblogger@gmail.com](inoblogger@gmail.com).
 
 2. [Feedback form](https://github.com/antorix/Rocket-Ministry/issues/new) (create an issue).
-
-3. Via Telegram: either in the official chat of the project ([RocketMinistryChat](https://t.me/RocketMinistryChat)), or in personal messages ([rocketminister](https://t.me/rocketminister)).
 
 You may write in Russian or English.
