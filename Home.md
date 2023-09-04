@@ -58,15 +58,15 @@ An alternative (and not recommended) way is using the [APK file](https://github.
 
 ![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYllcIPeXIoJweLEvCH1iVYe7ZYHI6tS_bhWJKhQRdNrMvajskQisC5tbP4klgcDuRpBJwITo8toIAveZXQwtdhdL_ne-52pt-qtrqgp9TV-y8KHW42ncW4rFhqLbnFhU1aBoWK6Pr2L3y5I0CsI0rDupZ2Da7wy_GvTe9Oi-H3edzMdONZBzQdopKrA/s802/win.png)
 
-*PC version of Rocket Ministry looks almost exactly the same as the mobile one thanks to Kivy framework.*
+*PC version of Rocket Ministry looks almost exactly the same as the mobile one thanks to the Kivy framework.*
 
-There are two method to install, choose the one that suits you best:
+There are two installation methods, choose the one that suits you best:
 
 ### Method number 1, simplified
 
 1. Download the ZIP archive: **[rocket_ministry_win_install.zip](https://github.com/antorix/Rocket-Ministry/releases/download/Windows/rocket_ministry_win_install.zip)**.
 2. Move the *Rocket Ministry* folder somewhere, for example desktop.
-3. Run the file * Install Rocket Ministry *.
+3. Run the file *Install Rocket Ministry*.
 4. Run the file *Rocket Ministry*.
 
 ### Method number 2, classic
