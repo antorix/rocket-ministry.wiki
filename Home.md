@@ -150,9 +150,9 @@ In this way, you can easily create backups for yourself, transfer them to other 
 
 >### Tips for advanced users
 >
->**Alternative import method**. There is a second way to import data: open the data file in any text editor (it is a plain text file), copy all its content to the clipboard (make sure that the whole text is copied) and then again click on the *Import* button. In this way you can, for example, email a file to yourself, then open it in an editor and import it. The application automatically detects what is on the clipboard – a link to Google Drive or the actual contents of the file, and downloads what it needs. Import via clipboard can be more convenient when sharing data with other users (see below).
+>**Alternative import method**. There is a second way to import data using the clipboard: open the data file in any browser or text editor (it is a plain text file), copy all its content to the clipboard (make sure that the whole text is copied) and then again click on the *Import* button. In this way you can, for example, email a file to yourself, then open it in an editor and import it. The application automatically detects what is on the clipboard – a link to Google Drive or the actual contents of the file, and downloads what it needs. Import via clipboard can be more convenient when sharing data with other users.
 >
->**Open file on PC**. If on Windows or Linux the data file is downloaded to the computer, you can simply drag it with the mouse onto the program window and it will load. In this case, the file extension is not important. By default, the computer version of the program exports the file without any extension at all, but technically it is a plain text file.
+**Share the file with yourself via a messenger**. If you have exported the data file on your computer, you can now send it to yourself via Telegram or any other messenger and open it on your phone. Then just import the data using the method described in the previous paragraph.
 >
 >**Install Google Drive on your computer**. In the program folder, the database is located in the *data.jsn* file. If you install the Google Drive client on your computer and place Rocket Ministry folder in a path that syncs with Google Drive, this file will be constantly synced to the cloud. So now, on your phone you will have access to the up-to-date version of the file at any time. You can import the *data.jsn* file directly into the program, not the exported copy.
 >
@@ -200,7 +200,11 @@ Open *Settings* → *Data* and click *Recover*. This way you can restore the bac
 
 ## Is it possible to export data to a file in the device memory?
 
-For security purposes, Rocket Ministry does not request access to your device memory, so you cannot directly export to it. We also believe that it's easier for the user to export to the cloud and import via a hyperlink than working with local files on the device. But this is still possible by installing [Total Commander](https://play.google.com/store/apps/details?id=com.ghisler.android.TotalCommander). This app allows you to do a regular export and specify any folder on your device as a target path. This is where the file will be saved. However, in order to import it back into the program, you will have to use the [alternative import method](https://github.com/antorix/Rocket-Ministry/wiki#tips-for-advanced-users).
+For security purposes, Rocket Ministry does not request access to your device memory, so you cannot directly export to it. We also believe that it's easier for the user to export to the cloud and import via a hyperlink than working with local files on the device. But this is still possible by at least two methods:
+
+1. By installing the app [Total Commander](https://play.google.com/store/apps/details?id=com.ghisler.android.TotalCommander). It allows you to do a regular export and specify any folder on your device as a target path. This is where the file will be saved.
+
+If you now need to import data from such a file in your device memory, use the [alternative import method](https://github.com/antorix/Rocket-Ministry/wiki#tips-for-advanced-users).
 
 ## Why rocket? 🚀
 
