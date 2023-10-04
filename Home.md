@@ -105,7 +105,7 @@ You can also assign python3 to launch `.py` files and create a desktop icon for 
 
 1. Download the web installer **[rm_install.py](https://github.com/antorix/Rocket-Ministry/releases/download/Python/rm_install.py)**.
 2. Install Python 3.9.7 for Mac from [python.org](https://www.python.org/downloads/release/python-397/).
-3. Open IDLE shell and run the downloaded installer (`Run Module`) through it. Follow the installer's prompts.
+3. Open IDLE shell and run the downloaded installer (*Open* → *Run Module*) through it. Follow the installer's prompts.
 4. When the installation is complete, run the `main.py` file in the same way.
 
 Unfortunately, due to a lack of testing on Mac, launching the program is currently only possible through IDLE, and the program interface is not the most optimal, but yet quite functional.
