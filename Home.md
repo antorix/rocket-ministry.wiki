@@ -112,11 +112,11 @@ Unfortunately, due to a lack of testing on Mac, launching the program is current
 
 ## Condominiums and Floor Shrinking
 
-In Rocket Ministry, you can create two types of territories: a condominium (apartment building) and a regular territory. The difference is that a condominium has per-floor "grid" visualisation of apartments, but their numbers require only numerical values. Also, in a condominium you cannot rename or delete apartment or create new ones randomly. You can only re-arrange the number range and/or amount of floors on the "Apartments" screen. This is because the algorithm is based on the calculation of numbers.
+In Rocket Ministry, you can create two types of territories: a condominium (apartment building) and a regular territory. The difference is that a condominium has per-floor "grid" visualisation of apartments. In this mode, you cannot delete or rename an apartment, but you can reduce the total number of apartments on a floor.
 
-The app allows you to make any number of apartments on any floor. To do this, go to the details of **any apartment on the floor** and click on the "Shrink floor" button. This function allows to decrease the number of apartments on a floor to any amount, even zero. After each such decrease, the numbers in the whole unit are recalculated. However, only non-visited flats are recalculated. If a flat contains any visit information, its number and data remain unchanged, but visually it is shifted to the right (and may even move a floor up). However, if the last apartment has any visit data, then it will not be possible to shrink floors anymore in this unit, because otherwise this apartment would disappear which is inacceptable. But this only means that there are now exactly as many apartments as you requested.
+To do this, click on the scissor icon on the apartment’s pop-up window or *Decrease the amount of flats on this floor* button in the apartment’s settings. This function allows to decrease the number of apartments on a floor to any amount, even zero. After each such decrease, the numbers in the whole unit are recalculated. However, only non-visited flats are recalculated. If a flat contains any visit information, its number and data remain unchanged, but visually it is shifted to the right (and may even move a floor up). However, if the last apartment has any visit data, then it will not be possible to shrink floors anymore in this unit, because otherwise this apartment would disappear which is inacceptable. But this only means that there are now exactly as many apartments as you requested.
 
-**Example**. You have a 5-storey apartment block with only 2 apartments on the ground floor, and 4 on the rest, for a total of 18 (not 20, as would be the case with a uniform distribution 4x5). Add an entrance and specify the range: 1–18 apartments, 5 floors. The program creates two "extra" apartments 19 and 20 because it does not "know" where exactly they need to be removed. So, now click "Shrink floor" in any apartment of the ground floor two times. Now there are only 2 apartments left here. The numbers are recalculated, and the visited apartments will simply move to the right (this is why numeration is so crucial in the algorithm). That is it, our unit looks like it should:
+**Example**. You have a 5-storey apartment block with only 2 apartments on the ground floor, and 4 on the rest, for a total of 18 (not 20, as would be the case with a uniform distribution 4x5). Add an entrance and specify the range: 1–18 apartments, 5 floors. The program creates two "extra" apartments 19 and 20 because it does not "know" where exactly they need to be removed. So, now click on the scissors button in any apartment of the ground floor two times. Now there are only 2 apartments left here. The numbers are recalculated, and the visited apartments will simply move to the right (this is why numeration is so crucial in the algorithm). That is it, our unit looks like it should:
 
 ![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEic7Zoga9sBM9h0U7gBkQlbwmb5MgVqDtJyTCZNfbSB9ZntOKeeZoRP0RRIJ-7UdVBYHADmWK-2W5_3M5QSPCJ_xIFSMjkdFBHBwVg-BCMcNJS65hjJAXeyQUE3h38I6Nsqi3-AW2OvFTiXHPADAoAKJ7AXj9SZJMHI45oLXWfjBrjgbkOrDwD84DpFOg/s336/shrink-floors.png)
 
@@ -187,9 +187,13 @@ The new territory will be added to the application from the clipboard. When impo
 
 An apartment becomes dark gray when it contains any information (even a note or a phone number), but you have not assigned any color status to it. It is like a temporary color until you set a normal, full-fledged status. For this reason, it cannot be assigned explicitly. But if you still want to do it, it is technically possible if you 1) reset the apartment to unvisited status (by choosing a light gray color), 2) create any entry, and 3) press *Save* without selecting any color.
 
-## Why can't I delete the apartment?
+## Why can't I delete or rename an apartment in an entrance?
 
-In condominiums (apartment buildings), apartments are not removed, but only shifted by shrinking. Instead of deleting an apartment, there is an option to shrink floors, which allows you to move apartments from left to right on a floor and reduce their number. Moreover, this option is available only in the per-floor and absent in the list mode. For more information about condominiums, see [here](https://github.com/antorix/Rocket-Ministry/wiki#condominiums). A regular (non-condominium) territory is more flexible, here you can freely delete and rename houses.
+In the grid view, apartments can only be moved. To delete or rename an apartment, switch to the list view (button in the lower-right corner of the screen). In this case, the grid view will be reset, and in order to return to it you will need to set the number of floors once again.
+
+## How do I create an apartment with a letter in the number?
+
+Click on the *Add numbers with non-numeric characters* link on the *Apartments* screen. Now you can enter any apartment names separated by commas or in a column. But keep in mind that after this operation, the entrance will take the form of a simple list, because non-numeric characters are not allowed in the grid view.
 
 ## I accidentally shrank a floor and the apartment I need disappeared. Is it possible to return it back?
 
@@ -199,13 +203,9 @@ Yes, just recreate the original apartment number range in the *Apartments* windo
 
 Just adjust your report time manually by entering the desired number in the time counter on the *Report* page. You can enter any number up to zero. If you do not know exactly how many hours you have at the moment, open *Report* → *Log*, where all report updates are tracked. For example, you will see there at which time you last started the timer.
 
-## What does the percentage in brackets next to the territory mean?
-
-This is the work progress indicator. It represents the percentage of apartments with any of the six color statuses (except gray) to the total number of apartments in the territory.
-
 ## There was some kind of failure, and I lost some of the data (or all of it), what should I do?
 
-Open *Settings* → *Data* and click *Recover*. This way you can restore the backup copy that the program creates automatically. If the recovery did not lead to the desired result, stop working with the program, do not make any changes and contact support. There is another alternative way to recover data even after multiple changes.
+Open *Settings* → *Data* and click *Recover*. Choose a backup copy you want to recover. If the recovery did not lead to the desired result, stop working with the program, do not make any changes, and contact support.
 
 ## Is it possible to export data to a file in the device memory?
 
