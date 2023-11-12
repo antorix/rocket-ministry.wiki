@@ -116,7 +116,7 @@ To do this, click on the scissor icon on the apartment’s pop-up window or *Red
 
 **Example**. You have a 5-storey apartment block with only 2 apartments on the ground floor, and 4 on the rest, for a total of 18 (not 20, as would be the case with a uniform distribution 4x5). Add an entrance and specify the range: 1–18 apartments, 5 floors. The program creates two "extra" apartments 19 and 20 because it does not "know" where exactly they need to be removed. So, now click on the scissors button in any apartment of the ground floor two times. Now there are only 2 apartments left here. The numbers are recalculated, and the visited apartments will simply move to the right (this is why numeration is so crucial in the algorithm). That is it, our unit looks like it should:
 
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEic7Zoga9sBM9h0U7gBkQlbwmb5MgVqDtJyTCZNfbSB9ZntOKeeZoRP0RRIJ-7UdVBYHADmWK-2W5_3M5QSPCJ_xIFSMjkdFBHBwVg-BCMcNJS65hjJAXeyQUE3h38I6Nsqi3-AW2OvFTiXHPADAoAKJ7AXj9SZJMHI45oLXWfjBrjgbkOrDwD84DpFOg/s336/shrink-floors.png)
+![Reducing floors](https://github.com/antorix/Rocket-Ministry/assets/9825468/5e56b751-7bfa-4b03-a843-fc45e7e864e0)
 
 This approach allows to have a completely arbitrary number of apartments per floor, and Rocket Ministry is the only ministry application where this is done quickly and conveniently. When adding an entrance, the program simply creates "extra" apartments which you manually delete on those floors where they actually do not exist.
 
@@ -145,7 +145,7 @@ To import (on the same or another device):
 
 4. Click on the paperclip icon:
 
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhGnN6HqYkAXPDYUspxZStF1A5zRaR1Uj6TWXFmB7-fk7hoqZ9oynlbV2wIbAqW1WF2aaR0MrJ05la1YbxfrK0FI6kXsjVaEWmQ00SSi_3cf5wX9VgnEyFeONrwp-_7PguPGKvnY9vFWRE-vLL2VRs_DRAu83bOuEUls981xXtrAKJJhvNnavV8b5UQsA/s504/google-drive-share.png)
+![Share from Google Drive](https://github.com/antorix/Rocket-Ministry/assets/9825468/6d010c95-35c3-425d-8d40-f3ad3a5a30c4)
 
 (Make sure it says "Anyone on the internet with this link can view" below.)
 
