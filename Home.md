@@ -167,7 +167,7 @@ In this way, you can easily create backups for yourself, transfer them to other 
 
 # Sharing individual territories between users
 
-You can export and import not only the entire database, but also individual territories. This way, you can back up a territory for yourself, but a more popular scenario in this case is sharing it with another user. To do this, select a territory (just enter it), then select *Settings* → *Export* and click *Territory* on the dialog box. This will create a datafile with the same name as the selected territory.
+You can export and import not only the entire database, but also individual territories. This way, you can back up a territory for yourself, but a more popular scenario in this case is sharing it with another user. To do this, select a territory (just enter it), then select *Territory* → *Export territory*. This will create a datafile with the same name as the selected territory.
 
 If you need to share the territory with another user, it is convenient to do this using e-mail. Therefore, when exporting, select not Google Drive, but Gmail. Enter the recipient's email address and send the message. Then your recipient must open the received email – it will contain a large number of unreadable characters – and perform three actions:
 
