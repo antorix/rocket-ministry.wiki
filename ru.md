@@ -64,9 +64,7 @@
 
 ## Windows
 
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYllcIPeXIoJweLEvCH1iVYe7ZYHI6tS_bhWJKhQRdNrMvajskQisC5tbP4klgcDuRpBJwITo8toIAveZXQwtdhdL_ne-52pt-qtrqgp9TV-y8KHW42ncW4rFhqLbnFhU1aBoWK6Pr2L3y5I0CsI0rDupZ2Da7wy_GvTe9Oi-H3edzMdONZBzQdopKrA/s802/win.png)
-
-*Версия Rocket Ministry для ПК выглядит практически идентично мобильной благодаря фреймворку Kivy.*
+![Настольная версия](https://github.com/antorix/Rocket-Ministry/assets/9825468/90cbfd19-b892-4404-8899-cffe9b353834)
 
 Есть два способа, выберите тот, какой вам больше подходит:
 
