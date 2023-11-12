@@ -56,9 +56,7 @@ An alternative (and not recommended) way is using the [APK file](https://github.
 
 ## Windows
 
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYllcIPeXIoJweLEvCH1iVYe7ZYHI6tS_bhWJKhQRdNrMvajskQisC5tbP4klgcDuRpBJwITo8toIAveZXQwtdhdL_ne-52pt-qtrqgp9TV-y8KHW42ncW4rFhqLbnFhU1aBoWK6Pr2L3y5I0CsI0rDupZ2Da7wy_GvTe9Oi-H3edzMdONZBzQdopKrA/s802/win.png)
-
-*PC version of Rocket Ministry looks almost exactly the same as the mobile one thanks to the Kivy framework.*
+![PC Version](https://github.com/antorix/Rocket-Ministry/assets/9825468/90cbfd19-b892-4404-8899-cffe9b353834)
 
 There are two installation methods, choose the one that suits you best:
 
