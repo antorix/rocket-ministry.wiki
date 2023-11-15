@@ -125,13 +125,13 @@ This approach allows to have a completely arbitrary number of apartments per flo
 Rocket Ministry allows you to load a territory using a simple comma-separated list of addresses. To do this:
 
 1. Add a new regular (non-condominium) territory and give it some general name, such as "Territory #1".
-2. Add a single section with any name (although you can create several sections, and they will have separate lists).
+2. Add a single section with any name (you can create several sections too, and they will have their own separate lists).
 3. Click *Add houses*.
 4. Click *List*.
 5. Enter a list of addresses separated by commas or paste it from the clipboard.
 6. Click *Add*.
 
-Now you have a list of your addresses which can be both apartments and private houses.
+Now you have a list of your addresses which can be either apartments or standalone houses, as needed.
 
 # Data Synchronization and Backup
 
