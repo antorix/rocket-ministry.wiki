@@ -137,7 +137,7 @@ Now you have a list of your addresses which can be either apartments or standalo
 
 Rocket Ministry data can be exported and imported in a plain text file, which will be called `Rocket Ministry Data.txt`. On a mobile device, this file is saved to the *Documents* folder on your device. On a PC, you can select the folder yourself. To save data, open program settings (three bars in the top-right corner) → *Data* → *Save*. The saved file can be uploaded to the cloud, sent to someone via messenger, etc. To load data from a file, select *Download* and locate the required file in your device memory or a cloud service. 
 
->### Tips for PC users
+>### Two tips for advanced PC users
 >
 >**Install Google Drive on your computer**. In the program folder, the database is located in the `data.jsn` file. If you install the Google Drive client on your computer and place Rocket Ministry folder in a path that syncs with Google Drive, this file will be constantly synced to the cloud. So now, on your phone you will have access to the up-to-date version of the file at any time.
 >
