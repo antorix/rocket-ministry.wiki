@@ -36,9 +36,9 @@
 
 ✅ Every report update is logged with a date and time stamp.
 
-✅ Data backup in a simple text file.
+✅ Automatic data backup.
 
-✅ Transfer data between devices via Google Drive.
+✅ Easy transfer of data between devices in a simple text file.
 
 ✅ Export and import of individual territories.
 
