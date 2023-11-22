@@ -143,20 +143,6 @@ Rocket Ministry data can be exported and imported in a plain text file, which wi
 >
 >**Create file `sync.ini`**. If you create a file named `sync.ini` in the program folder on your computer and write in it the absolute path to a file (for example, `c:\Users\john\Desktop\mydata.txt`), then the application will automatically export data to this file every time on exit. This file will always contain an up-to-date copy of your data, which can be put in a path that is synchronized with Google Drive or any other cloud service.
 
-# Sharing individual territories between users
-
-You can export and import not only the entire database, but also individual territories. This way, you can back up a territory for yourself, but a more popular scenario in this case is sharing it with another user. To do this, select a territory (just enter it), then select *Territory* → *Export territory*. This will create a datafile with the same name as the selected territory.
-
-If you need to share the territory with another user, it is convenient to do this using e-mail. Therefore, when exporting, select not Google Drive, but Gmail. Enter the recipient's email address and send the message. Then your recipient must open the received email – it will contain a large number of unreadable characters – and perform three actions:
-
-1. "Select all" (on the email's content).
-
-2. "Copy".
-
-3. In Rocket Ministry, import data in the usual way (*Settings* → *Import*).
-
-The new territory will be added to the application from the clipboard. When importing such a file, all your data is not overwritten, but the loaded territory is simply added to the already existing territories.
-
 # FAQ
 
 ## What does the dark gray color of the apartment mean and how do I set it?
