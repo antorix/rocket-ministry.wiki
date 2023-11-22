@@ -58,7 +58,7 @@
 
 ## Android
 
-Программа доступна в Play Маркете: **[https://play.google.com/store/apps/details?id=org.rocketministry](https://play.google.com/store/apps/details?id=org.rocketministry)**.
+Программа доступна в Play Маркете: [https://play.google.com/store/apps/details?id=org.rocketministry](https://play.google.com/store/apps/details?id=org.rocketministry).
 
 Альтернативный (и не рекомендуемый) способ – установить [APK-файл](https://github.com/antorix/Rocket-Ministry/releases/tag/Android). При использовании этого файла вам придется самостоятельно время от времени заходить на [эту страницу](https://github.com/antorix/Rocket-Ministry/releases/tag/Android), чтобы проверять обновления.
 
@@ -70,7 +70,7 @@
 
 ### Cпособ № 1, упрощенный
 
-1. Скачайте ZIP-архив: **[rocket_ministry_win_install.zip](https://github.com/antorix/Rocket-Ministry/releases/download/Windows/rocket_ministry_win_install.zip)**.
+1. Скачайте ZIP-архив: [rocket_ministry_win_install.zip](https://github.com/antorix/Rocket-Ministry/releases/download/Windows/rocket_ministry_win_install.zip).
 2. Перенесите папку *Rocket Ministry* куда-нибудь, например на рабочий стол.
 3. Запустите файл `Install Rocket Ministry.exe`.
 4. Запустите файл `Rocket Ministry.py`.
@@ -78,7 +78,7 @@
 ### Способ № 2, классический
 
 1. Установите Python с официального сайта ([прямая ссылка](https://www.python.org/ftp/python/3.10.8/python-3.10.8-amd64.exe)). Используйте рекомендуемые настройки установки («Install Now»).
-2. Скачайте и запустите веб-установщик **[rm_install.py](https://github.com/antorix/Rocket-Ministry/releases/download/Python/rm_install.py)** и следуйте его подсказкам.
+2. Скачайте и запустите веб-установщик [rm_install.py](https://github.com/antorix/Rocket-Ministry/releases/download/Python/rm_install.py) и следуйте его подсказкам.
 3. Запустите программу с помощью иконки на рабочем столе.
 
 ### Возможные проблемы при установке на Windows
@@ -99,7 +99,7 @@
 
 `sudo apt-get install python3-tk`
 
-2. Скачайте и запустите веб-установщик **[rm_install.py](https://github.com/antorix/Rocket-Ministry/releases/download/Python/rm_install.py)** и следуйте его подсказкам. В выбранном вами месте появится папка с файлами Rocket Ministry.
+2. Скачайте и запустите веб-установщик [rm_install.py](https://github.com/antorix/Rocket-Ministry/releases/download/Python/rm_install.py) и следуйте его подсказкам. В выбранном вами месте появится папка с файлами Rocket Ministry.
 
 3. Откройте терминал в папке приложения и введите:
 
@@ -109,7 +109,7 @@
 
 ## Mac
 
-1. Скачайте веб-установщик **[rm_install.py](https://github.com/antorix/Rocket-Ministry/releases/download/Python/rm_install.py)**.
+1. Скачайте веб-установщик [rm_install.py](https://github.com/antorix/Rocket-Ministry/releases/download/Python/rm_install.py).
 2. Установите версию Python 3.9.7 для Mac с сайта [python.org](https://www.python.org/downloads/release/python-397/).
 3. Откройте оболочку IDLE и запустите через нее загруженный установщик (*Open* → *Run Module*). Следуйте подсказкам установщика.
 4. Когда установка завершится, таким же способом запустите файл `main.py`.
