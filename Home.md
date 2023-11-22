@@ -50,7 +50,7 @@
 
 ## Android
 
-Download from the Google Play Store: **[play.google.com/store/apps/details?id=org.rocketministry](https://play.google.com/store/apps/details?id=org.rocketministry)**.
+Download from the Google Play Store: [play.google.com/store/apps/details?id=org.rocketministry](https://play.google.com/store/apps/details?id=org.rocketministry).
 
 An alternative (and not recommended) way is using the [APK file](https://github.com/antorix/Rocket-Ministry/releases/tag/Android). If you install this file, you will have to track updates manually by visiting [this page](https://github.com/antorix/Rocket-Ministry/releases/tag/Android) from time to time.
 
@@ -62,26 +62,26 @@ There are two installation methods, choose the one that suits you best:
 
 ### Method number 1, simplified
 
-1. Download the ZIP archive: **[rocket_ministry_win_install.zip](https://github.com/antorix/Rocket-Ministry/releases/download/Windows/rocket_ministry_win_install.zip)**.
+1. Download the ZIP archive: [rocket_ministry_win_install.zip](https://github.com/antorix/Rocket-Ministry/releases/download/Windows/rocket_ministry_win_install.zip).
 2. Move the *Rocket Ministry* folder somewhere, for example desktop.
-3. Run the file *Install Rocket Ministry*.
-4. Run the file *Rocket Ministry*.
+3. Run the file `Install Rocket Ministry.exe`.
+4. Run the file `Rocket Ministry.py`.
 
 ### Method number 2, classic
 
 1. Install Python from the official website ([direct link](https://www.python.org/ftp/python/3.10.8/python-3.10.8-amd64.exe)). Use the recommended installation settings (“Install Now”).
-2. Download and run the web installer **[rm_install.py](https://github.com/antorix/Rocket-Ministry/releases/download/Python/rm_install.py)** and follow its prompts.
+2. Download and run the web installer [rm_install.py](https://github.com/antorix/Rocket-Ministry/releases/download/Python/rm_install.py) and follow its prompts.
 3. Launch the program using the desktop icon.
 
 ### Possible Issues with Installing on Windows
 
 A few tips in case both of the above methods failed in your case. Before installation, make sure the *Rocket Ministry* folder is unzipped and placed in a path where it will be convenient for you to keep. Best is the Desktop folder or Documents. Do not run the installation inside the archive, which may not work. Even if it works, the program will end up in a temporary folder (usually `AppData\Local\Temp\_tc\`) where it will be difficult for you to find it.
 
-Then make sure Python is installed on the system. This can be checked by the presence of its icons in the programs list (*Python 3.10*, *IDLE*, etc.). If Python is installed, then a simple click on *Rocket Ministry.py* file will launch the application in any case. This will happen either immediately or after a few seconds if you need to download the program files. The *Rocket Ministry.py* file determines if the program files are available, and if not, it downloads the installer for their download (Internet connection is needed) and then launches the application. If nothing needs to be downloaded, it just launches the application.
+Then make sure Python is installed on the system. This can be checked by the presence of its icons in the programs list (*Python 3.10*, *IDLE*, etc.). If Python is installed, then a simple click on `Rocket Ministry.py` file will launch the application in any case. This will happen either immediately or after a few seconds if you need to download the program files. The `Rocket Ministry.py` file determines if the program files are available, and if not, it downloads the installer for their download (Internet connection is needed) and then launches the application. If nothing needs to be downloaded, it just launches the application.
 
 Before the first launch of the program, two icons are automatically created: on the desktop and in the programs list. Afterwards, Rocket Ministry can be launched using any of these icons.
 
-If you decide to move the *Rocket Ministry* folder to another location, run *create_shortcuts.vbs* file to recreate the icons on the desktop and in the program list.
+If you decide to move the *Rocket Ministry* folder to another location, run `create_shortcuts.vbs` file to recreate the icons on the desktop and in the program list.
 
 ## Linux
 
@@ -91,7 +91,7 @@ If you decide to move the *Rocket Ministry* folder to another location, run *cre
 
 `sudo apt-get install python3-tk`
 
-2. Download and run the web installer **[rm_install.py](https://github.com/antorix/Rocket-Ministry/releases/download/Python/rm_install.py)** and follow its prompts. A folder containing the Rocket Ministry files will appear in the location you selected.
+2. Download and run the web installer [rm_install.py](https://github.com/antorix/Rocket-Ministry/releases/download/Python/rm_install.py) and follow its prompts. A folder containing the Rocket Ministry files will appear in the location you selected.
 
 3. Open a terminal in the application folder and type:
 
@@ -101,14 +101,14 @@ You can also assign python3 to launch `.py` files and create a desktop icon for 
 
 ## Mac
 
-1. Download the web installer **[rm_install.py](https://github.com/antorix/Rocket-Ministry/releases/download/Python/rm_install.py)**.
+1. Download the web installer [rm_install.py](https://github.com/antorix/Rocket-Ministry/releases/download/Python/rm_install.py).
 2. Install Python 3.9.7 for Mac from [python.org](https://www.python.org/downloads/release/python-397/).
 3. Open IDLE shell and run the downloaded installer (*Open* → *Run Module*) through it. Follow the installer's prompts.
 4. When the installation is complete, run the `main.py` file in the same way.
 
 Unfortunately, due to a lack of testing on Mac, launching the program is currently only possible through IDLE, and the program interface is not the most optimal, but yet quite functional.
 
-## Condominiums and Floor Shrinking
+## Condominiums and Reducing Floors
 
 In Rocket Ministry, you can create two types of territories: a condominium (apartment building) and a regular territory. The difference is that a condominium has per-floor "grid" visualisation of apartments. In this mode, you cannot delete or rename an apartment, but you can reduce the total number of apartments on a floor.
 
@@ -133,37 +133,17 @@ Rocket Ministry allows you to load a territory using a simple comma-separated li
 
 Now you have a list of your addresses which can be either apartments or standalone houses, as needed.
 
-# Data Synchronization and Backup
+# Data Synchronization and Transfer
 
-Rocket Ministry implements data transfer without downloading to the device - using only Google Drive. When exporting data, specify Google Drive, and your data will be uploaded to the cloud.
+# Synchronization and data transfer
 
-To import (on the same or another device):
+Rocket Ministry data can be exported and imported in a plain text file, which will be called `Rocket Ministry Data.txt`. On a mobile device, this file is saved to the *Documents* folder on your device. On a PC, you can select the folder yourself. To save data, open program settings (three bars in the top-right corner) → *Data* → *Save*. The saved file can be uploaded to the cloud, sent to someone via messenger, etc. To load data from a file, select *Download* and locate the required file in your device memory or a cloud service. 
 
-1. Open Google Drive and click on the data file you want to upload (by default it is named *Rocket Ministry Data*).
-
-3. Click *Manage access* → *Change* → *Restricted* → *Anyone with the link*.
-
-4. Click on the paperclip icon:
-
-![Share from Google Drive](https://github.com/antorix/Rocket-Ministry/assets/9825468/6d010c95-35c3-425d-8d40-f3ad3a5a30c4)
-
-(Make sure it says "Anyone on the internet with this link can view" below.)
-
-5. Click *Settings* → *Import* in Rocket Ministry.
-
-The data will be downloaded from the link copied to the clipboard. You can import a file on PC in exactly the same way, just the above buttons will have slightly different names in the web browser.
-
-In this way, you can easily create backups for yourself, transfer them to other devices, and synchronize data between your phone and computer.
-
->### Tips for advanced users
+>### Tips for PC users
 >
->**Alternative import method**. There is a second way to import data using the clipboard: open the data file in any browser or text editor (it is a plain text file), copy all its content to the clipboard (make sure that the whole text is copied) and then again click on the *Import* button. In this way you can, for example, email a file to yourself, then open it in an editor and import it. The application automatically detects what is on the clipboard – a link to Google Drive or the actual contents of the file, and downloads what it needs. Import via clipboard can be more convenient when sharing data with other users.
+>**Install Google Drive on your computer**. In the program folder, the database is located in the `data.jsn` file. If you install the Google Drive client on your computer and place Rocket Ministry folder in a path that syncs with Google Drive, this file will be constantly synced to the cloud. So now, on your phone you will have access to the up-to-date version of the file at any time.
 >
->**Share the file with yourself via a messenger**. If you have exported the data file on your computer, you can now send it to yourself via Telegram or any other messenger and open it on your phone. Then just import the data using the method described in the previous paragraph.
->
->**Install Google Drive on your computer**. In the program folder, the database is located in the *data.jsn* file. If you install the Google Drive client on your computer and place Rocket Ministry folder in a path that syncs with Google Drive, this file will be constantly synced to the cloud. So now, on your phone you will have access to the up-to-date version of the file at any time. You can import the *data.jsn* file directly into the program, not the exported copy.
->
->**File sync.ini**. If you create a file named *sync.ini* in the program folder on your computer and write in it the absolute path to a file (for example, *c:\Users\john\Desktop\mydata.txt*), then the application will automatically export data to this file every time on exit. This file will always contain an up-to-date copy of your data, which can be put in a path that is synchronized with Google Drive or any other cloud service. Moreover, if you specify the extension of this file as .doc or .docx, the export will be performed to an MS Office file. This can be handy when syncing via MS OneDrive.
+>**Create file `sync.ini`**. If you create a file named `sync.ini` in the program folder on your computer and write in it the absolute path to a file (for example, `c:\Users\john\Desktop\mydata.txt`), then the application will automatically export data to this file every time on exit. This file will always contain an up-to-date copy of your data, which can be put in a path that is synchronized with Google Drive or any other cloud service.
 
 # Sharing individual territories between users
 
@@ -204,16 +184,6 @@ Just adjust your report time manually by entering the desired number in the time
 ## There was some kind of failure, and I lost some of the data (or all of it), what should I do?
 
 Open *Settings* → *Data* and click *Recover*. Choose a backup copy you want to recover. If the recovery did not lead to the desired result, stop working with the program, do not make any changes, and contact support.
-
-## Is it possible to export data to a file in the device memory?
-
-For security purposes, Rocket Ministry does not request access to your device memory, so you cannot directly export to it. We also believe that it's easier for the user to export to the cloud and import via a hyperlink than working with local files on the device. But this is still possible by at least two methods:
-
-1. Via Google Drive. Simply export your data to Google Drive and then download the file from there to your device.
-
-2. By installing the app [Total Commander](https://play.google.com/store/apps/details?id=com.ghisler.android.TotalCommander). It allows you to do a regular export and specify any folder on your device as a target path. This is where the file will be saved.
-
-If you now need to import data from such a file in your device memory, use the [alternative import method](https://github.com/antorix/Rocket-Ministry/wiki#tips-for-advanced-users).
 
 ## Why rocket? 🚀
 
