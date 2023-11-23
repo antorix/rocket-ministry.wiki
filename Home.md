@@ -75,7 +75,7 @@ There are two installation methods, choose the one that suits you best:
 
 ### Possible Issues with Installing on Windows
 
-A few tips in case both of the above methods failed in your case. Before installation, make sure the *Rocket Ministry* folder is unzipped and placed in a path where it will be convenient for you to keep. Best is the Desktop folder or Documents. Do not run the installation inside the archive, which may not work. Even if it works, the program will end up in a temporary folder (usually `AppData\Local\Temp\_tc\`) where it will be difficult for you to find it.
+A few tips in case of issues. Before installation, make sure the *Rocket Ministry* folder is unzipped and placed in a path where it will be convenient for you to keep. Best is the Desktop folder or Documents. Do not run the installation inside the archive, which may not work. Even if it works, the program will end up in a temporary folder (usually `AppData\Local\Temp\_tc\`) where it will be difficult for you to find it.
 
 Then make sure Python is installed on the system. This can be checked by the presence of its icons in the programs list (*Python 3.10*, *IDLE*, etc.). If Python is installed, then a simple click on `Rocket Ministry.py` file will launch the application in any case. This will happen either immediately or after a few seconds if you need to download the program files. The `Rocket Ministry.py` file determines if the program files are available, and if not, it downloads the installer for their download (Internet connection is needed) and then launches the application. If nothing needs to be downloaded, it just launches the application.
 
