@@ -108,7 +108,7 @@ You can also assign python3 to launch `.py` files and create a desktop icon for 
 
 Unfortunately, due to a lack of testing on Mac, launching the program is currently only possible through IDLE, and the program interface is not the most optimal, but yet quite functional.
 
-## Condominiums and Reducing Floors
+# Condominiums and Reducing Floors
 
 In Rocket Ministry, you can create two types of territories: a condominium (apartment building) and a regular territory. The difference is that a condominium has per-floor "grid" visualisation of apartments. In this mode, you cannot delete or rename an apartment, but you can reduce the total number of apartments on a floor.
 
