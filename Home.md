@@ -2,11 +2,11 @@
 
 ✅ Track date and time of calls, placements, videos, return visits, and service time automatically.
 
-✅ Real contact book: all interested persons from all territories in one place sorted by name, address, phone, or note.
+✅ Real contact book: all interested persons from all territories in one place sorted by name, address, and the last visit date.
 
 ✅ Call contacts directly from the app.
 
-✅ Create two types of territories: regular and condominium (apartment buildings) with unique per-floor "grid" view mode.
+✅ Create two types of territories: regular and condominium (apartment buildings) with per-floor "grid" view mode.
 
 ✅ Add new houses/addresses using a simple comma-separated list of names.
 
@@ -28,11 +28,11 @@
 
 ✅ For pioneers: monthly and yearly statistics with indication of hours behind/ahead of requirement, hourly credit.
 
-✅ Feature to quickly enter a phone number without entering the apartment.
+✅ Quickly enter a phone number without entering the apartment.
 
 ✅ Export all phone numbers in a territory to cloud/messenger.
 
-✅ Versions for Android, Windows and Linux: see the official website of the project.
+✅ PC version (Windows, Linux, Mac – see the official website of the project).
 
 ✅ Every report update is logged with a date and time stamp.
 
@@ -42,7 +42,7 @@
 
 ✅ Export and import of individual territories.
 
-✅ High security: the app does not require access to the device's memory; instant wipe of all data; open source on GitHub.
+✅ High security: instant wipe of all data; the app does not require access to the Internet; open source on GitHub.
 
 ✅ 9 interface themes.
 
