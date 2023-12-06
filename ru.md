@@ -77,9 +77,10 @@
 
 ### Способ № 2, классический
 
-1. Установите Python с официального сайта ([прямая ссылка](https://www.python.org/ftp/python/3.10.8/python-3.10.8-amd64.exe)). Используйте рекомендуемые настройки установки («Install Now»).
-2. Скачайте и запустите веб-установщик [rm_install.py](https://github.com/antorix/Rocket-Ministry/releases/download/Python/rm_install.py) и следуйте его подсказкам.
-3. Запустите программу с помощью иконки на рабочем столе.
+1. Скачайте Python с официального сайта ([прямая ссылка для Windows](https://www.python.org/ftp/python/3.10.8/python-3.10.8-amd64.exe)).
+2. Установите Python с настройками по умолчанию (нажмите *Install Now?).
+3. Скачайте и запустите веб-установщик Rocket Ministry [rm_install.py](https://github.com/antorix/Rocket-Ministry/releases/download/Python/rm_install.py) и следуйте его подсказкам.
+4. Запустите программу с помощью иконки на рабочем столе, которая должна появиться.
 
 ### Возможные проблемы при установке на Windows
 
@@ -109,9 +110,9 @@
 
 ## Mac
 
-1. Скачайте веб-установщик [rm_install.py](https://github.com/antorix/Rocket-Ministry/releases/download/Python/rm_install.py).
-2. Установите версию Python 3.9.7 для Mac с сайта [python.org](https://www.python.org/downloads/release/python-397/).
-3. Откройте оболочку IDLE и запустите через нее загруженный установщик (*Open* → *Run Module*). Следуйте подсказкам установщика.
+1. Установите версию Python 3.9.7 для Mac с сайта [python.org](https://www.python.org/downloads/release/python-397/).
+2. Скачайте веб-установщик [rm_install.py](https://github.com/antorix/Rocket-Ministry/releases/download/Python/rm_install.py).
+3. Откройте оболочку IDLE и запустите через нее установщик (*Open* → *Run Module*). Следуйте его подсказкам.
 4. Когда установка завершится, таким же способом запустите файл `main.py`.
 
 К сожалению, из-за недостатка тестирования на Mac запуск программы пока возможен только через IDLE, а интерфейс программы не самый оптимальный, но вполне рабочий.
