@@ -60,25 +60,9 @@ An alternative (and not recommended) way is using the [APK file](https://github.
 
 ### Installation steps
 
-1. Download and unpack a ZIP archive: [rocket_ministry_win_install.zip](https://github.com/antorix/Rocket-Ministry/releases/download/Windows/rocket_ministry_win_install.zip).
-2. Move the *Rocket Ministry* folder somewhere, for example the desktop.
-3. Run the file `Install Rocket Ministry.exe` and follow its prompts.
-
-The program will launch on its own. An application icon will also appear on your desktop.
-
-> If necessary, you can install the Python version you need from the official website python.org. In this case, to install Rocket Ministry, download and run the web installer [rm_install.py](https://github.com/antorix/Rocket-Ministry/releases/download/Python/rm_install.py). Follow its prompts: it will download Rocket Ministry on its own and create the desktop icon.
-
-### Possible Issues with Installing on Windows
-
-A few tips in case of issues. Before installation, make sure the *Rocket Ministry* folder is unzipped and placed in a path where it will be convenient for you to keep. Best is the Desktop folder or Documents. Do not run the installation inside the archive, which may not work. Even if it works, the program will end up in a temporary folder (usually `AppData\Local\Temp\_tc\`) where it will be difficult for you to find it.
-
-Then make sure Python is installed on the system. This can be checked by the presence of its icons in the programs list (*Python 3.10*, *IDLE*, etc.). (If you have installed Python on your own, it is important to note that the Kivy library that Rocket Ministry is based upon may not support the latest version of Python. In this case you will have to either downgrade your Python installation or install an older version side by side. You can find the supported version number at official website kivy.org. Python 3.10.8 was tested and works perfectly.)
-
-If Python of the proper version is installed, then a simple click on `Rocket Ministry.py` file will launch the application in any case. This will happen either immediately or after a few seconds if you need to download the program files. The `Rocket Ministry.py` file determines if the program files are available, and if not, it downloads the installer for their download (Internet connection is needed) and then launches the application. If nothing needs to be downloaded, it just launches the application.
-
-Before the first launch of the program, two icons are automatically created: on the desktop and in the programs list. Afterwards, Rocket Ministry can be launched using any of these icons.
-
-If you decide to move the *Rocket Ministry* folder to another location, run `create_shortcuts.vbs` file to recreate the icons on the desktop and in the program list.
+1. Install Python from the Microsoft Store using [link](https://apps.microsoft.com/detail/9PJPW5LDXLZ5?hl=en-us&gl=US).
+2. Download [self-extracting archive with the program](https://github.com/antorix/Rocket-Ministry/releases/download/exe/rocket_ministry_install.exe).
+3. Run the `Rocket Ministry.exe` file.
 
 ## Linux
 
