@@ -58,21 +58,16 @@ An alternative (and not recommended) way is using the [APK file](https://github.
 
 ![PC Version](https://github.com/antorix/Rocket-Ministry/assets/9825468/90cbfd19-b892-4404-8899-cffe9b353834)
 
-There are two installation methods, choose the one that suits you best:
+### Installation steps
 
-### Method number 1, simplified
-
-1. Download the ZIP archive: [rocket_ministry_win_install.zip](https://github.com/antorix/Rocket-Ministry/releases/download/Windows/rocket_ministry_win_install.zip).
-2. Move the *Rocket Ministry* folder somewhere, for example desktop.
+1. Download and unpack a ZIP archive: [rocket_ministry_win_install.zip](https://github.com/antorix/Rocket-Ministry/releases/download/Windows/rocket_ministry_win_install.zip).
+2. Move the *Rocket Ministry* folder somewhere, for example the desktop.
 3. Run the file `Install Rocket Ministry.exe`.
 4. Run the file `Rocket Ministry.py`.
 
-### Method number 2, classic
+An application icon will appear on the desktop. Click on it to launch the program.
 
-1. Download Python from the official website ([direct link for Windows](https://www.python.org/ftp/python/3.10.8/python-3.10.8-amd64.exe)).
-2. Install it using the default installation settings (press *Install Now*).
-3. Download and run the Rocket Ministry web installer [rm_install.py](https://github.com/antorix/Rocket-Ministry/releases/download/Python/rm_install.py) and follow its prompts.
-4. Launch the program using the desktop icon which should appear.
+> If necessary, you can install the Python version you need from the official website python.org. In this case, to install Rocket Ministry, download and run the web installer [rm_install.py](https://github.com/antorix/Rocket-Ministry/releases/download/Python/rm_install.py). Follow its prompts: it will download Rocket Ministry on its own and create the desktop icon.
 
 ### Possible Issues with Installing on Windows
 
@@ -98,7 +93,7 @@ If you decide to move the *Rocket Ministry* folder to another location, run `cre
 
 `python3 main.py`
 
-You can also assign python3 to launch `.py` files and create a desktop icon for quick launch.
+You can also assign python3 to launch `.py` files and create a desktop icon for quick launch, a PNG icon file is included.
 
 ## Mac
 
