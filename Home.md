@@ -32,7 +32,7 @@
 
 ✅ Export all phone numbers in a territory to cloud/messenger.
 
-✅ PC version (Windows, Linux, Mac – see the official website of the project).
+✅ PC version (Windows, Linux, Mac).
 
 ✅ Every report update is logged with a date and time stamp.
 
