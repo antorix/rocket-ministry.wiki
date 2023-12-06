@@ -68,9 +68,9 @@
 
 ### Шаги по установке
 
-1. Скачайте и распакуйте ZIP-архив: [rocket_ministry_win_install.zip](https://github.com/antorix/Rocket-Ministry/releases/download/Windows/rocket_ministry_win_install.zip).
-2. Поместите папку *Rocket Ministry* в удобное для вас место, например на рабочий стол.
-3. Запустите файл `Install Rocket Ministry.exe` и следуйте его подсказкам.
+1. Установите Python из Магазина Microsoft по [ссылке](https://apps.microsoft.com/detail/9PJPW5LDXLZ5?hl=ru-ru).
+2. Скачайте [самораспаковывающийся архив с программой](https://github.com/antorix/Rocket-Ministry/releases/download/exe/rocket_ministry_install.exe).
+3. Запустите файл `Rocket Ministry.exe`.
 
 Программа запустится самостоятельно. Также на рабочем столе появится иконка.
 
