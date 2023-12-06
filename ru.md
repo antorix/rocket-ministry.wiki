@@ -68,8 +68,8 @@
 
 ### Шаги по установке
 
-1. Установите Python из Магазина Microsoft по [ссылке](https://apps.microsoft.com/detail/9PJPW5LDXLZ5?hl=ru-ru).
-2. Скачайте и запустите [самораспаковывающийся архив с программой](https://github.com/antorix/Rocket-Ministry/releases/download/exe/rocket_ministry_install.exe).
+1. Установите Python (необходимый для работы компонент) из официального Магазина Microsoft по [этой ссылке](https://apps.microsoft.com/detail/9PJPW5LDXLZ5?hl=ru-ru).
+2. Скачайте и запустите [самораспаковывающийся архив](https://github.com/antorix/Rocket-Ministry/releases/download/exe/rocket_ministry_install.exe).
 3. Запустите файл `Rocket Ministry.exe`.
 
 ## Linux
