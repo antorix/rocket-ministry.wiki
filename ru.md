@@ -66,21 +66,16 @@
 
 ![Настольная версия](https://github.com/antorix/Rocket-Ministry/assets/9825468/90cbfd19-b892-4404-8899-cffe9b353834)
 
-Есть два способа, выберите тот, какой вам больше подходит:
+### Шаги по установке
 
-### Cпособ № 1, упрощенный
-
-1. Скачайте ZIP-архив: [rocket_ministry_win_install.zip](https://github.com/antorix/Rocket-Ministry/releases/download/Windows/rocket_ministry_win_install.zip).
+1. Скачайте и распакуйте ZIP-архив: [rocket_ministry_win_install.zip](https://github.com/antorix/Rocket-Ministry/releases/download/Windows/rocket_ministry_win_install.zip).
 2. Поместите папку *Rocket Ministry* в удобное для вас место, например на рабочий стол.
 3. Запустите файл `Install Rocket Ministry.exe`.
 4. Запустите файл `Rocket Ministry.py`.
 
-### Способ № 2, классический
+На рабочем столе появится иконка приложения. По ней можно запускать программу.
 
-1. Скачайте Python с официального сайта ([прямая ссылка для Windows](https://www.python.org/ftp/python/3.10.8/python-3.10.8-amd64.exe)).
-2. Установите Python с настройками по умолчанию (нажмите *Install Now?).
-3. Скачайте и запустите веб-установщик Rocket Ministry [rm_install.py](https://github.com/antorix/Rocket-Ministry/releases/download/Python/rm_install.py) и следуйте его подсказкам.
-4. Запустите программу с помощью иконки на рабочем столе, которая должна появиться.
+> Если необходимо, вы можете самостоятельно установить Python нужной вам версии с официального сайта python.org. В этом случае для установки Rocket Ministry cкачайте и запустите веб-установщик [rm_install.py](https://github.com/antorix/Rocket-Ministry/releases/download/Python/rm_install.py). Следуйте его подсказкам – он самостоятельно скачает Rocket Ministry и создаст иконку на рабочем столе.
 
 ### Возможные проблемы при установке на Windows
 
@@ -106,7 +101,7 @@
 
 `python3 main.py`
 
-Также можно назначить python3 на запуск файлов типа .py и создать иконку на рабочем столе для быстрого запуска.
+Также можно назначить python3 на запуск файлов типа .py и создать иконку на рабочем столе для быстрого запуска, файл иконки в PNG прилагается.
 
 ## Mac
 
