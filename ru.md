@@ -70,10 +70,9 @@
 
 1. Скачайте и распакуйте ZIP-архив: [rocket_ministry_win_install.zip](https://github.com/antorix/Rocket-Ministry/releases/download/Windows/rocket_ministry_win_install.zip).
 2. Поместите папку *Rocket Ministry* в удобное для вас место, например на рабочий стол.
-3. Запустите файл `Install Rocket Ministry.exe`.
-4. Запустите файл `Rocket Ministry.py`.
+3. Запустите файл `Install Rocket Ministry.exe` и следуйте его подсказкам.
 
-На рабочем столе появится иконка приложения. По ней можно запускать программу.
+Программа запустится самостоятельно. Также на рабочем столе появится иконка.
 
 > Если необходимо, вы можете самостоятельно установить Python нужной вам версии с официального сайта python.org. В этом случае для установки Rocket Ministry cкачайте и запустите веб-установщик [rm_install.py](https://github.com/antorix/Rocket-Ministry/releases/download/Python/rm_install.py). Следуйте его подсказкам – он самостоятельно скачает Rocket Ministry и создаст иконку на рабочем столе.
 
