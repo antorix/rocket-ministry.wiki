@@ -62,10 +62,9 @@ An alternative (and not recommended) way is using the [APK file](https://github.
 
 1. Download and unpack a ZIP archive: [rocket_ministry_win_install.zip](https://github.com/antorix/Rocket-Ministry/releases/download/Windows/rocket_ministry_win_install.zip).
 2. Move the *Rocket Ministry* folder somewhere, for example the desktop.
-3. Run the file `Install Rocket Ministry.exe`.
-4. Run the file `Rocket Ministry.py`.
+3. Run the file `Install Rocket Ministry.exe` and follow its prompts.
 
-An application icon will appear on the desktop. Click on it to launch the program.
+The program will launch on its own. An application icon will also appear on your desktop.
 
 > If necessary, you can install the Python version you need from the official website python.org. In this case, to install Rocket Ministry, download and run the web installer [rm_install.py](https://github.com/antorix/Rocket-Ministry/releases/download/Python/rm_install.py). Follow its prompts: it will download Rocket Ministry on its own and create the desktop icon.
 
