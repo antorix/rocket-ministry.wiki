@@ -69,9 +69,10 @@ There are two installation methods, choose the one that suits you best:
 
 ### Method number 2, classic
 
-1. Install Python from the official website ([direct link](https://www.python.org/ftp/python/3.10.8/python-3.10.8-amd64.exe)). Use the recommended installation settings (“Install Now”).
-2. Download and run the web installer [rm_install.py](https://github.com/antorix/Rocket-Ministry/releases/download/Python/rm_install.py) and follow its prompts.
-3. Launch the program using the desktop icon.
+1. Download Python from the official website ([direct link for Windows](https://www.python.org/ftp/python/3.10.8/python-3.10.8-amd64.exe)).
+2. Install it using the default installation settings (press *Install Now*).
+3. Download and run the Rocket Ministry web installer [rm_install.py](https://github.com/antorix/Rocket-Ministry/releases/download/Python/rm_install.py) and follow its prompts.
+4. Launch the program using the desktop icon which should appear.
 
 ### Possible Issues with Installing on Windows
 
@@ -101,10 +102,10 @@ You can also assign python3 to launch `.py` files and create a desktop icon for 
 
 ## Mac
 
-1. Download the web installer [rm_install.py](https://github.com/antorix/Rocket-Ministry/releases/download/Python/rm_install.py).
-2. Install Python 3.9.7 for Mac from [python.org](https://www.python.org/downloads/release/python-397/).
-3. Open IDLE shell and run the downloaded installer (*Open* → *Run Module*) through it. Follow the installer's prompts.
-4. When the installation is complete, run the `main.py` file in the same way.
+1. Install Python 3.9.7 for Mac from [python.org](https://www.python.org/downloads/release/python-397/).
+2. Download the web installer [rm_install.py](https://github.com/antorix/Rocket-Ministry/releases/download/Python/rm_install.py).
+3. Open IDLE shell and run the installer (*Open* → *Run Module*) through it. Follow the installer's prompts.
+4. When the installation is complete, run `main.py` file in the same way.
 
 Unfortunately, due to a lack of testing on Mac, launching the program is currently only possible through IDLE, and the program interface is not the most optimal, but yet quite functional.
 
