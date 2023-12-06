@@ -44,7 +44,7 @@
 
 ✅ High security: instant wipe of all data; the app does not require access to the Internet; open source on GitHub.
 
-✅ 9 interface themes.
+✅ 8 interface themes.
 
 # Installation and Settings
 
@@ -112,7 +112,7 @@ Unfortunately, due to a lack of testing on Mac, launching the program is current
 
 In Rocket Ministry, you can create two types of territories: a condominium (apartment building) and a regular territory. The difference is that a condominium has per-floor "grid" visualisation of apartments. In this mode, you cannot delete or rename an apartment, but you can reduce the total number of apartments on a floor.
 
-To do this, click on the scissor icon on the apartment’s pop-up window or *Reduce the amount of flats on this floor* button in the apartment’s settings. This function allows to reduce the number of apartments on a floor to any amount, even zero. After each such reduce, the numbers in the whole unit are recalculated. However, only non-visited flats are recalculated. If a flat contains any visit information, its number and data remain unchanged, but visually it is shifted to the right (and may even move a floor up). However, if the last apartment has any visit data, then it will not be possible to shrink floors anymore in this unit, because otherwise this apartment would disappear which is inacceptable. But this only means that there are now exactly as many apartments as you requested.
+To do this, click on the scissor icon on the apartment’s pop-up window. This function allows to reduce the number of apartments on a floor to any amount, even zero. After each such reduce, the numbers in the whole unit are recalculated. If a flat contains any visit information, its number and data remain unchanged, but visually it is shifted to the right (and may even move a floor up). However, if the last apartment has any visit data, then it will not be possible to shrink floors anymore in this unit, because otherwise this apartment would disappear which is inacceptable. But this only means that there are now exactly as many apartments as you requested.
 
 **Example**. You have a 5-storey apartment block with only 2 apartments on the ground floor, and 4 on the rest, for a total of 18 (not 20, as would be the case with a uniform distribution 4x5). Add an entrance and specify the range: 1–18 apartments, 5 floors. The program creates two "extra" apartments 19 and 20 because it does not "know" where exactly they need to be removed. So, now click on the scissors button in any apartment of the ground floor two times. Now there are only 2 apartments left here. The numbers are recalculated, and the visited apartments will simply move to the right (this is why numeration is so crucial in the algorithm). That is it, our unit looks like it should:
 
@@ -127,8 +127,8 @@ Rocket Ministry allows you to load a territory using a simple comma-separated li
 1. Add a new regular (non-condominium) territory and give it some general name, such as "Territory #1".
 2. Add a single section with any name (you can create several sections too, and they will have their own separate lists).
 3. Click *Add houses*.
-4. Click *List*.
-5. Enter a list of addresses separated by commas or paste it from the clipboard.
+4. Click *Add addresses as a list*.
+5. Enter a list of addresses separated by commas or line breaks or paste them from the clipboard.
 6. Click *Add*.
 
 Now you have a list of your addresses which can be either apartments or standalone houses, as needed.
@@ -147,7 +147,7 @@ Rocket Ministry data can be exported and imported in a plain text file, which wi
 
 ## What does the dark gray color of the apartment mean and how do I set it?
 
-An apartment becomes dark gray when it contains any information (even a note or a phone number), but you have not assigned any color status to it. It is like a temporary color until you set a normal, full-fledged status. For this reason, it cannot be assigned explicitly. But if you still want to do it, it is technically possible if you 1) reset the apartment to unvisited status (by choosing a light gray color), 2) create any entry, and 3) press *Save* without selecting any color.
+An apartment becomes dark gray when it contains any information (even a note or a phone number), but you have not assigned any color status to it. This can happen if on your first call you did not click on the color button, but simply quit using the *Back* button. It is like a temporary color until you set a normal, full-fledged status. For this reason, it cannot be assigned explicitly. But if you still want to do it, it is technically possible if you 1) reset the apartment to unvisited status (by choosing a light gray color), 2) create any entry, and 3) press the *Back* button.
 
 ## Why can't I delete or rename an apartment in an entrance?
 
