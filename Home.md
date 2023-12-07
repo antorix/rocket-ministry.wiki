@@ -61,8 +61,10 @@ An alternative (and not recommended) way is using the [APK file](https://github.
 ### Installation steps
 
 1. Install Python from the Microsoft Store using [this link](https://apps.microsoft.com/detail/9PJPW5LDXLZ5?hl=en-us&gl=US).
-2. Download and unpack the [self-extracting archive with the program](https://github.com/antorix/Rocket-Ministry/releases/download/exe/rocket_ministry_install.exe).
-3. Run the `Rocket Ministry.exe` file.
+2. Download and unpack the [archive with the program](https://github.com/antorix/Rocket-Ministry/archive/refs/heads/master.zip).
+3. Run the `Rocket Ministry.vbs` file.
+
+An icon will appear on your desktop that you may use to launch the program from now on.
 
 ## Linux
 
