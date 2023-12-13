@@ -56,7 +56,7 @@ An alternative (and not recommended) way is using the [APK file](https://github.
 
 ## Windows
 
-![PC Version](https://github.com/antorix/Rocket-Ministry/assets/9825468/90cbfd19-b892-4404-8899-cffe9b353834)
+![PC version](https://github.com/antorix/Rocket-Ministry/assets/9825468/50490471-d535-4d4e-a1aa-b29b6da44883)
 
 ### Installation steps
 
@@ -108,10 +108,6 @@ Rocket Ministry data can be exported and imported in a plain text file, which wi
 ## What does the dark gray color of the apartment mean and how do I set it?
 
 An apartment becomes dark gray when it contains any information (even a note or a phone number), but you have not assigned any color status to it. This can happen if on your first call you did not click on the color button, but simply quit using the *Back* button. It is like a temporary color until you set a normal, full-fledged status. For this reason, it cannot be assigned explicitly. But if you still want to do it, it is technically possible if you 1) reset the apartment to unvisited status (by choosing a light gray color), 2) create any entry, and 3) press the *Back* button.
-
-## I accidentally shrank a floor and the apartment I need disappeared. Is it possible to return it back?
-
-Yes, just recreate the original apartment number range in the *Apartments* window. All content of all apartments will be preserved.
 
 ## I forgot to turn off the timer, and more time was recorded.
 
