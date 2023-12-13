@@ -4,13 +4,13 @@
 
 ✅ Real contact book: all interested persons from all territories in one place sorted by name, address, and the last visit date.
 
+✅ Robust system for editing apartments and floors.
+
 ✅ Call contacts directly from the app.
 
 ✅ Create two types of territories: regular and condominium (apartment buildings) with per-floor "grid" view mode.
 
 ✅ Add new houses/addresses using a simple comma-separated list of names.
-
-✅ Any amount of apartments on any floor of an apartment building.
 
 ✅ Search contacts by any field.
 
@@ -93,31 +93,6 @@ You can also assign python3 to launch `.py` files and create a desktop icon for 
 
 Unfortunately, due to a lack of testing on Mac, launching the program is currently only possible through IDLE, and the program interface is not the most optimal, but yet quite functional.
 
-# Condominiums and Reducing Floors
-
-In Rocket Ministry, you can create two types of territories: a condominium (apartment building) and a regular territory. The difference is that a condominium has per-floor "grid" visualisation of apartments. In this mode, you cannot delete or rename an apartment, but you can reduce the total number of apartments on a floor.
-
-To do this, click on the scissor icon on the apartment’s pop-up window. This function allows to reduce the number of apartments on a floor to any amount, even zero. After each such reduce, the numbers in the whole unit are recalculated. If a flat contains any visit information, its number and data remain unchanged, but visually it is shifted to the right (and may even move a floor up). However, if the last apartment has any visit data, then it will not be possible to shrink floors anymore in this unit, because otherwise this apartment would disappear which is inacceptable. But this only means that there are now exactly as many apartments as you requested.
-
-**Example**. You have a 5-storey apartment block with only 2 apartments on the ground floor, and 4 on the rest, for a total of 18 (not 20, as would be the case with a uniform distribution 4x5). Add an entrance and specify the range: 1–18 apartments, 5 floors. The program creates two "extra" apartments 19 and 20 because it does not "know" where exactly they need to be removed. So, now click on the scissors button in any apartment of the ground floor two times. Now there are only 2 apartments left here. The numbers are recalculated, and the visited apartments will simply move to the right (this is why numeration is so crucial in the algorithm). That is it, our unit looks like it should:
-
-![Reducing floors](https://github.com/antorix/Rocket-Ministry/assets/9825468/5e56b751-7bfa-4b03-a843-fc45e7e864e0)
-
-This approach allows to have a completely arbitrary number of apartments per floor, and Rocket Ministry is the only ministry application where this is done quickly and conveniently. When adding an entrance, the program simply creates "extra" apartments which you manually delete on those floors where they actually do not exist.
-
-# Loading Territory via List of Addresses
-
-Rocket Ministry allows you to load a territory using a simple comma-separated list of addresses. To do this:
-
-1. Add a new regular (non-condominium) territory and give it some general name, such as "Territory #1".
-2. Add a single section with any name (you can create several sections too, and they will have their own separate lists).
-3. Click *Add houses*.
-4. Click *Add addresses as a list*.
-5. Enter a list of addresses separated by commas or line breaks or paste them from the clipboard.
-6. Click *Add*.
-
-Now you have a list of your addresses which can be either apartments or standalone houses, as needed.
-
 # Data Synchronization and Transfer
 
 Rocket Ministry data can be exported and imported in a plain text file, which will be called `Rocket Ministry Data.txt`. On a mobile device, this file is saved to the *Documents* folder on your device. On a PC, you can select the folder yourself. To save data, open program settings (three bars in the top-right corner) → *Data* → *Save*. The saved file can be uploaded to the cloud, sent to someone via messenger, etc. To load data from a file, select *Download* and locate the required file in your device memory or a cloud service. 
@@ -133,14 +108,6 @@ Rocket Ministry data can be exported and imported in a plain text file, which wi
 ## What does the dark gray color of the apartment mean and how do I set it?
 
 An apartment becomes dark gray when it contains any information (even a note or a phone number), but you have not assigned any color status to it. This can happen if on your first call you did not click on the color button, but simply quit using the *Back* button. It is like a temporary color until you set a normal, full-fledged status. For this reason, it cannot be assigned explicitly. But if you still want to do it, it is technically possible if you 1) reset the apartment to unvisited status (by choosing a light gray color), 2) create any entry, and 3) press the *Back* button.
-
-## Why can't I delete or rename an apartment in an entrance?
-
-In the grid view, apartments can only be moved. To delete or rename an apartment, switch to the list view (button in the lower-right corner of the screen). In this case, the grid view will be reset, and in order to return to it you will need to set the number of floors once again.
-
-## How do I create an apartment with a letter in the number?
-
-Click on the *Add numbers with non-numeric characters* link on the *Apartments* screen. Now you can enter any apartment names separated by commas or in a column. But keep in mind that after this operation, the entrance will take the form of a simple list, because non-numeric characters are not allowed in the grid view.
 
 ## I accidentally shrank a floor and the apartment I need disappeared. Is it possible to return it back?
 
