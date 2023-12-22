@@ -56,7 +56,7 @@ An alternative (and not recommended) way is using the [APK file](https://github.
 
 ## Windows
 
-![PC version](https://github.com/antorix/Rocket-Ministry/assets/9825468/50490471-d535-4d4e-a1aa-b29b6da44883)
+![PC version](https://github.com/antorix/Rocket-Ministry/assets/9825468/f431772d-d85c-4416-8fcd-cfc81abcec5f)
 
 ### Installation steps
 
