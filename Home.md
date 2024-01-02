@@ -8,6 +8,8 @@
 
 ✅ Call contacts directly from the app.
 
+✅ Icons and emojis.
+
 ✅ Create two types of territories: regular and condominium (apartment buildings) with per-floor "grid" view mode.
 
 ✅ Add new houses/addresses using a simple comma-separated list of names.
