@@ -1,6 +1,6 @@
 # Features
 
-✅ Track date and time of calls, placements, videos, return visits, and service time automatically.
+✅ Automatically track date and time of your calls, Bible studies, and time in the ministry.
 
 ✅ Real contact book: all interested persons from all territories in one place sorted by name, address, and the last visit date.
 
