@@ -1,4 +1,4 @@
-![Rocket Ministry](https://github.com/antorix/Rocket-Ministry/assets/9825468/0334b185-ff97-42c0-9430-7ac2f99afa9c)
+![image](https://github.com/antorix/Rocket-Ministry/assets/9825468/155824c1-1092-4943-b1de-4a6ea5dc7391)
 
 Официальная страница Rocket Ministry – единственного в мире кросс-платформенного приложения для служения!
 
