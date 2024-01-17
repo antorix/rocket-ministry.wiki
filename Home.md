@@ -10,7 +10,7 @@
 
 ✅ Icons and emojis.
 
-✅ Create two types of territories: regular and condominium (apartment buildings) with per-floor "grid" view mode.
+✅ Create three types of territories: regular, condominium (apartment buildings) with per-floor "grid" view mode, and custom address list.
 
 ✅ Add new houses/addresses using a simple comma-separated list of names.
 
