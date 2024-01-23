@@ -58,7 +58,7 @@ Alternatively, you can install an APK file. To do this, go to the Telegram chann
 
 ## Windows
 
-![PC version](https://github.com/antorix/Rocket-Ministry/assets/9825468/f431772d-d85c-4416-8fcd-cfc81abcec5f)
+![PC version](https://github.com/antorix/Rocket-Ministry/assets/9825468/ded388e9-9e56-42dc-9a31-ffea4cec5422)
 
 ### Installation steps
 
