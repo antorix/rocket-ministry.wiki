@@ -54,7 +54,7 @@
 
 Download from the Google Play Store: [play.google.com/store/apps/details?id=org.rocketministry](https://play.google.com/store/apps/details?id=org.rocketministry).
 
-An alternative (and not recommended) way is using the [APK file](https://github.com/antorix/Rocket-Ministry/releases/tag/Android). If you install this file, you will have to track updates manually by visiting [this page](https://github.com/antorix/Rocket-Ministry/releases/tag/Android) from time to time.
+Alternatively, you can install an APK file. To do this, go to the Telegram channel where the latest APK files are posted, and you can subscribe to notifications about them: [t.me/rocketministry](https://t.me/rocketministry).
 
 ## Windows
 
