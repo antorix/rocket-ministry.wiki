@@ -62,7 +62,7 @@ Alternatively, you can install an APK file. To do this, go to the Telegram chann
 
 ### Installation steps
 
-1. Install Python from the Microsoft Store using [this link](https://apps.microsoft.com/detail/9PJPW5LDXLZ5?hl=en-us&gl=US).
+1. Install Python from the Microsoft Store using [this link](https://www.microsoft.com/store/productId/9PJPW5LDXLZ5?ocid=pdpshare).
 2. Download and unpack the [archive with the program](https://github.com/antorix/Rocket-Ministry/archive/refs/heads/master.zip).
 3. Run the `Rocket Ministry.vbs` file.
 
