@@ -72,7 +72,7 @@
 
 ### Шаги по установке
 
-1. Установите Python (необходимый для работы компонент) из официального Магазина Microsoft по [этой ссылке](https://apps.microsoft.com/detail/9PJPW5LDXLZ5?hl=ru-ru).
+1. Установите Python (необходимый для работы компонент) из официального Магазина Microsoft по [этой ссылке](https://apps.microsoft.com/detail/9PJPW5LDXLZ5?ocid=pdpshare&hl=ru-ru&gl=RU).
 2. Скачайте и распакуйте [архив с программой](https://github.com/antorix/Rocket-Ministry/archive/refs/heads/master.zip).
 3. Запустите файл `Rocket Ministry.vbs`.
 
