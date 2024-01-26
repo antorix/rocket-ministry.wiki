@@ -53,7 +53,7 @@
 ## Android
 
 * [Install from Google Play Store](https://play.google.com/store/apps/details?id=org.rocketministry)
-* [Install from Huawei AppStore](https://appgallery.huawei.com/app/C107628637?sharePrepath=ag&locale=en_US)
+* [Install from Huawei AppGallery](https://appgallery.huawei.com/app/C107628637?sharePrepath=ag&locale=en_US)
 * [Install from APK file](https://t.me/rocketministry) (Subscribe to this Telegram channel to get notifications about the APK file updates.)
 
 ## Windows
