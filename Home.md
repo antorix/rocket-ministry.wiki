@@ -52,9 +52,9 @@
 
 ## Android
 
-Download from the Google Play Store: [play.google.com/store/apps/details?id=org.rocketministry](https://play.google.com/store/apps/details?id=org.rocketministry).
-
-Alternatively, you can install an APK file. To do this, go to the Telegram channel where the latest APK files are posted, and you can subscribe to notifications about them: [t.me/rocketministry](https://t.me/rocketministry).
+* [Install from Google Play Store](https://play.google.com/store/apps/details?id=org.rocketministry)
+* [Install from Huawei AppStore](https://appgallery.huawei.com/app/C107628637?sharePrepath=ag&locale=en_US)
+* [Install from APK file](https://t.me/rocketministry) (Subscribe to this Telegram channel to get notifications about the APK file updates.)
 
 ## Windows
 
