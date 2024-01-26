@@ -62,9 +62,9 @@
 
 ## Android
 
-Программа доступна в Play Маркете: [https://play.google.com/store/apps/details?id=org.rocketministry](https://play.google.com/store/apps/details?id=org.rocketministry).
-
-Альтернативный способ – установить APK-файл. Для этого перейдите в Telegram-канал, в котором выкладываются свежие APK-файлы и можно подписаться на уведомления о них: [t.me/rocketministry](https://t.me/rocketministry).
+* [Установить из Google Play Маркет](https://play.google.com/store/apps/details?id=org.rocketministry)
+* [Установить из Huawei AppStore](https://appgallery.huawei.com/app/C107628637?sharePrepath=ag&locale=ru_RU)
+* [Установить из APK-файла](https://t.me/rocketministry) (Подпишитесь на этот Телеграм-канал, чтобы получать уведомления о новых версиях APK-файла.)
 
 ## Windows
 
