@@ -62,9 +62,9 @@
 
 ## Android
 
-* [Установить из Google Play Маркет](https://play.google.com/store/apps/details?id=org.rocketministry)
-* [Установить из Huawei AppStore](https://appgallery.huawei.com/app/C107628637?sharePrepath=ag&locale=ru_RU)
-* [Установить из APK-файла](https://t.me/rocketministry) (Подпишитесь на этот Телеграм-канал, чтобы получать уведомления о новых версиях APK-файла.)
+* [Установить из Google Play Маркета](https://play.google.com/store/apps/details?id=org.rocketministry).
+* [Установить из Huawei AppStore](https://appgallery.huawei.com/app/C107628637?sharePrepath=ag&locale=ru_RU).
+* [Установить из APK-файла](https://t.me/rocketministry) (подпишитесь на этот Телеграм-канал, чтобы получать уведомления о новых версиях APK-файла).
 
 ## Windows
 
