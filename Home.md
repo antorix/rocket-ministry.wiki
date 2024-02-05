@@ -58,7 +58,7 @@
 
 ## Windows
 
-![PC version](https://github.com/antorix/Rocket-Ministry/assets/9825468/ded388e9-9e56-42dc-9a31-ffea4cec5422)
+![PC version](https://github.com/antorix/Rocket-Ministry/assets/9825468/ec080265-7105-4b23-8d27-4fd1e2ff9f24)
 
 ### Installation steps
 
