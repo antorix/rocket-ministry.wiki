@@ -89,20 +89,24 @@
 
 `sudo apt-get install python3.10-tk`
 
-2. Скачайте и запустите веб-установщик [rm_install.py](https://github.com/antorix/Rocket-Ministry/releases/download/Python/rm_install.py) и следуйте его подсказкам. В выбранном вами месте появится папка с файлами Rocket Ministry.
+2. Скачайте веб-установщик [rm_install.py](https://github.com/antorix/Rocket-Ministry/releases/download/Python/rm_install.py) и запустите его:
 
-3. Откройте терминал в папке приложения и введите:
+`python3 rm_install.py`
+
+3. Затем из папки с программой:
 
 `python3 main.py`
 
-Также можно назначить python3 на запуск файлов типа .py и создать иконку на рабочем столе для быстрого запуска, файл иконки в PNG прилагается.
+Можете назначить python3 на запуск файлов типа .py и создать иконку на рабочем столе для быстрого запуска, файл иконки в PNG прилагается.
 
 ## Mac
 
 1. Установите версию Python 3.9.7 для Mac с сайта [python.org](https://www.python.org/downloads/release/python-397/).
-2. Скачайте веб-установщик [rm_install.py](https://github.com/antorix/Rocket-Ministry/releases/download/Python/rm_install.py).
-3. Откройте оболочку IDLE и запустите через нее установщик (*Open* → *Run Module*). Следуйте его подсказкам.
-4. Когда установка завершится, введите:
+2. Скачайте веб-установщик [rm_install.py](https://github.com/antorix/Rocket-Ministry/releases/download/Python/rm_install.py) и запустите его:
+
+`python3 rm_install.py`
+
+3. Затем из папки с программой:
 
 `python3 main.py`
 
