@@ -83,7 +83,7 @@ On Debian/Ubuntu/Mint, this is done with two commands:
 
 3. Open a terminal in the application folder and type:
 
-`python3.10 main.py`
+`python3 main.py`
 
 You can also assign python3 to launch `.py` files and create a desktop icon for quick launch, a PNG icon file is included.
 
@@ -92,9 +92,11 @@ You can also assign python3 to launch `.py` files and create a desktop icon for 
 1. Install Python 3.9.7 for Mac from [python.org](https://www.python.org/downloads/release/python-397/).
 2. Download the web installer [rm_install.py](https://github.com/antorix/Rocket-Ministry/releases/download/Python/rm_install.py).
 3. Open IDLE shell and run the installer (*Open* → *Run Module*) through it. Follow the installer's prompts.
-4. When the installation is complete, run `main.py` file in the same way.
+4. When the installation is complete, run:
 
-Unfortunately, due to a lack of testing on Mac, launching the program is currently only possible through IDLE, and the program interface is not the most optimal, but yet quite functional.
+`python3 main.py`
+
+Unfortunately, due to a lack of testing on Mac, the program interface is not the most optimal, but yet quite functional.
 
 # Data Synchronization and Transfer
 
