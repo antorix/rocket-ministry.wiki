@@ -79,20 +79,24 @@ On Debian/Ubuntu/Mint, this is done with two commands:
 
 `sudo apt-get install python3.10-tk`
 
-2. Download and run the web installer [rm_install.py](https://github.com/antorix/Rocket-Ministry/releases/download/Python/rm_install.py) and follow its prompts. A folder containing the Rocket Ministry files will appear in the location you selected.
+2. Download the web installer [rm_install.py](https://github.com/antorix/Rocket-Ministry/releases/download/Python/rm_install.py) and run it:
 
-3. Open a terminal in the application folder and type:
+`python3 rm_install.py`
+
+3. Now run from the program's folder:
 
 `python3 main.py`
 
-You can also assign python3 to launch `.py` files and create a desktop icon for quick launch, a PNG icon file is included.
+You can assign python3 to launch `.py` files and create a desktop icon for quick launch, a PNG icon file is included.
 
 ## Mac
 
 1. Install Python 3.9.7 for Mac from [python.org](https://www.python.org/downloads/release/python-397/).
-2. Download the web installer [rm_install.py](https://github.com/antorix/Rocket-Ministry/releases/download/Python/rm_install.py).
-3. Open IDLE shell and run the installer (*Open* → *Run Module*) through it. Follow the installer's prompts.
-4. When the installation is complete, run:
+2. Download the web installer [rm_install.py](https://github.com/antorix/Rocket-Ministry/releases/download/Python/rm_install.py) and run it:
+
+`python3 rm_install.py`
+
+3. Now run from the program's folder:
 
 `python3 main.py`
 
