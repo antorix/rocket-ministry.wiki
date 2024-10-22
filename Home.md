@@ -69,38 +69,22 @@
 
 An icon will appear on your desktop that you may use to launch the program from now on.
 
-## Linux
+## Linux (Debian/Ubuntu/Mint)
 
-1. Install Python 3.10, if not already installed (you can try another version, but the program was tested on Python 3.10; newer versions run the risk of not being supported by the Kivy library).
+Open the command line and enter:
 
-On Debian/Ubuntu/Mint, this is done with two commands:
+```
+sudo apt-get install python3
+git clone https://github.com/antorix/rocket-ministry.git
+cd rocket-ministry
+python3 main.py
+```
 
-`sudo apt-get install python3.10`
-
-`sudo apt-get install python3.10-tk`
-
-2. Download the web installer [rm_install.py](https://github.com/antorix/Rocket-Ministry/releases/download/Python/rm_install.py) and run it:
-
-`python3 rm_install.py`
-
-3. Now run from the program's folder:
-
-`python3 main.py`
-
-You can assign python3 to launch `.py` files and create a desktop icon for quick launch, a PNG icon file is included.
+You can create a desktop icon for quick launch, a PNG icon file is included.
 
 ## Mac
 
-1. Install Python 3.9.7 for Mac from [python.org](https://www.python.org/downloads/release/python-397/).
-2. Download the web installer [rm_install.py](https://github.com/antorix/Rocket-Ministry/releases/download/Python/rm_install.py) and run it:
-
-`python3 rm_install.py`
-
-3. Now run from the program's folder:
-
-`python3 main.py`
-
-Unfortunately, due to a lack of testing on Mac, the program interface is not the most optimal, but yet quite functional.
+The procedure is identical to the one for Linux (see above). Unfortunately, due to a lack of testing on Mac, the program interface is not the most optimal, but yet quite functional.
 
 # Data Synchronization and Transfer
 
