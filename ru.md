@@ -83,9 +83,9 @@
 
 Откройте терминал и введите:
 
-`sudo apt-get install python3`
+```sudo apt-get install python3```
 
-`git clone https://github.com/antorix/rocket-ministry.git`
+```git clone https://github.com/antorix/rocket-ministry.git```
 
 `cd rocket-ministry`
 
