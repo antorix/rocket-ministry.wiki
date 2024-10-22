@@ -79,38 +79,22 @@
 
 На рабочем столе появится иконка, по которой можно запускать программу в дальнейшем.
 
-## Linux
+## Linux (Debian/Ubuntu/Mint)
 
-1. Установите Python 3.10, если не установлен (можете попробовать и другую версию, но программа тестировалась на Python 3.10, в более новых версиях есть риск, что их не будет поддерживать библиотека Kivy).
+1. Откройте терминал и введите:
 
-В Debian/Ubuntu/Mint это осуществляется двумя командами:
+```
+sudo apt-get install python3
+git clone https://github.com/antorix/rocket-ministry.git
+cd rocket-ministry
+python3 main.py
+```
 
-`sudo apt-get install python3.10`
-
-`sudo apt-get install python3.10-tk`
-
-2. Скачайте веб-установщик [rm_install.py](https://github.com/antorix/Rocket-Ministry/releases/download/Python/rm_install.py) и запустите его:
-
-`python3 rm_install.py`
-
-3. Затем из папки с программой:
-
-`python3 main.py`
-
-Можете назначить python3 на запуск файлов типа `.py` и создать иконку на рабочем столе для быстрого запуска, файл иконки в PNG прилагается.
+Можете создать иконку на рабочем столе для быстрого запуска, файл иконки в PNG прилагается.
 
 ## Mac
 
-1. Установите версию Python 3.9.7 для Mac с сайта [python.org](https://www.python.org/downloads/release/python-397/).
-2. Скачайте веб-установщик [rm_install.py](https://github.com/antorix/Rocket-Ministry/releases/download/Python/rm_install.py) и запустите его:
-
-`python3 rm_install.py`
-
-3. Затем из папки с программой:
-
-`python3 main.py`
-
-К сожалению, из-за недостатка тестирования на Mac интерфейс программы не самый оптимальный, но вполне рабочий.
+Установка полностью аналогична той, что для Linux (см. выше). К сожалению, из-за недостатка тестирования на Mac интерфейс программы не самый оптимальный, но вполне рабочий.
 
 # Синхронизация и перенос данных
 
