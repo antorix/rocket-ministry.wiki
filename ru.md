@@ -81,14 +81,15 @@
 
 ## Linux (Debian/Ubuntu/Mint)
 
-1. Откройте терминал и введите:
+Откройте терминал и введите:
 
-```
-sudo apt-get install python3
-git clone https://github.com/antorix/rocket-ministry.git
-cd rocket-ministry
-python3 main.py
-```
+`sudo apt-get install python3`
+
+`git clone https://github.com/antorix/rocket-ministry.git`
+
+`cd rocket-ministry`
+
+`python3 main.py`
 
 Можете создать иконку на рабочем столе для быстрого запуска, файл иконки в PNG прилагается.
 
