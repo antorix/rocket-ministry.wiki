@@ -73,12 +73,13 @@ An icon will appear on your desktop that you may use to launch the program from 
 
 Open the command line and enter:
 
-```
-sudo apt-get install python3
-git clone https://github.com/antorix/rocket-ministry.git
-cd rocket-ministry
-python3 main.py
-```
+`sudo apt-get install python3`
+
+`git clone https://github.com/antorix/rocket-ministry.git`
+
+`cd rocket-ministry`
+
+`python3 main.py`
 
 You can create a desktop icon for quick launch, a PNG icon file is included.
 
