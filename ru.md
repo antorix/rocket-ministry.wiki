@@ -68,7 +68,7 @@
 
 ## Windows
 
-![Настольная версия](https://github.com/antorix/Rocket-Ministry/assets/9825468/19010c97-0788-42c1-bebb-db424dc2d8ca)
+![Настольная версия](https://github.com/user-attachments/assets/d9e1040d-9094-408a-b283-f0b4455bb2e1)
 
 ### Шаги по установке
 
