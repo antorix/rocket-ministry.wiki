@@ -36,7 +36,7 @@
 
 ✅ PC version (Windows, Linux, Mac).
 
-✅ Every report update is logged with a date and time stamp.
+✅ Ministry log with report changes and your own notes.
 
 ✅ Automatic data backup.
 
