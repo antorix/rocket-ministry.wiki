@@ -1,5 +1,3 @@
-![image](https://github.com/user-attachments/assets/939fcf6e-ed30-4a45-9682-4f53079d54c0)
-
 # Features
 
 ✅ Automatically track date and time of your calls, Bible studies, and time in the ministry.
