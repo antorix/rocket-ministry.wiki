@@ -46,7 +46,7 @@
 
 ✅ High security: instant wipe of all data; the app does not require access to the Internet; open source on GitHub.
 
-✅ 8 interface themes.
+✅ 9 interface themes.
 
 # Installation and Settings
 
