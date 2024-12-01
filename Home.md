@@ -111,6 +111,34 @@ Just adjust your report time manually by entering the desired number in the time
 
 Open *Settings* → *Data* and click *Recover*. Choose a backup copy you want to recover. If the recovery did not lead to the desired result, stop working with the program, do not make any changes, and contact support.
 
+## The app launches and immediately crashes, what do I do?
+
+**Android**:
+
+If you don't have any important data in the app you want to save, try simply reinstalling it (uninstalling and reinstalling). This should solve the problem.
+
+If you have important data, don't reinstall the app, but try the following steps:
+
+1. Check that the Rocket Ministry app version is at least 2.17.001 (December 1, 2024), and if it's lower, update it.
+
+2. Launch the app again (even if it crashes).
+
+3. Find the backup file in your device's memory. To do this, open the file-browsing app which is usually called *Explorer* or *Files* (if you don't have one, we recommend [Total Commander](https://play.google.com/store/apps/details?id=com.ghisler.android.TotalCommander)). In it, find the following folder on your device: `Android/Data/org.rocketministry/cache/FromSharedStorage/`. Here you will see the file `filesdata.jsn`.
+
+4. Copy this file to another, more convenient location, for example *Downloads*.
+
+5. Delete the Rocket Ministry application.
+
+6. Reinstall the application.
+
+7. Load the data file you saved (in the application settings: *Data* → *Load*).
+
+Your data should be restored. If the application crashes or stops launching again, email support at inoblogger@gmail.com, describe the problem, and attach the saved data file. It's highly likely that we will be able to help you recover your data and continue working.
+
+**Windows/Linux**:
+
+If the application does not contain any important data, manually delete the `data.jsn` file and the `Backup` folder. After that, the application should launch. If there is important data, try to take the latest file from the `Backup` folder (these are backup files), copy it to the main program folder and rename it to `data.jsn`. Run the program. If it still does not start, send us the `data.jsn` file for analysis.
+
 ## Why rocket? 🚀
 
 Firstly, do not take the name too seriously 😅 Secondly, users from certain countries will appreciate the absence of religious terminology both in the app itself and in its name. But the rocket also reflects speed - the main idea underlying the program. Three pillars of Rocket Ministry: speed, simplicity and ergonomics. We are in the ministry to talk to people, not to fill out forms and reports like in a tax office. Therefore, all operations and the entire app interface were designed having in mind the minimum possible number of clicks and even finger movements along the screen. This is one of the few (if not the only one) ministry application where the developers have seriously thought about ergonomics, for example one-handed work. This is the only mobile app known to the developers where all the first call details are filled in on one page without any jumps, confirmations, or extra dialogs. This is perhaps the most optimized ministry app in terms of usability.
