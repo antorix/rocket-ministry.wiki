@@ -64,7 +64,7 @@
 ## Windows
 
 1. Install Python from the Microsoft Store using [this link](https://www.microsoft.com/store/productId/9PJPW5LDXLZ5?ocid=pdpshare).
-> If you can't install from Store, here is a [direct installer link](https://www.python.org/ftp/python/3.10.11/python-3.10.11-amd64.exe) for Windows 10/11. Or go to python.org yourself and select the version for your OS. But the Python version must not be higher than 3.10.
+> If you can't install from Store, here is a [direct installer link](https://www.python.org/ftp/python/3.10.11/python-3.10.11-amd64.exe) for Windows 10/11. Or go to python.org yourself and select the version for your OS.
 2. Download and unpack the [archive with the program](https://github.com/antorix/Rocket-Ministry/archive/refs/heads/master.zip).
 3. Run the `Rocket Ministry.vbs` file.
 
