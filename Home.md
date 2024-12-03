@@ -1,3 +1,6 @@
+
+![Rocket Ministry, PC version](https://github.com/user-attachments/assets/46efadc7-6de0-41bc-9fbb-253afee3ccfd)
+
 # Features
 
 ✅ Automatically track date and time of your calls, Bible studies, and time in the ministry.
@@ -59,10 +62,6 @@
 * [Install from APK file](https://t.me/rocketministry) (Subscribe to this Telegram channel to get notifications about the APK file updates.)
 
 ## Windows
-
-![PC version](https://github.com/user-attachments/assets/46efadc7-6de0-41bc-9fbb-253afee3ccfd)
-
-### Installation steps
 
 1. Install Python from the Microsoft Store using [this link](https://www.microsoft.com/store/productId/9PJPW5LDXLZ5?ocid=pdpshare).
 > If you can't install from Store, here is a [direct installer link](https://www.python.org/ftp/python/3.10.11/python-3.10.11-amd64.exe) for Windows 10/11. Or go to python.org yourself and select the version for your OS. But the Python version must not be higher than 3.10.
