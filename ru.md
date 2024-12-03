@@ -1,4 +1,4 @@
-![Rocket Ministry](https://github.com/user-attachments/assets/971b0995-0edb-4f01-9702-cab07bb718e1)
+![Rocket Ministry, версия для ПК](https://github.com/user-attachments/assets/971b0995-0edb-4f01-9702-cab07bb718e1)
 
 Официальная страница Rocket Ministry – единственного в мире кросс-платформенного приложения для служения!
 
@@ -70,12 +70,8 @@
 
 ## Windows
 
-![Настольная версия](https://github.com/user-attachments/assets/d9e1040d-9094-408a-b283-f0b4455bb2e1)
-
-### Шаги по установке
-
 1. Установите Python (необходимый для работы компонент) из Microsoft Store по [этой ссылке](https://apps.microsoft.com/detail/9PJPW5LDXLZ5?ocid=pdpshare&hl=ru-ru&gl=RU).
-> Если не удается установить из магазина, вот [прямая ссылка на установщик](https://www.python.org/ftp/python/3.10.11/python-3.10.11-amd64.exe) для Windows 10/11. Или самостоятельно зайдите на python.org и подберите версию для своей ОС. Но версия Python должна быть не выше 3.10.
+> Если не удается установить из магазина, вот [прямая ссылка на установщик](https://www.python.org/ftp/python/3.10.11/python-3.10.11-amd64.exe) для Windows 10/11. Или самостоятельно зайдите на python.org и подберите версию для своей ОС.
 2. Скачайте и распакуйте [архив с программой](https://github.com/antorix/Rocket-Ministry/archive/refs/heads/master.zip).
 3. Запустите файл `Rocket Ministry.vbs`.
 
