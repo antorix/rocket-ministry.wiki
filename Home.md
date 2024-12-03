@@ -2,15 +2,15 @@
 
 ✅ Automatically track date and time of your calls, Bible studies, and time in the ministry.
 
-✅ Real contact book: all interested persons from all territories in one place sorted by name, address, and the last visit date.
+✅ Real contact book: all interested persons from all territories in one place sorted by various parameters.
 
 ✅ Robust system for editing apartments and floors.
 
 ✅ Call contacts directly from the app.
 
-✅ Icons and emojis.
+✅ Assign icons and emojis to apartments and contacts.
 
-✅ Create three types of territories: regular, condominium (apartment buildings) with per-floor "grid" view mode, and custom address list.
+✅ Create three types of territories: regular (houses and streets), apartment building (with per-floor "grid" view mode), and custom address list.
 
 ✅ Add new houses/addresses using a simple comma-separated list of names.
 
@@ -28,9 +28,11 @@
 
 ✅ Visualize different statuses of contacts/houses using six colors.
 
-✅ For pioneers: monthly and yearly statistics with indication of hours behind/ahead of requirement, hourly credit.
+✅ Three extra color circles to quickly assign with one click.
 
-✅ Quickly enter a phone number without entering the apartment.
+✅ For pioneers: average hours for the month; yearly statistics with calculation of hours behind/ahead of requirement; hourly credit.
+
+✅ Quickly enter a phone number and call it without entering the apartment.
 
 ✅ Export all phone numbers in a territory to cloud/messenger.
 
@@ -38,7 +40,7 @@
 
 ✅ Ministry log with report changes and your own notes.
 
-✅ Automatic data backup.
+✅ Automatic data backup to an accessible location on the device.
 
 ✅ Easy transfer of data between devices in a simple text file.
 
@@ -87,6 +89,14 @@ You can create a desktop icon for quick launch, a PNG icon file is included.
 
 The procedure is identical to the one for Linux (see above). Unfortunately, due to a lack of testing on Mac, the program interface is not the most optimal, but yet quite functional.
 
+# Backup and restore data
+
+Each time you launch the program, a backup copy of your data (territories, report, etc.) is created. There 10 such copies in total (when a new one is created, the oldest one is deleted). Starting with version 2.17.001 (December 1, 2024), backup copies are located in the following folder on Android: `Android/Data/org.rocketministry/cache/FromSharedStorage/Backup`. On a PC, the same folder is located in the program's working folder.
+
+Each such file has the .jsn extension and contains all user data in the application. It can be restored inside the app via the built-in recovery interface (Settings → *Data* → *Restore*) or by loading it as an external file (Settings → *Data* → *Download*).
+
+Attention! When you uninstall the application, all backup copies are deleted by the system. If you need to save them, move them to one of the user folders, for example `Documents`.
+
 # Data Synchronization and Transfer
 
 Rocket Ministry data can be exported and imported in a plain text file, which will be called `Rocket Ministry Data.txt`. On a mobile device, this file is saved to the *Documents* folder on your device. On a PC, you can select the folder yourself. To save data, open program settings (three bars in the top-right corner) → *Data* → *Save*. The saved file can be uploaded to the cloud, sent to someone via messenger, etc. To load data from a file, select *Download* and locate the required file in your device memory or a cloud service. 
@@ -105,7 +115,11 @@ An apartment becomes dark gray when it contains any information (even a note or 
 
 ## I forgot to turn off the timer, and more time was recorded.
 
-Just adjust your report time manually by entering the desired number in the time counter on the *Report* page. You can enter any number up to zero. If you do not know exactly how many hours you have at the moment, open *Report* → *Log*, where all report updates are tracked. For example, you will see there at which time you last started the timer.
+Just adjust your report time manually by entering the desired number in the time counter on the *Report* page. You can enter any number up to zero. If you do not know exactly how many hours you have at the moment, open *Log*, where all report updates are tracked. For example, you will see there at which time you last started the timer.
+
+## What is the difference between deleting an apartment using the "trash" button and deleting using the "scissors" button?
+
+Deleting with the trash icon is a normal deletion, the apartment simply disappears. Whereas clicking on the scissors icon does not delete the apartment itself, but the apartment position. An empty space is created in place of the apartment you clicked on, and the apartment itself moves to the right. This allows you to reduce the number of apartments on any floor you want. In this case, all the apartments in the entrance also shift to the right, and the very last (top right) apartment in the grid disappears. However, if this last apartment contains any data, the program will not allow you to perform this operation for security reasons.
 
 ## There was some kind of failure, and I lost some of the data (or all of it), what should I do?
 
