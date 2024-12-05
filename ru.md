@@ -1,4 +1,4 @@
-![Rocket Ministry](https://github.com/user-attachments/assets/c90ae3e4-eb59-4fc2-b300-5c21829c01b5)
+![Rocket Ministry, приложение для Свидетелей Иеговы](https://github.com/user-attachments/assets/9420b0b6-73fb-4c12-b78a-4b751eef91e2)
 
 Официальная страница Rocket Ministry – единственного в мире кросс-платформенного приложения для служения!
 
