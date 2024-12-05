@@ -1,4 +1,4 @@
-![Rocket Ministry, версия для ПК](https://github.com/user-attachments/assets/ce9eaba0-815a-41dd-b917-35d1d10746d8)
+![Rocket Ministry](https://github.com/user-attachments/assets/c90ae3e4-eb59-4fc2-b300-5c21829c01b5)
 
 Официальная страница Rocket Ministry – единственного в мире кросс-платформенного приложения для служения!
 
