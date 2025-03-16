@@ -90,7 +90,9 @@ The procedure is identical to the one for Linux (see above). Unfortunately, due 
 
 # Backup and restore data
 
-Each time you launch the program, a backup copy of your data (territories, report, etc.) is created. There 10 such copies in total (when a new one is created, the oldest one is deleted). Starting with version 2.17.001 (December 1, 2024), backup copies are located in the following folder on Android: `Android/Data/org.rocketministry/cache/FromSharedStorage/Backup`. On a PC, the same folder is located in the program's working folder.
+Each time you launch the program, a backup copy of your data (territories, report, etc.) is created. Also, a new copy is created every 30 minutes while the app is active. There are 20 such copies in total (copies exceeding this limit are deleted upon program launch).
+
+Starting with version 2.17.001 (December 1, 2024), backup copies are located in the following folder on Android: `Android/Data/org.rocketministry/cache/FromSharedStorage/Backup`. On a PC, the same folder is located in the program's working folder.
 
 Each such file has the .jsn extension and contains all user data in the application. It can be restored inside the app via the built-in recovery interface (Settings → *Data* → *Restore*) or by loading it as an external file (Settings → *Data* → *Download*).
 
