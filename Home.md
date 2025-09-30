@@ -108,6 +108,10 @@ Rocket Ministry data can be exported and imported in a plain text file, which wi
 
 # FAQ
 
+## When entering text, random words and characters appear at various positions, what do I do?
+
+This is a bug that some users experience, and it is related to the Kivy library, and not the Rocket Ministry application, so at the moment, unfortunately, we cannot do anything about it. But it is well known how it occurs: with auto-completion enabled, when the user deletes the previous word or part of the word substituted by auto-completion, while the last character is not a space (in most cases, the presence of a space before the cursor prevents this error). We have already sent information about this issue to the developers, it has been registered (Kivy bug [No.9167](https://github.com/kivy/kivy/issues/9167)). As a temporary solution, do the following: if the text input gets "broken", close the keyboard (tap anywhere on the screen outside the keyboard) and open it again. The problem disappears, the text is entered normally again. Starting from version 2.17.007, auto-completion in the app is disabled by default until the bug is resolved, but if you wish, you can turn it back on in the settings.
+
 ## What does the dark gray color of the apartment mean and how do I set it?
 
 An apartment becomes dark gray when it contains any information (even a note or a phone number), but you have not assigned any color status to it. This can happen if on your first call you did not click on the color button, but simply quit using the *Back* button. It is like a temporary color until you set a normal, full-fledged status. For this reason, it cannot be assigned explicitly. But if you still want to do it, it is technically possible if you 1) reset the apartment to unvisited status (by choosing a light gray color), 2) create any entry, and 3) press the *Back* button.
