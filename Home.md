@@ -117,7 +117,7 @@ This issue has not been completely resolved yet, but starting with version 2.17.
 3. Enter three zeros (000) in the search field and press Enter.
 4. The application will close, open it again.
 
-Now the bottom navigation buttons are slightly higher than usual and, in theory, should not get overlapped.
+Now the bottom navigation buttons are slightly higher than usual and, in theory, should not get overlapped. If you need to return to the original position of these buttons, enter 000 in the search again.
 
 ## When entering text, random words and characters appear at various positions
 
