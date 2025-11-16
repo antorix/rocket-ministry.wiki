@@ -131,7 +131,7 @@ An apartment becomes dark gray when it contains any information (even a note or 
 
 ## I forgot to turn off the timer, and more time was recorded.
 
-Just adjust your report time manually by entering the desired number in the time counter on the *Report* page. You can enter any number up to zero. If you do not know exactly how many hours you have at the moment, open *Log*, where all report updates are tracked. For example, you will see there at which time you last started the timer.
+Just adjust your report time manually by entering the desired number on the *Report* page. You can enter any number up to zero.
 
 ## What is the difference between deleting an apartment using the "trash" button and deleting using the "scissors" button?
 
