@@ -106,23 +106,6 @@ Rocket Ministry data can be exported and imported in a plain text file, which wi
 >
 >**Create file `sync.ini`**. If you create a file named `sync.ini` in the program folder on your computer and write in it the absolute path to a file (for example, `c:\Users\john\Desktop\mydata.txt`), then the application will automatically export data to this file every time on exit. This file will always contain an up-to-date copy of your data, which can be put in a path that is synchronized with Google Drive or any other cloud service.
 
-# Known bugs
-
-## On some devices with very new versions of Android (15 and above), the bottom navigation buttons are overlapped by the Android system buttons and non-clickable
-
-This issue has not been completely resolved yet, but starting with version 2.17.008, there is a temporary alternative solution. Do the following:
-
-1. Check that you have version 2.17.008, and if not, upgrade the app.
-2. Open the search (magnifying glass icon in the upper right corner of the screen).
-3. Enter three zeros (000) in the search field and press Enter.
-4. The application will close, open it again.
-
-Now the bottom navigation buttons are slightly higher than usual and, in theory, should not get overlapped. If you need to return to the original position of these buttons, enter 000 in the search again.
-
-## When entering text, random words and characters appear at various positions
-
-This is a bug that some users experience, and it is related to the Kivy library, and not the Rocket Ministry application, so at the moment, unfortunately, we cannot do anything about it. But it is well known how it occurs: with auto-completion enabled, when the user deletes the previous word or part of the word substituted by auto-completion, while the last character is not a space (in most cases, the presence of a space before the cursor prevents this error). We have already sent information about this issue to the developers, it has been registered (Kivy bug [No.9167](https://github.com/kivy/kivy/issues/9167)). As a temporary solution, do the following: if the text input gets "broken", close the keyboard (tap anywhere on the screen outside the keyboard) and open it again. The problem disappears, the text is entered normally again. Starting from version 2.17.007, auto-completion in the app is disabled by default until the bug is resolved, but if you wish, you can turn it back on in the settings.
-
 # FAQ
 
 ## What does the dark gray color of the apartment mean and how do I set it?
